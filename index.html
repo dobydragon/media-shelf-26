@@ -193,8 +193,19 @@
     } else {
       pub.className = "btn-pub";
       pub.textContent = "✅ تم النشر";
+      var armed = false, timer = null;
       pub.addEventListener("click", function () {
-        if (window.confirm("اتنشر فعلاً؟ هيتنقل لقائمة المنشور.")) markPublished(post.id, true);
+        if (!armed) {
+          armed = true;
+          pub.textContent = "متأكد؟ اضغط تاني للتأكيد";
+          timer = setTimeout(function () {
+            armed = false;
+            pub.textContent = "✅ تم النشر";
+          }, 3500);
+        } else {
+          clearTimeout(timer);
+          markPublished(post.id, true);
+        }
       });
     }
     actions.appendChild(pub);
