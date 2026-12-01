@@ -13,28 +13,31 @@ const POSTS = [
     topic: "FLUTTER",
     video: "videos/post1.mp4",
     poster: "videos/post1.jpg",
-    caption: `#1_tricky_job
-
-الـ repository فيه try/catch حوالين كل نداء Firestore. ومع كده، خطأ وصل للشاشة كـ "حصلت مشكلة"، ومفيش أي حاجة عنه في الـ log.
-
-إزاي؟
-
-في تطبيق طلبات توصيل، قائمة الطلبات بتتعرض live عن طريق snapshots(). الـ query بتفلتر على العميل أو السائق، ومترتبة بتاريخ الإنشاء.
-
-الـ query دي محتاجة composite index، وكان ناقص على الإنتاج.
-
-المشكلة إن الـ try/catch في الـ repository بيلف حوالين الـ Future calls بس. الـ stream بيرجع على طول من غير مشاكل، والخطأ بيحصل بعدين جوه الـ stream نفسه. فالـ catch عمره ما شافه.
-
-الخطأ وصل لـ onError في الـ Cubit، وهناك اتحوّل لرسالة عامة من غير ما يتسجل. فالمستخدم شايف مشكلة، والمطوّر مش شايف أي سبب.
-
-اللي عملناه:
-- logging صريح في الـ onError بتاع كل stream subscription في الـ Cubits، ومعاه تعليق إن الأخطاء دي مش بتعدّي على الـ try/catch بتاع الـ repository.
-- إضافة الـ composite indexes الناقصة.
-- رسالة Firestore بتاعة الـ index الناقص فيها لينك إنشائه، فالـ log بقى بيوصلنا للحل على طول.
-
-الدرس: الـ try/catch بيحمي اللحظة اللي بتنادي فيها الـ function. الـ stream بيعيش بعدها، وأخطاؤه محتاجة مكان تاني تتسجل فيه.
-
-#Flutter #Firebase #Streams #ErrorHandling`
+    caption: "#1_tricky_job\n\nالـ repository فيه try/catch حوالين كل نداء Firestore. ومع كده، خطأ وصل للشاشة كـ \"حصلت مشكلة\"، ومفيش أي حاجة عنه في الـ log.\n\nإزاي؟\n\nفي تطبيق طلبات توصيل، قائمة الطلبات بتتعرض live عن طريق snapshots(). الـ query بتفلتر على العميل أو السائق، ومترتبة بتاريخ الإنشاء.\n\nالـ query دي محتاجة composite index، وكان ناقص على الإنتاج.\n\nالمشكلة إن الـ try/catch في الـ repository بيلف حوالين الـ Future calls بس. الـ stream بيرجع على طول من غير مشاكل، والخطأ بيحصل بعدين جوه الـ stream نفسه. فالـ catch عمره ما شافه.\n\nالخطأ وصل لـ onError في الـ Cubit، وهناك اتحوّل لرسالة عامة من غير ما يتسجل. فالمستخدم شايف مشكلة، والمطوّر مش شايف أي سبب.\n\nاللي عملناه:\n- logging صريح في الـ onError بتاع كل stream subscription في الـ Cubits، ومعاه تعليق إن الأخطاء دي مش بتعدّي على الـ try/catch بتاع الـ repository.\n- إضافة الـ composite indexes الناقصة.\n- رسالة Firestore بتاعة الـ index الناقص فيها لينك إنشائه، فالـ log بقى بيوصلنا للحل على طول.\n\nالدرس: الـ try/catch بيحمي اللحظة اللي بتنادي فيها الـ function. الـ stream بيعيش بعدها، وأخطاؤه محتاجة مكان تاني تتسجل فيه.\n\n#Flutter #Firebase #Streams #ErrorHandling"
+  },
+  {
+    id: "post2",
+    tag: "#2_tricky_job",
+    topic: "FIREBASE",
+    video: "videos/post2.mp4",
+    poster: "videos/post2.jpg",
+    caption: "#2_tricky_job\n\nنفس الفانكشن بالظبط: count() شغال، لكن sum() بيرجع FAILED_PRECONDITION. ليه؟\n\nفي تطبيق طلبات توصيل، كان فيه dashboard للأدمن بيعرض 8 أرقام: عدد الطلبات، والسائقين، والعملاء، وطلبات النهارده والأسبوع، والإيرادات، والكاش، والفيزا.\n\nالأرقام دي جاية من 8 aggregate queries شغالين بالتوازي جوه Future.wait.\n\nعلى الـ emulator كله كان تمام. أول ما الشاشة اتفتحت على الإنتاج، ظهرت رسالة \"Something went wrong\" على الشاشة كلها.\n\nالسبب كان افتراض صح في حالة وغلط في حالة تانية:\n- count() بفلاتر equality بيكفيه الـ single-field indexes الافتراضية.\n- sum() و average() مختلفين: الحقل اللي بتجمعه لازم يبقى جزء من composite index مع الفلاتر.\n- والـ emulator ما بيفرضش indexes أصلا، فالمشكلة ما ظهرتش غير على الإنتاج.\n\nوفوق ده Future.wait بيفشل كله لو future واحد فشل. فـ3 queries مكسورين وقّعوا الـ 8.\n\nالتشخيص كان بنداء REST مباشر لـ runAggregationQuery بنفس الـ query، فرجع FAILED_PRECONDITION ومعاه لينك الـ index المطلوب.\n\nالإصلاح: composite indexes في firestore.indexes.json، واحد للحالة مع رسوم التوصيل والإجمالي، وواحد لطريقة الدفع مع الحالة والإجمالي.\n\nالدروس:\n- emulator أخضر مش معناه production أخضر، على الأقل في الـ indexes.\n- قاعدة صحيحة في نوع query واحد ما بتتعممش لوحدها على نوع تاني.\n- لو الـ dashboard فيه كروت مستقلة، فكّر هل كارت واحد فاشل المفروض يوقّع الشاشة كلها.\n\n#Firebase #Firestore #Flutter #Debugging"
+  },
+  {
+    id: "post3",
+    tag: "#3_tricky_job",
+    topic: "FLUTTER",
+    video: "videos/post3.mp4",
+    poster: "videos/post3.jpg",
+    caption: "#3_tricky_job\n\nإيه اللي يحصل لو التطبيق بتاعك بيدعم لغة، وFlutter نفسه ما بيدعمهاش؟\n\nفي تطبيق بيخدم لاجئين في أوروبا، دعمنا 14 لغة، منها الصومالية والتغرينية.\n\nترجمة نصوص التطبيق نفسها كانت سهلة: ملفات ARB زي أي لغة تانية.\n\nالمشكلة كانت في نصوص Flutter نفسه: زرار OK في الـ dialogs، والـ date picker، وtooltip زرار الرجوع. دي جاية من GlobalMaterialLocalizations وGlobalCupertinoLocalizations، والاتنين ما بيدعموش اللغتين دول.\n\nيعني لو المستخدم اختار الصومالية، الـ widgets اللي محتاجة MaterialLocalizations مش هتلاقي delegate للغة دي.\n\nالحل كان delegate صغير بيلف حوالين الأصلي:\n- isSupported بيرجع true لأي لغة.\n- load بيسأل الـ delegate الأصلي: بتدعم اللغة دي؟ لو آه بيحمّلها، ولو لأ بيحمّل الإنجليزي.\n- نصوص التطبيق نفسها بتفضل جاية من S.delegate، ومترجمة للغة المستخدم.\n\nالنتيجة إن المستخدم بيشوف التطبيق كله بلغته، وأزرار النظام القليلة بالإنجليزي، بدل ما التطبيق يقع.\n\nومعاه قرار تاني: لما المستخدم يغيّر اللغة، الشاشات بتتبني من جديد بـ KeyedSubtree مربوط باللغة. ده بيضمن إن مفيش نصوص قديمة فاضلة في الـ navigation stack، وتمنه إن الـ state المحلي للشاشات بيضيع. وده trade-off قبلناه وإحنا عارفينه.\n\nالدرس: \"التطبيق بيدعم 14 لغة\" معناها إنك اختبرت كل طبقة في الـ stack باللغات دي، مش بس ملفات الترجمة بتاعتك.\n\n#Flutter #Localization #i18n #MobileDevelopment"
+  },
+  {
+    id: "post4",
+    tag: "#4_tricky_job",
+    topic: "FLUTTER",
+    video: "videos/post4.mp4",
+    poster: "videos/post4.jpg",
+    caption: "#4_tricky_job\n\nflutter analyze: No issues found.\nflutter build web: تمام.\nوالشاشة بتقع أول ما تتفتح.\n\nالـ dashboard في المشروع ده متقسم لكذا package: تطبيق موبايل، ونسخة ويب بتستضيف نفس الشاشات. كل نسخة MaterialApp منفصل، وكل واحد بيعرّف الـ MultiRepositoryProvider بتاعه بإيده.\n\nالمشكلة إن استضافة شاشة مش معناها إنك ورثت الـ providers بتوعها.\n\nلو الشاشة بتعمل context.read<T>() والـ T ده مش متعرّف في الـ shell اللي مستضيفها، هيحصل ProviderNotFoundException. وده هيحصل وقت التشغيل بس، وعلى الـ shell ده بس. الـ type system مش هيشتكي، لأن DI بالـ Provider مش بيتحقق وقت الـ compile.\n\nده حصل أكتر من مرة:\n- 3 services ناقصة في نسخة الويب، فوقّعت شاشات تفاصيل المجموعة وإنشاء البوست وإعدادات المجموعة.\n- ومرة نفس الخطأ ظهر طبقة أعمق: package المنظمة استضاف شاشات community من التطبيق الأساسي، وكان ناقصه Cubit للمستخدمين المحظورين.\n\nالإصلاح المباشر كان إضافة الـ providers الناقصة. لكن الأهم كان فحص الـ parity: نستخرج أنواع الـ providers من app.dart في النسختين ونقارنهم بـ diff. النسختين دلوقتي 40 provider في كل واحدة، بنفس الأنواع.\n\nوبصراحة، ده فحص بالـ grep، مش test. الخطوة الأحسن إن قائمة الـ providers تبقى function مشتركة الكل بيستدعيها، أو smoke test بيفتح كل route في كل shell.\n\nالدرس: لما تعيد استخدام شاشة في سياق جديد، انت بتعيد استخدام الـ dependencies بتاعتها كمان، حتى لو مش شايفها في الـ constructor.\n\n#Flutter #FlutterWeb #Architecture #DependencyInjection"
   },
   {
     id: "post5",
@@ -42,30 +45,47 @@ const POSTS = [
     topic: "FLUTTER",
     video: "videos/post5.mp4",
     poster: "videos/post5.jpg",
-    caption: `#5_tricky_job
-
-شاشة بتعرض كل البيانات صح.. وكل زرار فيها بيرجّع "مش مسموح لك". إزاي الاتنين يحصلوا مع بعض؟
-
-ده اللي حصل في لوحة إشراف على المحتوى لتطبيق Flutter + Firebase اشتغلنا عليه. المشرف يفتح طابور البلاغات، يلاقيه كامل. يضغط أي إجراء، يرجع الخطأ: الجلسة مالهاش moderation role.
-
-السبب إن القراءة والكتابة كانوا بيتحققوا بطريقتين مختلفتين:
-- القراءة: Firestore rule بتطابق الـ uid.
-- الكتابة: callable بتشترط custom claim اسمه role جوه الـ ID token.
-
-والجلسة كانت anonymous، والـ claim بيتسك وقت الدخول ومش بيظهر في التوكن إلا بعد force refresh. ولقينا 3 طرق توصّل لجلسة من غير role: مسار فتح مباشر من غير refresh، وفشل سك الـ claim كان بيتبلع بصمت، والـ uid ممكن يتغير في cold start.
-
-الحل السهل "اعمل logout وادخل تاني" كان هيخفي العَرَض بس. فعملنا العكس: الجلسة بتصلّح نفسها.
-- قبل أي إجراء، خطوة ensure بتتأكد إن الـ claim موجود فعلًا في التوكن: getIdTokenResult مع force refresh، ومحاولة تانية بعد 350ms لأن الـ claim بياخد لحظة على ما يوصل.
-- لو السيرفر رجّع "missing moderation role" تحديدًا، بنعيد سك الـ claim وبنعيد الإجراء مرة واحدة بس.
-- والسيناريو متغطي بـ unit test.
-
-النتيجة: الجلسة بتصلّح نفسها بدل ما المشرف يقف قدام رسالة مالهاش معنى. والإصلاح كله على الكلاينت، من غير ما نلمس الـ backend.
-
-الدرس: نجاح القراءة مش دليل إن الجلسة سليمة. لو القراءة والكتابة بيتحققوا بآليتين مختلفتين، لازم تختبر كل واحدة لوحدها.
-
-انتوا بتتعاملوا إزاي مع الـ custom claims اللي بتتسك بعد تسجيل الدخول؟
-
-#Flutter #Firebase #Authorization #SoftwareEngineering`
+    caption: "#5_tricky_job\n\nشاشة بتعرض كل البيانات صح.. وكل زرار فيها بيرجّع \"مش مسموح لك\". إزاي الاتنين يحصلوا مع بعض؟\n\nده اللي حصل في لوحة إشراف على المحتوى لتطبيق Flutter + Firebase اشتغلنا عليه. المشرف يفتح طابور البلاغات، يلاقيه كامل. يضغط أي إجراء، يرجع الخطأ: الجلسة مالهاش moderation role.\n\nالسبب إن القراءة والكتابة كانوا بيتحققوا بطريقتين مختلفتين:\n- القراءة: Firestore rule بتطابق الـ uid.\n- الكتابة: callable بتشترط custom claim اسمه role جوه الـ ID token.\n\nوالجلسة كانت anonymous، والـ claim بيتسك وقت الدخول ومش بيظهر في التوكن إلا بعد force refresh. ولقينا 3 طرق توصّل لجلسة من غير role: مسار فتح مباشر من غير refresh، وفشل سك الـ claim كان بيتبلع بصمت، والـ uid ممكن يتغير في cold start.\n\nالحل السهل \"اعمل logout وادخل تاني\" كان هيخفي العَرَض بس. فعملنا العكس: الجلسة بتصلّح نفسها.\n- قبل أي إجراء، خطوة ensure بتتأكد إن الـ claim موجود فعلًا في التوكن: getIdTokenResult مع force refresh، ومحاولة تانية بعد 350ms لأن الـ claim بياخد لحظة على ما يوصل.\n- لو السيرفر رجّع \"missing moderation role\" تحديدًا، بنعيد سك الـ claim وبنعيد الإجراء مرة واحدة بس.\n- والسيناريو متغطي بـ unit test.\n\nالنتيجة: الجلسة بتصلّح نفسها بدل ما المشرف يقف قدام رسالة مالهاش معنى. والإصلاح كله على الكلاينت، من غير ما نلمس الـ backend.\n\nالدرس: نجاح القراءة مش دليل إن الجلسة سليمة. لو القراءة والكتابة بيتحققوا بآليتين مختلفتين، لازم تختبر كل واحدة لوحدها.\n\nانتوا بتتعاملوا إزاي مع الـ custom claims اللي بتتسك بعد تسجيل الدخول؟\n\n#Flutter #Firebase #Authorization #SoftwareEngineering"
+  },
+  {
+    id: "post6",
+    tag: "#6_tricky_job",
+    topic: "FIREBASE",
+    video: "videos/post6.mp4",
+    poster: "videos/post6.jpg",
+    caption: "#6_tricky_job\n\nCloud Function بتكتب في نفس الـ document اللي شغّلها. إيه اللي يمنعها تشغّل نفسها للأبد؟\n\nفي منصة Flutter + Firebase بتدعم 14 لغة، المحتوى بيتكتب بالإنجليزي بس، وFirestore trigger بيترجمه لـ13 لغة ويكتبهم في نفس الـ document.\n\nالفكرة بسيطة، بس فيها 4 مشاكل:\n1. الكتابة نفسها بتطلق الـ trigger تاني.\n2. لو ترجمة لغة واحدة فشلت، أي إعادة ممكن تكتب وتطلق trigger جديد.\n3. اختيارات الـ poll متخزنة كـ index، فالترتيب لازم يفضل ثابت في كل لغة.\n4. فيه بيانات قديمة متخزنة كـ plain string مش map.\n\nاللي عملناه:\n- fingerprint للحقول الإنجليزية قبل التغيير وبعده. لو ما اتغيرتش ومفيش لغة ناقصة، الـ function تخرج من غير ما تعمل حاجة.\n- قبل الكتابة بنقارن الناتج باللي موجود. لو متطابق، مفيش write. ده اللي بيخلي الفشل الجزئي يستقر.\n- كل اللغات بتتترجم بالتوازي، واللغة اللي تفشل بتتسجل في الـ log وبتتخطى بدل ما توقّع الباقي.\n- اختيارات الـ poll بتتترجم عنصر عنصر عشان الترتيب يفضل زي ما هو.\n- على الكلاينت: لغة المستخدم، بعدها الإنجليزي، بعدها أي قيمة موجودة.\n\nقرار مقصود: المحتوى اللي بيكتبه المستخدمين مستبعد من الترجمة التلقائية.\n\nالدرس: أي trigger بيكتب في المصدر بتاعه لازم يجاوب على سؤال \"إمتى أقف؟\" قبل سؤال \"أعمل إيه؟\".\n\nانتوا بتمنعوا الـ triggers من إنها تعيد تشغيل نفسها إزاي؟\n\n#Firebase #CloudFunctions #Flutter #SoftwareEngineering"
+  },
+  {
+    id: "post7",
+    tag: "#7_tricky_job",
+    topic: "FIREBASE",
+    video: "videos/post7.mp4",
+    poster: "videos/post7.jpg",
+    caption: "#7_tricky_job\n\nإمتى يبقى عندك اتنين ids لنفس المنظمة، والمقارنة بتقول إنهم مختلفين؟\n\nفي نظام فيه migration لسه ما خلصش، المنظمة الواحدة كان ليها id قديم وid معتمد جديد. الـ dashboard كان واخد باله: أي id بيعدّي على mapper يتحوّل للمعتمد قبل أي query.\n\nالمشكلة إن السيرفر ما كانش بيعمل نفس الخطوة.\n\nدالة تسجيل الدخول كانت بتسك custom claim فيه الـ id الخام، والبلاغات متخزنة بالـ id المعتمد. والتحقق، سواء في Cloud Function أو Firestore rule، كان strict equality.\n\nالنتيجة: طابور البلاغات بيظهر لأن القراءة بتتحقق بالـ uid، لكن كل إجراء بيرجع permission-denied. والأصعب إن الرفض كان برسالة عامة، فالسبب مش باين.\n\nاللي عملناه:\n- نسخة server من الـ mapper، وعليها تعليق صريح إنها لازم تفضل متزامنة مع نسخة Dart.\n- الـ id بيتحوّل للمعتمد قبل سك الـ claim، فالـ rule تقدر تفضل exact match.\n- دالة sameOrganization بدل === في أي مقارنة بين claim وid متخزن.\n- كل فرع رفض بقى له سطر log مستقل بيقول السبب.\n\nوبعدها نفس الغلطة ظهرت على الكلاينت في تسجيل الدخول واسترجاع الجلسة، واتصلحت بنفس الفكرة: مقارنة بتفهم الـ aliases بدل ==.\n\nالدرس: أثناء أي migration، الهوية مش قيمة واحدة. أي == على id في الفترة دي يستاهل مراجعة. وأي رفض صلاحية من غير سبب مكتوب في الـ log هيكلفك ساعات.\n\nعندكم migration شغال دلوقتي؟ راجعتوا مقارنات الـ ids فيه؟\n\n#Firebase #DataMigration #Authorization #BackendDevelopment"
+  },
+  {
+    id: "post8",
+    tag: "#8_tricky_job",
+    topic: "FLUTTER",
+    video: "videos/post8.mp4",
+    poster: "videos/post8.jpg",
+    caption: "#8_tricky_job\n\n5 طلبات رجعوا 401 في نفس اللحظة. التطبيق هيعمل login كام مرة؟\n\nلو الإجابة 5، يبقى عندك 5 توكنات بتلغي بعض، والطلبات المعادة ممكن تفشل تاني.\n\nفي تطبيق موبايل شغال على API gateway، الموضوع كان أعقد شوية:\n- الـ JWT بيتبعت في الـ header، وفيه employee token تاني جوه الـ body.\n- فشل الجلسة بييجي بـ3 أشكال: 401 حقيقي، أو HTTP 200 والرسالة بتقول إن التوكن انتهى، أو HTTP 200 والرسالة بتقول إن التوكن مش مطابق لأن الحساب اتفتح على جهاز تاني.\n\nالحالة التالتة مش انتهاء جلسة. لو عملت re-login تلقائي فيها، هتطرد الجهاز التاني. التصرف الصح هو logout مع رسالة واضحة.\n\nاللي عملناه:\n- Single-flight lock: أول طلب يفشل بيبدأ re-login، وكل الطلبات التانية بتستنى نفس الـ Future. الفكرة في سطر واحد:\n_ongoingReAuth ??= reAuthenticate().whenComplete(...)\n- طلب الـ login بيتبعت من Dio منفصل من غير interceptors، علشان ما يحصلش recursion.\n- كل طلب ليه إعادة واحدة بس، محمية بـ flag. لو فشل تاني، logout.\n- التوكن الجديد بيتحط في الطلب المعاد، في الـ header وكمان في الـ body أو الـ query حسب نوع الطلب.\n- الـ logout نفسه single-flight، علشان المستخدم ما يشوفش 3 شاشات login ورا بعض.\n- منطق التفرقة بين الحالات التلاتة في class واحد، ومتغطي بـ unit tests.\n\nالدرس: الـ concurrency مش بس في الـ isolates والـ streams. أي حاجة ممكن تحصل مرتين في نفس الوقت، زي re-login أو logout، محتاجة lock.\n\nعندكم حماية من إن أكتر من طلب يجدد التوكن في نفس الوقت؟\n\n#Flutter #Dio #Concurrency #MobileDevelopment"
+  },
+  {
+    id: "post9",
+    tag: "#9_tricky_job",
+    topic: "FIREBASE",
+    video: "videos/post9.mp4",
+    poster: "videos/post9.jpg",
+    caption: "#9_tricky_job\n\nمين يقرر البلاغ يروح لمين؟\n\nلو الإجابة \"التطبيق\"، يبقى أي حد عدّل التطبيق يقدر يبعت البلاغ بعيد عن المشرفين اللي المفروض يشوفوه.\n\nفي منصة Flutter + Firebase فيها محتوى بيكتبه المستخدمين، كل بلاغ لازم يوصل لمشرفي منظمة معينة أو لفريق المنصة.\n\nاللي عملناه:\n- الكلاينت مش بيكتب organizationId خالص. الـ Firestore rules بتسمح بقائمة حقول محددة بـ keys().hasOnly، وحقول التوجيه مش منها.\n- البلاغ مقفول قدام أي update أو delete من الكلاينت.\n- Cloud Function اسمها onReportCreated هي الكاتب الوحيد للمنظمة والمشرفين والأولوية. ولو مفيش منظمة، البلاغ بيروح لفريق المنصة، ما بيتسابش فاضي.\n- عدادات البلاغات المعلقة بتكتبها الـ functions بس.\n- إجراء الإشراف نفسه callable بيعمل الإجراء وتغيير الحالة والـ history في transaction واحد.\n\nوبعدها جه أكبر درس.\n\nطابور البلاغات كان فاضي على الويب والموبايل، والبلاغات بتتسجل عادي.\n\nالسبب: الـ trigger عمره ما اتعمله deploy. الكود موجود وبيعمل compile، بس مش على الإنتاج. أول ما شغّلنا firebase functions:list، كل الـ functions التانية كانت موجودة إلا functions الإشراف.\n\nولأن الكلاينت مش بيكتب المنظمة بالتصميم، كل البلاغات اتسجلت من غير توجيه، والـ query المتفلترة رجّعت صفر.\n\nالإصلاح كان deploy للـ rules والـ indexes والـ functions، وbackfill للبلاغات القديمة.\n\nالدرس: لما تنقل مسؤولية للسيرفر، الـ deploy نفسه بيبقى جزء من صحة النظام. ولو نفس العطل ظاهر على الويب والموبايل، دوّر في الحاجة المشتركة بينهم الأول.\n\n#Firebase #Firestore #Security #Flutter"
+  },
+  {
+    id: "post10",
+    tag: "#10_tricky_job",
+    topic: "FIREBASE",
+    video: "videos/post10.mp4",
+    poster: "videos/post10.jpg",
+    caption: "#10_tricky_job\n\nإزاي تمنع حد يبعتلك رسايل، من غير ما يعرف إنك عملتله block؟\n\nApp Store بيطلب من أي تطبيق فيه محتوى من المستخدمين إنه يبقى فيه block. الشرط اللي محدش بيقوله في المتطلبات: المحظور ما يعرفش إنه اتحظر.\n\nتلات حلول بتتاخد بسرعة، وتلاتتهم فيهم مشكلة:\n- الحظر في الواجهة بس: أي نسخة معدّلة من التطبيق بتبعت عادي.\n- السيرفر يرد \"إنت محظور\": كده سلّمت المعلومة للطرف الغلط.\n- قايمة المحظورين تبقى مقروءة للطرفين: التاني يستنتج من غير ما حد يقوله.\n\nاللي عملناه:\n- قايمة blockedUsers تحت كل مستخدم، صاحبها بس اللي يقراها.\n- قاعدة الإرسال في المحادثة الفردية بتستخدم exists() على قايمة حظر الطرف التاني.\n- أهم نقطة: exists() جوه القواعد مش خاضعة لقواعد القراءة. يعني القاعدة تقدر تشوف document المستخدم نفسه ما يقدرش يقراه.\n- الفحص على المحادثات الفردية بس، لأن كل exists() ليها تكلفة.\n- وكل block بيكتب إشارة في collection ما يقراهاش غير الـ Super Admin. block واحد مش بلاغ، لكن عدد كبير منهم على حساب واحد إشارة مهمة لفريق الإشراف.\n\nالدرس: الخصوصية والأمان بيتعارضوا. السيرفر محتاج يعرف، والطرف التاني لأ. والقواعد هي اللي بتفصل بينهم.\n\nإنت بتحل الحالة دي إزاي؟ سيرفر يقرر، ولا العميل يشوف كل حاجة؟\n\n#Firebase #Security #Privacy #Flutter"
   },
   {
     id: "post11",
@@ -73,29 +93,7 @@ const POSTS = [
     topic: "FLUTTER",
     video: "videos/post11.mp4",
     poster: "videos/post11.jpg",
-    caption: `#11_tricky_job
-الـ UI مش بيتحدث بعد ما غيّرت الـ state؟ المشكلة في ==
-FLUTTER | مستوى: مبتدئ لمتوسط
-
-عاوز الشاشة تتحدث لما الـ state يتغير، بـ freezed بدل == بإيدي.
-
-ليه؟ Bloc و Cubit بيقارنوا الـ state الجديد بالقديم. لو == بتقول إنهم متساويين، الـ state بيتتجاهل والشاشة ما بتتحدثش (ده مكتوب في توثيق Bloc الرسمي).
-
-المشكلة: ضفت حقل ونسيته في == اللي كتبتها بإيدك. التغيير في الحقل ده ما بيوصلش للشاشة، ومفيش error.
-
-الحل: freezed بتولّد == و hashCode و toString و copyWith من تعريف الكلاس. أي حقل جديد بيدخل في المقارنة لوحده.
-
-الخطوات:
-- أضف freezed_annotation، وفي dev: freezed و build_runner.
-- اكتب الكلاس بـ @freezed و factory constructor.
-- حط السطر: part 'user.freezed.dart';
-- شغّل: dart run build_runner build -d
-
-ملحوظة: بعد كل تعديل على الكلاس شغّل الـ generator تاني.
-
-انت بتكتب == بإيدك ولا بتستخدم generator؟
-
-#Flutter #Dart #Bloc #FlutterDev`
+    caption: "#11_tricky_job\nالـ UI مش بيتحدث بعد ما غيّرت الـ state؟ المشكلة في ==\nFLUTTER | مستوى: مبتدئ لمتوسط\n\nعاوز الشاشة تتحدث لما الـ state يتغير، بـ freezed بدل == بإيدي.\n\nليه؟ Bloc و Cubit بيقارنوا الـ state الجديد بالقديم. لو == بتقول إنهم متساويين، الـ state بيتتجاهل والشاشة ما بتتحدثش (ده مكتوب في توثيق Bloc الرسمي).\n\nالمشكلة: ضفت حقل ونسيته في == اللي كتبتها بإيدك. التغيير في الحقل ده ما بيوصلش للشاشة، ومفيش error.\n\nالحل: freezed بتولّد == و hashCode و toString و copyWith من تعريف الكلاس. أي حقل جديد بيدخل في المقارنة لوحده.\n\nالخطوات:\n- أضف freezed_annotation، وفي dev: freezed و build_runner.\n- اكتب الكلاس بـ @freezed و factory constructor.\n- حط السطر: part 'user.freezed.dart';\n- شغّل: dart run build_runner build -d\n\nملحوظة: بعد كل تعديل على الكلاس شغّل الـ generator تاني.\n\nانت بتكتب == بإيدك ولا بتستخدم generator؟\n\n#Flutter #Dart #Bloc #FlutterDev"
   },
   {
     id: "post12",
@@ -103,26 +101,7 @@ FLUTTER | مستوى: مبتدئ لمتوسط
     topic: "JAVASCRIPT",
     video: "videos/post12.mp4",
     poster: "videos/post12.jpg",
-    caption: `#12_tricky_job
-عملت await جوه forEach والكود كمّل من غير ما يستنى؟
-
-JAVASCRIPT | مستوى: مبتدئ لمتوسط
-
-عاوز الكود يستنى كل save يخلص، بـ for...of بدل forEach(async).
-
-ليه؟ forEach مبيستناش الـ promises اللي بترجعها الـ callback. هو بيشغّل كل callback ويكمّل على طول، فالسطر اللي بعده بيتنفذ قبل ما الحفظ يخلص. ده مكتوب في توثيق MDN الرسمي.
-
-المشكلة: await جوه callback بتاع forEach بيوقف الـ callback ده بس، مش الـ loop ولا اللي بعده.
-
-الحل:
-- محتاج ترتيب؟ for...of مع await.
-- محتاج كلهم في نفس الوقت؟ await Promise.all(items.map(save)).
-
-ملحوظة: Promise.all بيشغّل الكل مرة واحدة، فمش مناسب لو الترتيب مهم أو لو في حد أقصى للطلبات.
-
-انت اتقابلت مع المشكلة دي قبل كده؟
-
-#JavaScript #AsyncAwait #WebDevelopment #Programming`
+    caption: "#12_tricky_job\nعملت await جوه forEach والكود كمّل من غير ما يستنى؟\n\nJAVASCRIPT | مستوى: مبتدئ لمتوسط\n\nعاوز الكود يستنى كل save يخلص، بـ for...of بدل forEach(async).\n\nليه؟ forEach مبيستناش الـ promises اللي بترجعها الـ callback. هو بيشغّل كل callback ويكمّل على طول، فالسطر اللي بعده بيتنفذ قبل ما الحفظ يخلص. ده مكتوب في توثيق MDN الرسمي.\n\nالمشكلة: await جوه callback بتاع forEach بيوقف الـ callback ده بس، مش الـ loop ولا اللي بعده.\n\nالحل:\n- محتاج ترتيب؟ for...of مع await.\n- محتاج كلهم في نفس الوقت؟ await Promise.all(items.map(save)).\n\nملحوظة: Promise.all بيشغّل الكل مرة واحدة، فمش مناسب لو الترتيب مهم أو لو في حد أقصى للطلبات.\n\nانت اتقابلت مع المشكلة دي قبل كده؟\n\n#JavaScript #AsyncAwait #WebDevelopment #Programming"
   },
   {
     id: "post13",
@@ -130,26 +109,7 @@ JAVASCRIPT | مستوى: مبتدئ لمتوسط
     topic: "JAVASCRIPT",
     video: "videos/post13.mp4",
     poster: "videos/post13.jpg",
-    caption: `#13_tricky_job
-عملت map(parseInt) وطلع [1, NaN, NaN]؟
-
-JAVASCRIPT | مستوى: مبتدئ لمتوسط
-
-عاوز تحوّل مصفوفة strings لأرقام، بـ parseInt(s, 10) بدل map(parseInt).
-
-ليه؟ map بتبعت للـ callback تلات حاجات: العنصر والـ index والمصفوفة. و parseInt بياخد تاني حاجة كـ radix، فالـ index بيتفهم كأنه الأساس. ده مكتوب في توثيق MDN الرسمي.
-
-المشكلة: parseInt("2", 1) بترجع NaN، لأن radix 1 مش مدعوم. فالنتيجة [1, NaN, NaN] ومفيش error.
-
-الحل:
-- ['1','2','3'].map((s) => parseInt(s, 10)) ترجع [1, 2, 3].
-- أو ['1','2','3'].map(Number).
-
-ملحوظة: Number بتقبل كمان الكسور والأس (مثلا "1.1")، لكن parseInt بتقطع عند أول رقم صحيح.
-
-انت اتقابلت مع المشكلة دي قبل كده؟
-
-#JavaScript #WebDevelopment #Programming #Frontend`
+    caption: "#13_tricky_job\nعملت map(parseInt) وطلع [1, NaN, NaN]؟\n\nJAVASCRIPT | مستوى: مبتدئ لمتوسط\n\nعاوز تحوّل مصفوفة strings لأرقام، بـ parseInt(s, 10) بدل map(parseInt).\n\nليه؟ map بتبعت للـ callback تلات حاجات: العنصر والـ index والمصفوفة. و parseInt بياخد تاني حاجة كـ radix، فالـ index بيتفهم كأنه الأساس. ده مكتوب في توثيق MDN الرسمي.\n\nالمشكلة: parseInt(\"2\", 1) بترجع NaN، لأن radix 1 مش مدعوم. فالنتيجة [1, NaN, NaN] ومفيش error.\n\nالحل:\n- ['1','2','3'].map((s) => parseInt(s, 10)) ترجع [1, 2, 3].\n- أو ['1','2','3'].map(Number).\n\nملحوظة: Number بتقبل كمان الكسور والأس (مثلا \"1.1\")، لكن parseInt بتقطع عند أول رقم صحيح.\n\nانت اتقابلت مع المشكلة دي قبل كده؟\n\n#JavaScript #WebDevelopment #Programming #Frontend"
   },
   {
     id: "post14",
@@ -157,26 +117,6 @@ JAVASCRIPT | مستوى: مبتدئ لمتوسط
     topic: "PYTHON",
     video: "videos/post14.mp4",
     poster: "videos/post14.jpg",
-    caption: `#14_tricky_job
-نادّيت الدالة مرتين وLIST القيمة الافتراضية فضلت تكبر؟
-
-PYTHON | مستوى: مبتدئ لمتوسط
-
-عاوز كل نداء يبدأ بـ list فاضية، بـ None كقيمة افتراضية بدل [].
-
-ليه؟ القيمة الافتراضية بتتحسب مرة واحدة بس، وقت تعريف الدالة. لو هي list أو dict، نفس الـ object بيتستخدم في كل النداءات. ده تحذير مكتوب في توثيق Python الرسمي.
-
-المشكلة: add(1) بترجع [1]، وبعدها add(2) بترجع [1, 2] مش [2]. ومفيش error.
-
-الحل:
-def add(x, items=None):
-    if items is None:
-        items = []
-    items.append(x)
-    return items
-
-انت اتقابلت مع المشكلة دي قبل كده؟
-
-#Python #Programming #CodingTips #Backend`
+    caption: "#14_tricky_job\nنادّيت الدالة مرتين وLIST القيمة الافتراضية فضلت تكبر؟\n\nPYTHON | مستوى: مبتدئ لمتوسط\n\nعاوز كل نداء يبدأ بـ list فاضية، بـ None كقيمة افتراضية بدل [].\n\nليه؟ القيمة الافتراضية بتتحسب مرة واحدة بس، وقت تعريف الدالة. لو هي list أو dict، نفس الـ object بيتستخدم في كل النداءات. ده تحذير مكتوب في توثيق Python الرسمي.\n\nالمشكلة: add(1) بترجع [1]، وبعدها add(2) بترجع [1, 2] مش [2]. ومفيش error.\n\nالحل:\ndef add(x, items=None):\n    if items is None:\n        items = []\n    items.append(x)\n    return items\n\nانت اتقابلت مع المشكلة دي قبل كده؟\n\n#Python #Programming #CodingTips #Backend"
   }
 ];
