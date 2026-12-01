@@ -90,5 +90,33 @@ JAVASCRIPT | مستوى: مبتدئ لمتوسط
 انت اتقابلت مع المشكلة دي قبل كده؟
 
 #JavaScript #WebDevelopment #Programming #Frontend`
+  },
+  {
+    id: "post14",
+    tag: "#14_tricky_job",
+    topic: "PYTHON",
+    video: "videos/post14.mp4",
+    poster: "videos/post14.jpg",
+    caption: `#14_tricky_job
+نادّيت الدالة مرتين وLIST القيمة الافتراضية فضلت تكبر؟
+
+PYTHON | مستوى: مبتدئ لمتوسط
+
+عاوز كل نداء يبدأ بـ list فاضية، بـ None كقيمة افتراضية بدل [].
+
+ليه؟ القيمة الافتراضية بتتحسب مرة واحدة بس، وقت تعريف الدالة. لو هي list أو dict، نفس الـ object بيتستخدم في كل النداءات. ده تحذير مكتوب في توثيق Python الرسمي.
+
+المشكلة: add(1) بترجع [1]، وبعدها add(2) بترجع [1, 2] مش [2]. ومفيش error.
+
+الحل:
+def add(x, items=None):
+    if items is None:
+        items = []
+    items.append(x)
+    return items
+
+انت اتقابلت مع المشكلة دي قبل كده؟
+
+#Python #Programming #CodingTips #Backend`
   }
 ];
