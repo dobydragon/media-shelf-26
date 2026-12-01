@@ -8,6 +8,37 @@
 //   caption the full caption INCLUDING hashtags; the copy button copies this verbatim
 const POSTS = [
   {
+    id: "post5",
+    tag: "#5_tricky_job",
+    topic: "FLUTTER",
+    video: "videos/post5.mp4",
+    poster: "videos/post5.jpg",
+    caption: `#5_tricky_job
+
+شاشة بتعرض كل البيانات صح.. وكل زرار فيها بيرجّع "مش مسموح لك". إزاي الاتنين يحصلوا مع بعض؟
+
+ده اللي حصل في لوحة إشراف على المحتوى لتطبيق Flutter + Firebase اشتغلنا عليه. المشرف يفتح طابور البلاغات، يلاقيه كامل. يضغط أي إجراء، يرجع الخطأ: الجلسة مالهاش moderation role.
+
+السبب إن القراءة والكتابة كانوا بيتحققوا بطريقتين مختلفتين:
+- القراءة: Firestore rule بتطابق الـ uid.
+- الكتابة: callable بتشترط custom claim اسمه role جوه الـ ID token.
+
+والجلسة كانت anonymous، والـ claim بيتسك وقت الدخول ومش بيظهر في التوكن إلا بعد force refresh. ولقينا 3 طرق توصّل لجلسة من غير role: مسار فتح مباشر من غير refresh، وفشل سك الـ claim كان بيتبلع بصمت، والـ uid ممكن يتغير في cold start.
+
+الحل السهل "اعمل logout وادخل تاني" كان هيخفي العَرَض بس. فعملنا العكس: الجلسة بتصلّح نفسها.
+- قبل أي إجراء، خطوة ensure بتتأكد إن الـ claim موجود فعلًا في التوكن: getIdTokenResult مع force refresh، ومحاولة تانية بعد 350ms لأن الـ claim بياخد لحظة على ما يوصل.
+- لو السيرفر رجّع "missing moderation role" تحديدًا، بنعيد سك الـ claim وبنعيد الإجراء مرة واحدة بس.
+- والسيناريو متغطي بـ unit test.
+
+النتيجة: الجلسة بتصلّح نفسها بدل ما المشرف يقف قدام رسالة مالهاش معنى. والإصلاح كله على الكلاينت، من غير ما نلمس الـ backend.
+
+الدرس: نجاح القراءة مش دليل إن الجلسة سليمة. لو القراءة والكتابة بيتحققوا بآليتين مختلفتين، لازم تختبر كل واحدة لوحدها.
+
+انتوا بتتعاملوا إزاي مع الـ custom claims اللي بتتسك بعد تسجيل الدخول؟
+
+#Flutter #Firebase #Authorization #SoftwareEngineering`
+  },
+  {
     id: "post11",
     tag: "#11_tricky_job",
     topic: "FLUTTER",
