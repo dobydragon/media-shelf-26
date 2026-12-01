@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>فيديوهات لينكد إن — قائمة النشر</title>
+<style>
+  :root {
+    --bg: #0b1220;
+    --card: #111a2e;
+    --card2: #0d1526;
+    --line: #1e2a45;
+    --txt: #e2e8f0;
+    --dim: #8b9bb8;
+    --blue: #38bdf8;
+    --green: #22c55e;
+    --amber: #f59e0b;
+    --red: #ef4444;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--txt);
+    font-family: -apple-system, "Segoe UI", Tahoma, "Noto Kufi Arabic", Arial, sans-serif;
+    line-height: 1.7;
+    padding: 16px 12px 64px;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  header.page { text-align: center; padding: 18px 0 6px; }
+  header.page h1 { font-size: 22px; font-weight: 800; }
+  header.page p { color: var(--dim); font-size: 13px; margin-top: 4px; }
+  .count {
+    display: inline-block; margin-top: 10px; padding: 4px 14px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+    font-size: 13px; color: var(--blue);
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    margin-top: 20px; overflow: hidden;
+  }
+  .card .head {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    padding: 14px 14px 10px;
+  }
+  .tag { font-weight: 800; font-size: 15px; direction: ltr; }
+  .chip {
+    background: #0a66c222; color: var(--blue); border: 1px solid #0a66c255;
+    font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 999px;
+    direction: ltr;
+  }
+  video {
+    display: block; width: 100%; background: #000;
+  }
+  .actions {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 14px 4px;
+  }
+  button, a.btn {
+    appearance: none; border: 1px solid var(--line); border-radius: 12px;
+    background: var(--card2); color: var(--txt);
+    font-family: inherit; font-size: 14px; font-weight: 700;
+    padding: 12px 8px; cursor: pointer; text-align: center; text-decoration: none;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:active, a.btn:active { transform: scale(.97); }
+  .btn-copy { border-color: #0a66c288; color: var(--blue); }
+  .btn-copy.done { border-color: var(--green); color: var(--green); }
+  .btn-pub { border-color: #22c55e66; color: var(--green); grid-column: 1 / -1; }
+  .btn-pub.undo { border-color: #f59e0b66; color: var(--amber); }
+  .caption {
+    margin: 10px 14px 16px; padding: 14px;
+    background: var(--card2); border: 1px solid var(--line); border-radius: 12px;
+    white-space: pre-wrap; word-break: break-word;
+    font-size: 14px; color: #cbd5e1; user-select: text; -webkit-user-select: text;
+    unicode-bidi: plaintext;
+  }
+  .caption .hash { color: var(--blue); }
+  .published-section { margin-top: 28px; }
+  .published-section summary {
+    cursor: pointer; color: var(--dim); font-size: 14px; text-align: center;
+    padding: 10px; list-style: none;
+  }
+  .published-section summary::-webkit-details-marker { display: none; }
+  .card.is-pub { opacity: .55; }
+  .empty {
+    text-align: center; color: var(--dim); margin-top: 40px; font-size: 15px;
+  }
+  .note { text-align: center; color: #56637e; font-size: 12px; margin-top: 34px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="page">
+    <h1>فيديوهات لينكد إن</h1>
+    <p>الفيديو، الكابشن، وزر النسخ — كل بوست جاهز للنشر</p>
+    <span class="count" id="count"></span>
+  </header>
+  <main id="queue"></main>
+  <details class="published-section" id="pubSection" hidden>
+    <summary id="pubSummary"></summary>
+    <div id="published"></div>
+  </details>
+  <div class="empty" id="empty" hidden>مفيش بوستات في الانتظار 🎉</div>
+  <p class="note">صفحة خاصة — للاستخدام الشخصي فقط</p>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  "use strict";
+  var LS_KEY = "publishedPosts";
+  function getPublished() {
+    try { return JSON.parse(localStorage.getItem(LS_KEY)) || []; }
+    catch (e) { return []; }
+  }
+  function setPublished(list) {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+
+  function esc(s) {
+    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function linkifyHashtags(s) {
+    return esc(s).replace(/#[\w\u0600-\u06FF_]+/g, function (m) {
+      return '<span class="hash">' + m + "</span>";
+    });
+  }
+
+  function buildCard(post, isPub) {
+    var card = document.createElement("article");
+    card.className = "card" + (isPub ? " is-pub" : "");
+    card.id = "card-" + post.id;
+
+    var head = document.createElement("div");
+    head.className = "head";
+    head.innerHTML = '<span class="tag">' + esc(post.tag) + "</span>" +
+      (post.topic ? '<span class="chip">' + esc(post.topic) + "</span>" : "");
+    card.appendChild(head);
+
+    var v = document.createElement("video");
+    v.setAttribute("controls", "");
+    v.setAttribute("playsinline", "");
+    v.setAttribute("preload", "metadata");
+    if (post.poster) v.setAttribute("poster", post.poster);
+    v.src = post.video;
+    card.appendChild(v);
+
+    var actions = document.createElement("div");
+    actions.className = "actions";
+
+    var dl = document.createElement("a");
+    dl.className = "btn";
+    dl.href = post.video;
+    dl.setAttribute("download", post.tag.replace("#", "") + ".mp4");
+    dl.textContent = "⬇ تحميل الفيديو";
+    actions.appendChild(dl);
+
+    var copy = document.createElement("button");
+    copy.className = "btn-copy";
+    copy.type = "button";
+    copy.textContent = "📋 نسخ الكابشن";
+    copy.addEventListener("click", function () {
+      function ok() {
+        copy.textContent = "✔ اتنسخ";
+        copy.classList.add("done");
+        setTimeout(function () {
+          copy.textContent = "📋 نسخ الكابشن";
+          copy.classList.remove("done");
+        }, 1800);
+      }
+      function legacy() {
+        var ta = document.createElement("textarea");
+        ta.value = post.caption;
+        ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); ok(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(post.caption).then(ok, legacy);
+      } else { legacy(); }
+    });
+    actions.appendChild(copy);
+
+    var pub = document.createElement("button");
+    pub.type = "button";
+    if (isPub) {
+      pub.className = "btn-pub undo";
+      pub.textContent = "↩ تراجع — لسه ما اتنشرش";
+      pub.addEventListener("click", function () { markPublished(post.id, false); });
+    } else {
+      pub.className = "btn-pub";
+      pub.textContent = "✅ تم النشر";
+      pub.addEventListener("click", function () {
+        if (window.confirm("اتنشر فعلاً؟ هيتنقل لقائمة المنشور.")) markPublished(post.id, true);
+      });
+    }
+    actions.appendChild(pub);
+    card.appendChild(actions);
+
+    var cap = document.createElement("div");
+    cap.className = "caption";
+    cap.innerHTML = linkifyHashtags(post.caption);
+    card.appendChild(cap);
+
+    return card;
+  }
+
+  function render() {
+    var published = getPublished();
+    var q = document.getElementById("queue");
+    var p = document.getElementById("published");
+    q.innerHTML = ""; p.innerHTML = "";
+    var waiting = 0;
+    POSTS.forEach(function (post) {
+      var isPub = published.indexOf(post.id) !== -1;
+      if (isPub) { p.appendChild(buildCard(post, true)); }
+      else { q.appendChild(buildCard(post, false)); waiting++; }
+    });
+    document.getElementById("empty").hidden = waiting !== 0;
+    document.getElementById("count").textContent =
+      waiting === 0 ? "القائمة فاضية" : waiting + " في الانتظار";
+    var pubSection = document.getElementById("pubSection");
+    pubSection.hidden = published.length === 0;
+    document.getElementById("pubSummary").textContent =
+      "المنشور (" + published.length + ") — اضغط للعرض";
+  }
+
+  window.markPublished = function (id, on) {
+    var list = getPublished();
+    if (on && list.indexOf(id) === -1) list.push(id);
+    if (!on) list = list.filter(function (x) { return x !== id; });
+    setPublished(list);
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  render();
+})();
+</script>
+</body>
+</html>
