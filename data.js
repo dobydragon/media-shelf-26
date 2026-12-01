@@ -8,6 +8,35 @@
 //   caption the full caption INCLUDING hashtags; the copy button copies this verbatim
 const POSTS = [
   {
+    id: "post1",
+    tag: "#1_tricky_job",
+    topic: "FLUTTER",
+    video: "videos/post1.mp4",
+    poster: "videos/post1.jpg",
+    caption: `#1_tricky_job
+
+الـ repository فيه try/catch حوالين كل نداء Firestore. ومع كده، خطأ وصل للشاشة كـ "حصلت مشكلة"، ومفيش أي حاجة عنه في الـ log.
+
+إزاي؟
+
+في تطبيق طلبات توصيل، قائمة الطلبات بتتعرض live عن طريق snapshots(). الـ query بتفلتر على العميل أو السائق، ومترتبة بتاريخ الإنشاء.
+
+الـ query دي محتاجة composite index، وكان ناقص على الإنتاج.
+
+المشكلة إن الـ try/catch في الـ repository بيلف حوالين الـ Future calls بس. الـ stream بيرجع على طول من غير مشاكل، والخطأ بيحصل بعدين جوه الـ stream نفسه. فالـ catch عمره ما شافه.
+
+الخطأ وصل لـ onError في الـ Cubit، وهناك اتحوّل لرسالة عامة من غير ما يتسجل. فالمستخدم شايف مشكلة، والمطوّر مش شايف أي سبب.
+
+اللي عملناه:
+- logging صريح في الـ onError بتاع كل stream subscription في الـ Cubits، ومعاه تعليق إن الأخطاء دي مش بتعدّي على الـ try/catch بتاع الـ repository.
+- إضافة الـ composite indexes الناقصة.
+- رسالة Firestore بتاعة الـ index الناقص فيها لينك إنشائه، فالـ log بقى بيوصلنا للحل على طول.
+
+الدرس: الـ try/catch بيحمي اللحظة اللي بتنادي فيها الـ function. الـ stream بيعيش بعدها، وأخطاؤه محتاجة مكان تاني تتسجل فيه.
+
+#Flutter #Firebase #Streams #ErrorHandling`
+  },
+  {
     id: "post5",
     tag: "#5_tricky_job",
     topic: "FLUTTER",
