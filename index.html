@@ -110,6 +110,15 @@
 (function () {
   "use strict";
   var LS_KEY = "publishedPosts";
+  // one-time fix (v2): posts 12-15 were marked published by mistake; reset them to pending
+  try {
+    if (!localStorage.getItem("fix12_15_v2")) {
+      var cur = JSON.parse(localStorage.getItem(LS_KEY)) || [];
+      cur = cur.filter(function (x) { return ["post12","post13","post14","post15"].indexOf(x) === -1; });
+      localStorage.setItem(LS_KEY, JSON.stringify(cur));
+      localStorage.setItem("fix12_15_v2", "1");
+    }
+  } catch (e) {}
   function getPublished() {
     try { return JSON.parse(localStorage.getItem(LS_KEY)) || []; }
     catch (e) { return []; }
