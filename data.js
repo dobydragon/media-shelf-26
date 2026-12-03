@@ -199,5 +199,77 @@ const POSTS = [
     video: "videos/post23.mp4",
     poster: "videos/post23.jpg",
     caption: "#23_tricky_job\nالروبوت بيبوظ بعد 50 يوم؟\nARDUINO | مستوى: متوسط\nmillis() بترجع unsigned long 32-bit، فبترجع لصفر بعد حوالي 49.7 يوم. لو كودك بيقارن now >= start + interval، الجمع بيعدّي الحد وبعدها التوقيت بيبوظ.\nالحل: قارن بالطرح: if (millis() - start >= interval). الطرح بيشتغل صح حتى بعد الـ overflow، فالكود يفضل شغال شهور.\nجربت تسيب مشروع Arduino شغال أكتر من شهر؟\n#Arduino #Embedded #Electronics #IoT #Neo #tricky_job"
+  },
+  {
+    id: "post24",
+    tag: "#24_tricky_job",
+    topic: "FLUTTER",
+    date: "الاثنين 14 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post24.mp4",
+    poster: "videos/post24.jpg",
+    caption: "#24_tricky_job\nListView جوه Column بيوقع؟\nFLUTTER | مستوى: مبتدئ\nالـ Column بتدّي ولادها ارتفاع غير محدود، والـ ListView بتحاول تاخد كل الارتفاع، فبتطلع الشاشة الحمرا: Vertical viewport was given unbounded height. (docs.flutter.dev/testing/common-errors)\nالحل: لف الـ ListView بـ Expanded. مثال: الشاشة 800 والـ header 100، فالـ ListView ياخد 700. ولو الليست صغيرة، استخدم shrinkWrap.\nعندك ListView جوه Column من غير Expanded؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    id: "post25",
+    tag: "#25_tricky_job",
+    topic: "JAVASCRIPT",
+    date: "الثلاثاء 15 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post25.mp4",
+    poster: "videos/post25.jpg",
+    caption: "#25_tricky_job\ntypeof null بترجع \"object\"؟\nJAVASCRIPT | مستوى: مبتدئ\nالشرط typeof value === \"object\" بيعدّي null كمان، وبعدها قراءة value.name بتوقع الكود: Cannot read properties of null. ده سلوك من أول نسخة من JavaScript وموثق في MDN (typeof).\nالحل: value !== null && typeof value === \"object\".\nاتخبطت في null في check عندك قبل كده؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+  },
+  {
+    id: "post26",
+    tag: "#26_tricky_job",
+    topic: "PYTHON",
+    date: "الأربعاء 16 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post26.mp4",
+    poster: "videos/post26.jpg",
+    caption: "#26_tricky_job\nlambda في loop: نفس القيمة؟\nPYTHON | مستوى: متوسط\nfs.append(lambda: x) في loop بيدّيك [2, 2, 2] بدل [0, 1, 2]، لأن الـ lambda بتحفظ اسم x مش قيمته، وبتقراه وقت النداء بعد ما الـ loop خلصت. (Python FAQ: lambdas defined in a loop)\nالحل: lambda x=x: x، فالقيمة بتتثبت وقت التعريف.\nعندك lambdas جوه loop؟ راجعها.\n#Python #Programming #Coding #Backend #Neo #tricky_job"
+  },
+  {
+    id: "post27",
+    tag: "#27_tricky_job",
+    topic: "SQL",
+    date: "الخميس 17 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post27.mp4",
+    poster: "videos/post27.jpg",
+    caption: "#27_tricky_job\nليه NOT IN رجّعت فاضي؟\nSQL | مستوى: متوسط\nلو القايمة جواها NULL واحد، NOT IN بترجّع NULL مش true، والـ WHERE بتقبل true بس، فكل الصفوف بتتشال. ده موثق في PostgreSQL (Row and Array Comparisons).\nالحل: استخدم NOT EXISTS، أو شيل الـ NULL بـ WHERE cid IS NOT NULL.\nquery رجعت فاضي من غير سبب قبل كده؟\n#SQL #PostgreSQL #Database #Backend #Neo #tricky_job"
+  },
+  {
+    id: "post28",
+    tag: "#28_tricky_job",
+    topic: "GIT",
+    date: "الجمعة 18 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post28.mp4",
+    poster: "videos/post28.jpg",
+    caption: "#28_tricky_job\nليه .gitignore مش بيشتغل؟\nGIT | مستوى: مبتدئ\nالـ gitignore بيتجاهل الملفات اللي Git مش متابعها بس. لو الملف اتعمله commit قبل كده، هيفضل متتبع حتى لو كتبته في .gitignore. (git-scm.com/docs/gitignore)\nالحل: git rm --cached .env ثم commit. ولو فيه سر اترفع، غيّره لأنه لسه في التاريخ.\nحصل إنك رفعت .env بالغلط؟\n#Git #GitHub #Programming #Security #Neo #tricky_job"
+  },
+  {
+    id: "post29",
+    tag: "#29_tricky_job",
+    topic: "C",
+    date: "السبت 19 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post29.mp4",
+    poster: "videos/post29.jpg",
+    caption: "#29_tricky_job\nsizeof على array بترجع 8؟\nC | مستوى: متوسط\nلما الـ array تتبعت لـ function بتتحول لـ pointer، فـ sizeof(a) جوه الـ function بيقيس الـ pointer نفسه (8 bytes) مش الـ array. يعني 8 / 4 = 2 بدل 10. (cppreference: array to pointer conversion)\nالحل: ابعت الطول كـ parameter: void f(int *a, size_t n).\nقبل ما تحسب sizeof جوه function، ده array ولا pointer؟\n#C #Embedded #Programming #Coding #Neo #tricky_job"
+  },
+  {
+    id: "post30",
+    tag: "#30_tricky_job",
+    topic: "CSS",
+    date: "الأحد 20 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post30.mp4",
+    poster: "videos/post30.jpg",
+    caption: "#30_tricky_job\nz-index: 999 مش شغال؟\nCSS | مستوى: متوسط\nz-index بيشتغل على العناصر اللي ليها position، وكل stacking context بيرتّب جواه لوحده، فـ 999 جوه parent أقل مش هتعدّي parent أعلى. (MDN: z-index)\nالحل: position: relative على العنصر، وبص على الـ parents مين عامل context.\nبتزود رقم الـ z-index ولا بتدوّر على السبب؟\n#CSS #WebDev #Frontend #Programming #Neo #tricky_job"
+  },
+  {
+    id: "post31",
+    tag: "#31_tricky_job",
+    topic: "FIREBASE",
+    date: "الاثنين 21 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post31.mp4",
+    poster: "videos/post31.jpg",
+    caption: "#31_tricky_job\nFirestore بترفض query؟\nFIREBASE | مستوى: متوسط\nالـ security rules مش filters. Firestore بيفحص الـ query نفسها قبل ما يقرا أي document، فلو الـ query ممكن تطلب document مش مسموح، بيرفضها كلها. (firebase.google.com/docs/firestore/security/rules-query)\nالحل: where(\"ownerId\", \"==\", uid) عشان الـ query نفسها تطابق الـ rule.\nبتكتب الـ query الأول ولا الـ rule؟\n#Firebase #Firestore #Flutter #Backend #Neo #tricky_job"
   }
 ];
