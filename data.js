@@ -123,8 +123,81 @@ const POSTS = [
     id: "post15",
     tag: "#15_tricky_job",
     topic: "EMBEDDED",
+    date: "السبت 5 ديسمبر · 12:00 ظهرًا",
     video: "videos/post15.mp4",
     poster: "videos/post15.jpg",
     caption: "#15_tricky_job\n\nعندك روبوت، والـ encoder المفروض أهم مقاطعة في النظام. بس لو بصيت على الأرقام، هتلاقي حاجة غريبة: الرقم الصغير هو اللي بيكسب.\n\nEMBEDDED | مستوى: متوسط\n\nفي ARM Cortex-M، أولوية المقاطعة بتتقاس بالرقم، بس العكس اللي أغلب الناس متوقعاه: الرقم الأصغر هو الأولوية الأعلى. يعني صفر أعلى من 255، مش أقل. ولما مقاطعتين يجوا في نفس اللحظة، الـ NVIC بيخدم الرقم الأصغر الأول.\n\nوالفخ الأكبر مش في الاتجاه، الفخ في البتات. مش كل الـ 8 بتات متنفذة في الشريحة. لو عندك 4 بتات بس، وكتبت 16، القيمة بتلتف وتطلع صفر. فالمقاطعة اللي كنت ناوي تخليها منخفضة، بقت أعلى مقاطعة في النظام، من غير أي تحذير.\n\nفي روبوت، ده معناه إن الـ encoder بتاعك ممكن يستنى، ومقاطعة ما تستاهلش توقف كل حاجة. أولوية غلط تعني سنسور بيتأخر والمتحكم بيتصرف في اللحظة الغلط.\n\nالدرس: قبل ما تحدد أولوياتك، اعرف اتجاه المقارنة، واعرف كام بت متنفذ فعلًا في الشريحة بتاعتك.\n\nواجهتك أولوية مقاطعة اتلفّت قبل كده؟\n\n#Embedded #ARM #CortexM #Robotics"
+  },
+  {
+    id: "post16",
+    tag: "#16_tricky_job",
+    topic: "FLUTTER",
+    date: "الأحد 6 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post16.mp4",
+    poster: "videos/post16.jpg",
+    caption: "#16_tricky_job\nليه const بيخلي تطبيقك أسرع من غير ما تعمل حاجة؟\n\nFLUTTER | مستوى: مبتدئ\n\nعاوز frames أسرع من غير ما تكتب سطر منطق واحد؟ حط const قدام الـ widgets الثابتة.\n\nليه؟ الـ const constructor بيعمل instance واحد بيتخزن ويتعاد استخدامه. في الـ rebuild الجاي، Flutter بيشوف إنه نفس الـ widget بالظبط، فبيسيبه من غير ما يبنيه تاني. من غير const، كل rebuild بيعمل object جديد حتى لو مفيش حاجة اتغيرت. ده مكتوب في الـ lint الرسمي prefer_const_constructors.\n\nالمشكلة: ناس كتير بتنسى const، فبتدفع تكلفة build في كل setState على widgets ثابتة مالهاش لازمة.\n\nالحل:\n- أي widget ثابت في الشجرة: const قدام الـ constructor.\n- فعّل prefer_const_constructors في analysis_options.yaml وهو يفكّرك بالأماكن.\n\nانت بتستخدم const في كل حتة ولا بتنساها؟\n\n#Flutter #Dart #Performance #MobileDevelopment"
+  },
+  {
+    id: "post17",
+    tag: "#17_tricky_job",
+    topic: "FLUTTER",
+    date: "الاثنين 7 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post17.mp4",
+    poster: "videos/post17.jpg",
+    caption: "#17_tricky_job\nليه التطبيق بيكراش بعد await؟ الـ context هو السبب\n\nFLUTTER | مستوى: مبتدئ لمتوسط\n\nبتعمل await لطلب من السيرفر، وبعدها تستخدم context، وفجأة كراش من غير سبب واضح؟\n\nليه؟ الـ context ليه عمر. لو المستخدم رجع لورا والشاشة اتشالت من الشجرة قبل ما الرد يوصل، الكود هيكمّل ويستخدم context ميت. ده مكتوب في الـ lint الرسمي use_build_context_synchronously: لازم تشيك mounted بعد أي asynchronous gap.\n\nالحل:\n- لو الـ context من State: if (!mounted) return;\n- لو الـ context متغير عادي أو argument: if (!context.mounted) return;\n- فعّل use_build_context_synchronously وهو يكشف الغلطة قبل التشغيل.\n\nلما تحط الشيك ده، كراشات غامضة كتير بتختفي.\n\nعندك شيك mounted بعد كل await ولا بتفتكره بس لما يكراش؟\n\n#Flutter #Dart #MobileDevelopment #CleanCode"
+  },
+  {
+    id: "post18",
+    tag: "#18_tricky_job",
+    topic: "FLUTTER",
+    date: "الثلاثاء 8 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post18.mp4",
+    poster: "videos/post18.jpg",
+    caption: "#18_tricky_job\nListView ولا ListView.builder؟ ليه القايمة بتهنج\n\nFLUTTER | مستوى: مبتدئ\n\nالقايمة بتهنج وانت بتنزّل؟ غالبًا انت بتبني ألف عنصر وانت شايف عشرة بس.\n\nليه؟ الـ ListView العادي بياخد children كاملة، فبيشتغل على كل عنصر، حتى اللي برا الشاشة. أما ListView.builder فبيبني العناصر عند الطلب، واللي باين على الشاشة بس. ده مكتوب في توثيق ListView الرسمي، وفي أفضل ممارسات الأداء: تجنب الـ constructors اللي بتاخد List كاملة لو أغلب العناصر مش باينة.\n\nالحل:\n- قايمة صغيرة وثابتة: ListView عادي كويس.\n- قايمة كبيرة أو بتكبر: ListView.builder مع itemCount وitemBuilder.\n\nنفس الشكل ونفس الداتا، بس الفرق في الأداء كبير لما القايمة تكبر.\n\nعندك قايمة بتاخد وقت وهي بتفتح؟ بص على الـ constructor بتاعها.\n\n#Flutter #Dart #Performance #MobileDevelopment"
+  },
+  {
+    id: "post19",
+    tag: "#19_tricky_job",
+    topic: "JAVASCRIPT",
+    date: "الأربعاء 9 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post19.mp4",
+    poster: "videos/post19.jpg",
+    caption: "#19_tricky_job\nليه 0.1 + 0.2 مش 0.3؟\nJAVASCRIPT | مستوى: مبتدئ\nJavaScript بتخزن الأرقام كـ binary double (IEEE 754)، فمفيش تمثيل دقيق لـ 0.1 و0.2. النتيجة 0.30000000000000004 والمقارنة بـ === بترجع false.\nالحل: اشتغل بالقروش (integer cents) في الفلوس، أو قارن بفرق صغير: Math.abs(a - b) < Number.EPSILON.\nإنت بتخزن الفلوس في تطبيقك إزاي؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+  },
+  {
+    id: "post20",
+    tag: "#20_tricky_job",
+    topic: "JAVASCRIPT",
+    date: "الخميس 10 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post20.mp4",
+    poster: "videos/post20.jpg",
+    caption: "#20_tricky_job\nليه sort() بيرتب الأرقام غلط؟\nJAVASCRIPT | مستوى: مبتدئ\n[10, 9, 1].sort() بيدّيك [1, 10, 9]. السبب إن الـ sort الافتراضي بيحوّل العناصر لـ string ويقارنها حرف بحرف، فـ \"10\" بييجي قبل \"9\". كمان sort بيغيّر الـ array الأصلية نفسها.\nالحل: ابعت compare function: arr.sort((a, b) => a - b). ولو عايز نسخة جديدة من غير ما تغيّر الأصل استخدم toSorted.\nأنهي ترتيب كان بيضحك عليك قبل كده؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+  },
+  {
+    id: "post21",
+    tag: "#21_tricky_job",
+    topic: "PYTHON",
+    date: "الجمعة 11 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post21.mp4",
+    poster: "videos/post21.jpg",
+    caption: "#21_tricky_job\nدالة بـ default list وبتلاقي فيها داتا قديمة؟\nPYTHON | مستوى: متوسط\ndef add(item, box=[]) بتعمل الـ list مرة واحدة بس وقت تعريف الدالة (def)، مش مع كل نداء. فكل النداءات بتشارك نفس الـ list، وadd(1) بعدها add(2) بيدّوك [1, 2].\nالحل المتفق عليه: خلّي الـ default هو None، وجوه الدالة اعمل list جديدة: if box is None: box = []. نفس الكلام مع أي dict أو mutable تاني.\nمرّ عليك الـ bug ده قبل كده؟\n#Python #Programming #Coding #Backend #Neo #tricky_job"
+  },
+  {
+    id: "post22",
+    tag: "#22_tricky_job",
+    topic: "EMBEDDED",
+    date: "السبت 12 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post22.mp4",
+    poster: "videos/post22.jpg",
+    caption: "#22_tricky_job\nالـ loop مش شايفة الـ ISR؟\nEMBEDDED | مستوى: متوسط\nwhile (flag == 0) والـ flag بيتغيّر جوه الـ ISR. الـ compiler شايف إن الـ main loop مفيش حد بيغيّر فيها، فبيحتفظ بالقيمة في register وما بيقراش الذاكرة تاني، فالـ loop تفضل عالقة. الـ volatile بتمنع الـ compiler من حذف أو تخزين قراءة الـ variable.\nالحل: أي متغير متشارك مع الـ ISR اكتبه volatile int flag = 0.\nاتعلقت قبل كده في loop بسبب optimization؟\n#EmbeddedSystems #Arduino #CProgramming #Firmware #Neo #tricky_job"
+  },
+  {
+    id: "post23",
+    tag: "#23_tricky_job",
+    topic: "ARDUINO",
+    date: "الأحد 13 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post23.mp4",
+    poster: "videos/post23.jpg",
+    caption: "#23_tricky_job\nالروبوت بيبوظ بعد 50 يوم؟\nARDUINO | مستوى: متوسط\nmillis() بترجع unsigned long 32-bit، فبترجع لصفر بعد حوالي 49.7 يوم. لو كودك بيقارن now >= start + interval، الجمع بيعدّي الحد وبعدها التوقيت بيبوظ.\nالحل: قارن بالطرح: if (millis() - start >= interval). الطرح بيشتغل صح حتى بعد الـ overflow، فالكود يفضل شغال شهور.\nجربت تسيب مشروع Arduino شغال أكتر من شهر؟\n#Arduino #Embedded #Electronics #IoT #Neo #tricky_job"
   }
 ];
