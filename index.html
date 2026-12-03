@@ -43,6 +43,7 @@
     display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
     padding: 14px 14px 10px;
   }
+  .pubdate { font-size: 13px; color: var(--blue); margin-inline-start: auto; font-weight: 700; }
   .tag { font-weight: 800; font-size: 15px; direction: ltr; }
   .chip {
     background: #0a66c222; color: var(--blue); border: 1px solid #0a66c255;
@@ -144,7 +145,8 @@
     var head = document.createElement("div");
     head.className = "head";
     head.innerHTML = '<span class="tag">' + esc(post.tag) + "</span>" +
-      (post.topic ? '<span class="chip">' + esc(post.topic) + "</span>" : "");
+      (post.topic ? '<span class="chip">' + esc(post.topic) + "</span>" : "") +
+      (post.date ? '<span class="pubdate">📅 ' + esc(post.date) + "</span>" : "");
     card.appendChild(head);
 
     var v = document.createElement("video");
