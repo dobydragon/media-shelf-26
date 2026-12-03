@@ -271,5 +271,77 @@ const POSTS = [
     video: "videos/post31.mp4",
     poster: "videos/post31.jpg",
     caption: "#31_tricky_job\nFirestore بترفض query؟\nFIREBASE | مستوى: متوسط\nالـ security rules مش filters. Firestore بيفحص الـ query نفسها قبل ما يقرا أي document، فلو الـ query ممكن تطلب document مش مسموح، بيرفضها كلها. (firebase.google.com/docs/firestore/security/rules-query)\nالحل: where(\"ownerId\", \"==\", uid) عشان الـ query نفسها تطابق الـ rule.\nبتكتب الـ query الأول ولا الـ rule؟\n#Firebase #Firestore #Flutter #Backend #Neo #tricky_job"
+  },
+  {
+    id: "post32",
+    tag: "#32_tricky_job",
+    topic: "BASIC PROGRAMMING",
+    date: "الثلاثاء 22 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post32.mp4",
+    poster: "videos/post32.jpg",
+    caption: "#32_tricky_job\nليه loop بتطبع undefined؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالشرط i <= arr.length بيخلّي الـ loop تلف مرة زيادة: arr.length بـ 3 والـ index من 0 لـ 2، فلما i تبقى 3 بتقرا arr[3] وبترجع undefined. الـ length دايمًا أكبر من آخر index بواحد. (MDN: Array length)\nالحل: i < arr.length من غير يساوي.\nوقعت في off-by-one قبل كده؟\n#Programming #JavaScript #Coding #Beginners #Neo #tricky_job"
+  },
+  {
+    id: "post33",
+    tag: "#33_tricky_job",
+    topic: "BASIC PROGRAMMING",
+    date: "الأربعاء 23 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post33.mp4",
+    poster: "videos/post33.jpg",
+    caption: "#33_tricky_job\nالقسمة في Python بتدّي 3.5؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ / في Python بترجع float دايمًا: 7 / 2 بـ 3.5 و6 / 2 بـ 3.0. ولو استخدمتها كـ index في list بتاخد TypeError.\nالحل: // (floor division): 7 // 2 بـ 3. خلّي بالك إنها بتقرّب لتحت، فـ -7 // 2 بـ -4. (Python docs: Built-in Types)\nعايز رقم عشري ولا صحيح؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
+  },
+  {
+    id: "post34",
+    tag: "#34_tricky_job",
+    topic: "BASIC PROGRAMMING",
+    date: "الخميس 24 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post34.mp4",
+    poster: "videos/post34.jpg",
+    caption: "#34_tricky_job\nليه b = a مش نسخة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nb = a ما بيعملش list جديدة، بيعمل اسم تاني لنفس الـ list. فأي تعديل في b بيظهر في a. Python docs: \"Assignment statements in Python do not copy objects\". (docs.python.org/3/library/copy.html)\nالحل: b = a.copy() أو list(a)، ولو جواها lists تانية استخدم copy.deepcopy.\nاتلخبطت في نسخة وreference قبل كده؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
+  },
+  {
+    id: "post35",
+    tag: "#35_tricky_job",
+    topic: "BASIC PROGRAMMING",
+    date: "الجمعة 25 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post35.mp4",
+    poster: "videos/post35.jpg",
+    caption: "#35_tricky_job\nليه UnboundLocalError؟\nBASIC PROGRAMMING | مستوى: متوسط\nلما تعمل assignment لمتغير جوه function، Python بتعتبره local في الـ function كلها. فالسطر x = x + 1 بيقرا x local لسه ما اتعملتش، وبيطلع UnboundLocalError حتى لو x موجود برّه. (Python FAQ)\nالحل: global x لو لازم، والأحسن تبعت x كـ parameter وترجّع القيمة.\nشفت الخطأ ده في كود كان شغال؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
+  },
+  {
+    id: "post36",
+    tag: "#36_tricky_job",
+    topic: "JAVASCRIPT",
+    date: "السبت 26 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post36.mp4",
+    poster: "videos/post36.jpg",
+    caption: "#36_tricky_job\nليه setTimeout بيطبع 3 و3 و3؟\nJAVASCRIPT | مستوى: متوسط\nvar ما بيعملش scope جديد لكل لفة، فيه i واحدة للكل. الـ timeouts بتشتغل بعد ما الـ loop تخلص وكلها بتقرا i = 3. MDN بيسميها \"Creating closures in loops: a common mistake\".\nالحل: let بدل var، فكل لفة ليها i لوحدها.\nلسه بتكتب var في الـ loops؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+  },
+  {
+    id: "post37",
+    tag: "#37_tricky_job",
+    topic: "DART",
+    date: "الأحد 27 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post37.mp4",
+    poster: "videos/post37.jpg",
+    caption: "#37_tricky_job\nليه طلع Instance of Future؟\nDART | مستوى: مبتدئ\nالـ async function بترجع Future<String> فورًا، وده وعد بقيمة هتيجي بعدين مش القيمة نفسها. لو طبعته من غير await بيطلع Instance of 'Future<String>'. (dart.dev: Asynchronous programming)\nالحل: await قبل النداء جوه function async.\nنسيت await قبل كده؟\n#Dart #Flutter #Programming #Coding #Neo #tricky_job"
+  },
+  {
+    id: "post38",
+    tag: "#38_tricky_job",
+    topic: "GIT",
+    date: "الاثنين 28 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post38.mp4",
+    poster: "videos/post38.jpg",
+    caption: "#38_tricky_job\nليه force push بيمسح شغل زميلك؟\nGIT | مستوى: متوسط\ngit push --force بيكتب فوق الـ branch على الـ remote من غير ما يتأكد، فلو زميلك عمل push قبلك commit بتاعه بيتمسح.\nالحل: git push --force-with-lease، بيرفض الـ push لو الـ remote اتغير من آخر مرة شوفته. (git-scm.com/docs/git-push)\nبتستخدم --force ولا --force-with-lease؟\n#Git #GitHub #Programming #DevOps #Neo #tricky_job"
+  },
+  {
+    id: "post39",
+    tag: "#39_tricky_job",
+    topic: "BASIC PROGRAMMING",
+    date: "الثلاثاء 29 ديسمبر · 12:00 ظهرًا",
+    video: "videos/post39.mp4",
+    poster: "videos/post39.jpg",
+    caption: "#39_tricky_job\nجمع رقمين بيدّي 53؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nقيمة الـ input دايمًا string، والـ + مع string بتعمل concatenation: \"5\" + \"3\" بـ \"53\" مش 8. الـ + في JavaScript بتعمل جمع أرقام أو دمج نصوص حسب النوع. (MDN: Addition operator)\nالحل: Number(a) + Number(b).\nاتخدعت قبل كده بقيمة جاية من input؟\n#JavaScript #Programming #Coding #Beginners #Neo #tricky_job"
   }
 ];
