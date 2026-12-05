@@ -1270,5 +1270,131 @@ const POSTS = [
     "video": "videos/post142.mp4",
     "poster": "videos/post142.jpg",
     "caption": "#142_tricky_job\nالصورة طلعت مضغوطة؟\nFLUTTER | مستوى: مبتدئ\nلما تحدد عرض وارتفاع مش على نسبة الصورة الأصلية، الصورة بتتمدد. توثيق Flutter بيقول إن AspectRatio بتحاول تحافظ على نسبة معينة للطفل، و BoxFit.cover بيغطي المساحة من غير تشويه (api.flutter.dev/flutter/widgets/AspectRatio-class.html).\nالحل: AspectRatio مع BoxFit.cover، أو Image مع fit لو الأب متحدد.\nبتحدد نسبة الصورة إزاي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post143",
+    "tag": "#143_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 12 أبريل · 12:00 ظهرًا",
+    "video": "videos/post143.mp4",
+    "poster": "videos/post143.jpg",
+    "caption": "#143_tricky_job\nبتلف على ليستة عشان تعمل dict؟\nPYTHON | مستوى: مبتدئ\nالـ dict comprehension بتبني قاموس من iterable في تعبير واحد، والمفاتيح والقيم بتتحدد جوه الأقواس. توثيق Python بيشرح صيغة الـ comprehensions للقواميس والمجموعات (docs.python.org/3/tutorial/datastructures.html#dictionaries).\nالحل: {k: v for ...} بدل الـ loop، وخليها سطر واحد مقروء.\nبتستخدم dict comprehension؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post144",
+    "tag": "#144_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الثلاثاء 13 أبريل · 12:00 ظهرًا",
+    "video": "videos/post144.mp4",
+    "poster": "videos/post144.jpg",
+    "caption": "#144_tricky_job\nبتقارن بـ -1 في كل مكان؟\nJAVASCRIPT | مستوى: مبتدئ\nincludes بترجع true أو false لو القيمة موجودة، بدل ما تقارن ناتج indexOf بـ -1. MDN بيوصف Array.prototype.includes كفحص وجود بيرجع قيمة منطقية (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes).\nالحل: includes للفحص، و indexOf لما تحتاج المكان نفسه.\nبتستخدم includes ولا indexOf؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post145",
+    "tag": "#145_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 14 أبريل · 12:00 ظهرًا",
+    "video": "videos/post145.mp4",
+    "poster": "videos/post145.jpg",
+    "caption": "#145_tricky_job\nالـ INSERT بيرمي duplicate key؟\nSQL | مستوى: متوسط\nلو العمود عليه unique أو primary key، الإدخال التاني بيفشل. توثيق PostgreSQL بيشرح إن ON CONFLICT بتحدد إيه يحصل لما الصف موجود، وEXCLUDED بتشاور على القيم اللي كنت بتحاول تدخلها (postgresql.org/docs/current/sql-insert.html).\nالحل: ON CONFLICT (المفتاح) DO UPDATE SET ... بدل ما تعمل select بعدين insert.\nبتعمل upsert إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post146",
+    "tag": "#146_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 15 أبريل · 12:00 ظهرًا",
+    "video": "videos/post146.mp4",
+    "poster": "videos/post146.jpg",
+    "caption": "#146_tricky_job\nمش لاقي الـ commit اللي غيّر حاجة؟\nGIT | مستوى: متوسط\ngit log --grep بيدوّر في رسايل الـ commits، و -S بتدوّر في التغييرات نفسها لما نص معين اتضاف أو اتشال. توثيق Git بيوصف خيارات البحث دي في git log (git-scm.com/docs/git-log).\nالحل: --grep للرسالة، و -S للنص في الكود، وزوّد --oneline للقراءة.\nبتدور في الـ history إزاي؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post147",
+    "tag": "#147_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 16 أبريل · 12:00 ظهرًا",
+    "video": "videos/post147.mp4",
+    "poster": "videos/post147.jpg",
+    "caption": "#147_tricky_job\nالتأثير فضل ثابت بعد اللمس؟\nCSS | مستوى: مبتدئ\nشاشات اللمس مفيش فيها hover حقيقي، فالمتصفح بيفضل حاطط الحالة بعد اللمس. MDN بيشرح إن @media (hover: hover) بتتفعل على الأجهزة اللي عندها مؤشر حقيقي (developer.mozilla.org/en-US/docs/Web/CSS/@media/hover).\nالحل: لف أي hover في @media (hover: hover) و pointer: fine.\nبتلف الـ hover في media query؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post148",
+    "tag": "#148_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 17 أبريل · 12:00 ظهرًا",
+    "video": "videos/post148.mp4",
+    "poster": "videos/post148.jpg",
+    "caption": "#148_tricky_job\nالصورة بتطلع مكسورة عند المستخدم؟\nFLUTTER | مستوى: متوسط\nImage.network من غير errorBuilder بيرسم أيقونة مكسورة لو التحميل فشل، ومفيش طريقة للمستخدم يعيد المحاولة. توثيق Flutter بيقول إن errorBuilder بتتنادى لما الصورة تفشل وبتاخد الـ context والخطأ (api.flutter.dev/flutter/widgets/Image/errorBuilder.html).\nالحل: errorBuilder مع زرار إعادة محاولة، و loadingBuilder للانتظار.\nبتحدد errorBuilder لكل صورة من النت؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post149",
+    "tag": "#149_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 18 أبريل · 12:00 ظهرًا",
+    "video": "videos/post149.mp4",
+    "poster": "videos/post149.jpg",
+    "caption": "#149_tricky_job\nالملف بيفضل مفتوح لما يحصل exception؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالكود اللي بعد الـ exception مش بيتنفّذ، فالتنضيف بيضيع. توثيق Python بيقول إن الـ finally بتتنفّذ دايمًا، سواء حصل استثناء أو لأ (docs.python.org/3/tutorial/errors.html#defining-clean-up-actions).\nالحل: حط التنضيف في finally، أو استخدم with اللي بيعملها لوحده.\nبتستخدم finally للتنضيف؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post150",
+    "tag": "#150_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 19 أبريل · 12:00 ظهرًا",
+    "video": "videos/post150.mp4",
+    "poster": "videos/post150.jpg",
+    "caption": "#150_tricky_job\nالأرقام الكبيرة كسرت التصميم؟\nFLUTTER | مستوى: مبتدئ\nالنص بحجم خط ثابت مش بيتصغّر لو المساحة ضاقت، فبيطلع بره الأب. توثيق Flutter بيقول إن FittedBox بتغيّر حجم الطفل وتعمله scale عشان يملا المساحة المتاحة (api.flutter.dev/flutter/widgets/FittedBox-class.html).\nالحل: FittedBox مع BoxFit.scaleDown حوالين أي رقم أو نص متغير الطول.\nبتلف الأرقام في FittedBox؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post151",
+    "tag": "#151_tricky_job",
+    "topic": "SQL",
+    "date": "الثلاثاء 20 أبريل · 12:00 ظهرًا",
+    "video": "videos/post151.mp4",
+    "poster": "videos/post151.jpg",
+    "caption": "#151_tricky_job\nDELETE FROM بيروح في وقت طويل؟\nSQL | مستوى: متوسط\nDELETE بيمشي على الصفوف ويسجلها واحدة واحدة، فبيبقى بطيء على الجداول الكبيرة. توثيق PostgreSQL بيشرح إن TRUNCATE بتشيل كل صفوف الجدول بسرعة أكبر وبتاخد مساحة أقل في الـ log (postgresql.org/docs/current/sql-truncate.html).\nالحل: TRUNCATE للتفريغ الكامل، و DELETE لما تحتاج شرط أو rollback جزئي.\nبتفرّغ الجداول بـ إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post152",
+    "tag": "#152_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 21 أبريل · 12:00 ظهرًا",
+    "video": "videos/post152.mp4",
+    "poster": "videos/post152.jpg",
+    "caption": "#152_tricky_job\nالحذف جوه الـ loop ساب عناصر؟\nPYTHON | مستوى: متوسط\nلما تحذف عنصر وانت بتلف على نفس الليستة، العناصر اللي بعده بتتزح مكانه والـ loop بتعدّيه. توثيق Python بيوصي باللف على نسخة لما تحتاج تعدّل الليستة (docs.python.org/3/tutorial/controlflow.html).\nالحل: لف على list(items) أو اعمل ليستة جديدة بالعناصر اللي عايزها.\nبتحذف عناصر جوه loop؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post153",
+    "tag": "#153_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 22 أبريل · 12:00 ظهرًا",
+    "video": "videos/post153.mp4",
+    "poster": "videos/post153.jpg",
+    "caption": "#153_tricky_job\nبتنقل بين الفروع عشان تشوف الفرق؟\nGIT | مستوى: متوسط\ngit diff بين فرعين بيوريك التغييرات من غير ما تعمل checkout، و --stat بيدّي ملخص أسماء الملفات وعدد السطور. توثيق Git بيشرح صيغة A..B لمقارنة فرعين أو commitين (git-scm.com/docs/git-diff).\nالحل: git diff --stat main..feature الأول، وبعدها diff عادي للملف اللي يهمك.\nبتقارن الفروع بـ diff؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post154",
+    "tag": "#154_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 23 أبريل · 12:00 ظهرًا",
+    "video": "videos/post154.mp4",
+    "poster": "videos/post154.jpg",
+    "caption": "#154_tricky_job\ntext-overflow: ellipsis مش بتعمل حاجة؟\nCSS | مستوى: مبتدئ\ntext-overflow لوحدها مش بتقطع حاجة، لأن النص بيلف لسطر جديد. MDN بيشرح إنها بتحتاج white-space: nowrap و overflow: hidden عشان تشتغل (developer.mozilla.org/en-US/docs/Web/CSS/text-overflow).\nالحل: white-space: nowrap مع overflow: hidden و text-overflow: ellipsis.\nجربت ellipsis وطلعت مش شغالة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post155",
+    "tag": "#155_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 24 أبريل · 12:00 ظهرًا",
+    "video": "videos/post155.mp4",
+    "poster": "videos/post155.jpg",
+    "caption": "#155_tricky_job\nmap على نتيجة querySelectorAll بيرمي؟\nJAVASCRIPT | مستوى: مبتدئ\nquerySelectorAll بترجع NodeList، ودي فيها forEach بس مش كل دوال الـ Array زي map و filter. MDN بيشرح إن Array.from بتحوّل أي iterable لـ array حقيقي (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from).\nالحل: Array.from(els) أو [...els] قبل ما تستخدم map أو filter.\nبتعمل Array.from على الـ NodeList؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post156",
+    "tag": "#156_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 25 أبريل · 12:00 ظهرًا",
+    "video": "videos/post156.mp4",
+    "poster": "videos/post156.jpg",
+    "caption": "#156_tricky_job\nالمستخدم كتب Admin والشرط رفض؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nمقارنة النصوص في Python حساسة لحالة الحروف، فـ Admin و admin قيمتين مختلفتين. توثيق Python بيوصف lower() كدالة بترجع نسخة كل حروفها صغيرة، وده اللي بيستخدم قبل المقارنة (docs.python.org/3/library/stdtypes.html).\nالحل: name.strip().lower() قبل أي مقارنة نص جاي من المستخدم.\nبتعمل lower قبل المقارنة؟\n#Neo #tricky_job #Programming #Python #Beginners"
   }
 ];
