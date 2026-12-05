@@ -892,5 +892,68 @@ const POSTS = [
     "video": "videos/post100.mp4",
     "poster": "videos/post100.jpg",
     "caption": "#100_tricky_job\nTheme.of في initState مش شغالة؟\nFLUTTER | مستوى: متوسط\nالـ initState بتتنفّذ قبل ما الـ widget يتربط بالشجرة، فمينفعش تقرا InheritedWidget زي Theme أو MediaQuery من جواها. التوثيق: \"You should not use BuildContext.dependOnInheritedWidgetOfExactType from this method. However, didChangeDependencies will be called immediately following this method\" (api.flutter.dev/flutter/widgets/State/initState.html).\nالحل: اقرا الـ Theme في didChangeDependencies، أو في build.\nبتحط Theme.of في initState؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post101",
+    "tag": "#101_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 1 مارس · 12:00 ظهرًا",
+    "video": "videos/post101.mp4",
+    "poster": "videos/post101.jpg",
+    "caption": "#101_tricky_job\nعملت reset لـ commit متدفع والفرع اتلخبط؟\nGIT | مستوى: متوسط\nالـ git reset بيمشي الـ HEAD لورا ويمسح الـ commit من تاريخ الفرع، فلو الفرع متدفع لازم force push والناس اللي ساحبة الفرع بتتقفل. توثيق Git بيقول إن revert بيعمل commit جديد بيعكس اللي عمله القديم، فالتاريخ بيفضل زي ما هو للكل (git-scm.com/docs/git-revert).\nالحل: git revert على أي فرع متدفع، وreset للـ commits المحلية بس.\nبتعمل revert ولا force push؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post102",
+    "tag": "#102_tricky_job",
+    "topic": "SQL",
+    "date": "الثلاثاء 2 مارس · 12:00 ظهرًا",
+    "video": "videos/post102.mp4",
+    "poster": "videos/post102.jpg",
+    "caption": "#102_tricky_job\nحطيت count في الـ WHERE وطلع error؟\nSQL | مستوى: متوسط\nالـ WHERE بتتقيّم على الصفوف قبل الـ GROUP BY، فمينفعش تستخدم فيها دالة تجميع زي count. توثيق PostgreSQL بيشرح إن HAVING بتتفلتر على المجموعات بعد التجميع، والـ WHERE على الصفوف قبله (postgresql.org/docs/current/sql-select.html).\nالحل: WHERE لفلترة الصفوف، وHAVING لفلترة المجموعات بعد GROUP BY.\nبتفلتر قبل التجميع ولا بعده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post103",
+    "tag": "#103_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 3 مارس · 12:00 ظهرًا",
+    "video": "videos/post103.mp4",
+    "poster": "videos/post103.jpg",
+    "caption": "#103_tricky_job\nشرط بـ == عدّى وهو المفروض يفشل؟\nJAVASCRIPT | مستوى: مبتدئ\nالـ == بتعمل type coercion قبل المقارنة، فـ 0 == \"\" بترجع true وnull == undefined بترجع true. MDN بيوضّح إن الـ === بتقارن بدون تحويل نوع، فبترجع false في الحالات دي كلها (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality).\nالحل: === و !== في كل مكان، إلا لو انت قاصد التحويل وقافل عليه.\nبتستخدم == ولا === في مشروعك؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post104",
+    "tag": "#104_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 4 مارس · 12:00 ظهرًا",
+    "video": "videos/post104.mp4",
+    "poster": "videos/post104.jpg",
+    "caption": "#104_tricky_job\nالـ KeyError وقّف الـ request؟\nPYTHON | مستوى: مبتدئ\nالـ dict[key] بترمي KeyError لو الـ key مش موجود، ومفيش قيمة افتراضية. توثيق Python بيقول إن get(key) بترجع None لو الـ key مش موجودة، وبتاخد قيمة افتراضية تانية كباراميتر تاني (docs.python.org/3/library/stdtypes.html: Mapping Types).\nالحل: dict.get للـ keys اللي ممكن تكون مش موجودة، و[] لما تكون متأكد.\nبتستخدم get ولا [] على الـ dict؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post105",
+    "tag": "#105_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 5 مارس · 12:00 ظهرًا",
+    "video": "videos/post105.mp4",
+    "poster": "videos/post105.jpg",
+    "caption": "#105_tricky_job\nالـ AnimationController ليه محتاج dispose؟\nFLUTTER | مستوى: متوسط\nالـ AnimationController بيعمل ticker مربوط بالـ vsync، ولو ما اتقفلش بيفضل شغال بعد ما الشاشة تتقفل. توثيق Flutter بينص إن الـ dispose لازم تتنادى على الـ controller عشان الـ ticker يتوقف (api.flutter.dev/flutter/animation/AnimationController-class.html).\nالحل: override لـ dispose ونده controller.dispose() قبل super.dispose().\nبتعمل dispose للـ controllers؟\n#Neo #tricky_job #Flutter #Dart #Performance"
+  },
+  {
+    "id": "post106",
+    "tag": "#106_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 6 مارس · 12:00 ظهرًا",
+    "video": "videos/post106.mp4",
+    "poster": "videos/post106.jpg",
+    "caption": "#106_tricky_job\nposition: sticky مش بتشتغل خالص؟\nCSS | مستوى: متوسط\nالـ sticky بتلزق جوه أقرب ancestor بيعمل scroll، ولو أي ancestor عليه overflow: hidden أو auto هي بقت الـ scroller بدل الصفحة. MDN بيوضّح إن السلوك بيتحدد بأقرب scrolling ancestor (developer.mozilla.org/en-US/docs/Web/CSS/position).\nالحل: شيل overflow من الـ ancestors، وخلي الـ scroller هو الـ container اللي فيه العنصر.\nجربت sticky وطلعت مش شغالة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post107",
+    "tag": "#107_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأحد 7 مارس · 12:00 ظهرًا",
+    "video": "videos/post107.mp4",
+    "poster": "videos/post107.jpg",
+    "caption": "#107_tricky_job\nsort() رتّبت الأرقام غلط؟\nJAVASCRIPT | مستوى: مبتدئ\nArray.sort بتحوّل العناصر لنصوص وتقارنها بترتيب الـ UTF-16، فـ 10 بتيجي قبل 9. MDN بيقول إن من غير comparator العناصر بتتحوّل لـ strings وبتتقارن بترتيب الوحدات (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort).\nالحل: دائماً comparator: (a, b) => a - b للأرقام.\nبتنسى الـ comparator في sort؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
   }
 ];
