@@ -1144,5 +1144,68 @@ const POSTS = [
     "video": "videos/post128.mp4",
     "poster": "videos/post128.jpg",
     "caption": "#128_tricky_job\nفحص الزوجي طلع غلط لكل الأرقام؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nعلامة % بترجّع باقي القسمة، فـ n % 2 بتساوي 0 للأرقام الزوجية و1 للفردية، أما n / 2 فبترجع الناتج نفسه. توثيق Python بيوصف % كعامل باقي القسمة في العمليات الحسابية (docs.python.org/3/reference/expressions.html).\nالحل: n % 2 == 0 للزوجي، و n % 2 != 0 للفردي.\nبتستخدم % ولا / في الفحص؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post129",
+    "tag": "#129_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 29 مارس · 12:00 ظهرًا",
+    "video": "videos/post129.mp4",
+    "poster": "videos/post129.jpg",
+    "caption": "#129_tricky_job\nالسحب من فوق مش بيعمل refresh؟\nFLUTTER | مستوى: متوسط\nالـ RefreshIndicator بيسمع لسحب الـ scrollable اللي جواه، فلو الطفل Column مش بتعمل scroll مفيش سحب يتسمع. توثيق Flutter بيقول إنه لازم يكون جواه widget بتعمل scroll زي ListView (api.flutter.dev/flutter/material/RefreshIndicator-class.html).\nالحل: حط ListView أو SingleChildScrollView جوه الـ RefreshIndicator.\nبتحط RefreshIndicator على Column؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post130",
+    "tag": "#130_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 30 مارس · 12:00 ظهرًا",
+    "video": "videos/post130.mp4",
+    "poster": "videos/post130.jpg",
+    "caption": "#130_tricky_job\nبتكتب str() في كل print؟\nPYTHON | مستوى: مبتدئ\nالـ f-string بتحسب أي تعبير جوه الأقواس وتحطه في النص، فمش محتاج تجمع بـ + ولا تحوّل بـ str. توثيق Python بيوصف الـ formatted string literals كطريقة الكتابة بـ f قبل النص (docs.python.org/3/reference/lexical_analysis.html#f-strings).\nالحل: f\"...{var}...\" بدل الجمع بـ +، و :.2f لو محتاج تنسيق رقم.\nبتستخدم f-string ولا + في الطباعة؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post131",
+    "tag": "#131_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 31 مارس · 12:00 ظهرًا",
+    "video": "videos/post131.mp4",
+    "poster": "videos/post131.jpg",
+    "caption": "#131_tricky_job\nالصفحة التانية فيها صفوف من الأولى؟\nSQL | مستوى: متوسط\nالـ LIMIT و OFFSET بياخدوا من نتيجة الاستعلام زي ما هي، ومن غير ORDER BY مفيش ترتيب مضمون بين التنفيذين. توثيق PostgreSQL بيشرح إن الصفحات لازم يكون ليها ترتيب واضح عشان النتيجة تكون ثابتة (postgresql.org/docs/current/queries-limit.html).\nالحل: ORDER BY على عمود فريد أو زوّد id كـ tie-breaker مع الـ LIMIT.\nبتعمل ORDER BY قبل الـ paging؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post132",
+    "tag": "#132_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 1 أبريل · 12:00 ظهرًا",
+    "video": "videos/post132.mp4",
+    "poster": "videos/post132.jpg",
+    "caption": "#132_tricky_job\ngit branch -d بيرفض يحذف الفرع؟\nGIT | مستوى: مبتدئ\nالـ -d بتحذف الفرع بس لو الـ commits بتاعته موجودة في فرع تاني، وده حماية من ضياع شغل. توثيق Git بيقول إن -D بتحذف بالقوة، والـ -d بترفض لو الفرع مش مدموج (git-scm.com/docs/git-branch).\nالحل: شوف git branch --merged، ولو الشغل مدموج فعلاً استخدم -D عن قصد.\nبتحذف الفروع القديمة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post133",
+    "tag": "#133_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 2 أبريل · 12:00 ظهرًا",
+    "video": "videos/post133.mp4",
+    "poster": "videos/post133.jpg",
+    "caption": "#133_tricky_job\nالأعمدة طلعت مش متساوية؟\nCSS | مستوى: مبتدئ\nالـ fr وحدة بتقسّم المساحة المتاحة بعد الـ gaps، فـ repeat(3, 1fr) بيدّي 3 أعمدة متساوية مهما كان المحتوى. MDN بيشرح إن fr بيتوزّع على المساحة الحرة في الـ grid container (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns).\nالحل: display: grid مع grid-template-columns: repeat(3, 1fr) و gap.\nبتعمل الأعمدة بـ flex ولا grid؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post134",
+    "tag": "#134_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 3 أبريل · 12:00 ظهرًا",
+    "video": "videos/post134.mp4",
+    "poster": "videos/post134.jpg",
+    "caption": "#134_tricky_job\nرد الـ API كسر الصفحة؟\nJAVASCRIPT | مستوى: مبتدئ\nJSON.parse بترمي SyntaxError لو النص مش JSON صحيح، زي رد فاضي أو HTML من صفحة error. MDN بيوضّح إن الدالة بترمي استثناء عند الفشل ومش بترجع قيمة بديلة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse).\nالحل: try/catch حوالين الـ parse، وافحص النص قبلها لو جاي من الشبكة.\nبتعمل try/catch حوالين JSON.parse؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post135",
+    "tag": "#135_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 4 أبريل · 12:00 ظهرًا",
+    "video": "videos/post135.mp4",
+    "poster": "videos/post135.jpg",
+    "caption": "#135_tricky_job\nبتكتب if/else عشان تختار قيمة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالتعبير الشرطي في Python بترجع قيمة واحدة من اتنين حسب الشرط، فبيستبدل if/else اللي بياخد قيمة بس. توثيق Python بيوصف الـ conditional expression بالشكل a if cond else b (docs.python.org/3/reference/expressions.html#conditional-expressions).\nالحل: استخدمه لما تختار قيمة، وسبه بعيد لو فيه منطق أكتر من سطر.\nبتستخدم التعبير الشرطي؟\n#Neo #tricky_job #Programming #Python #Beginners"
   }
 ];
