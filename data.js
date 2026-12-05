@@ -1774,5 +1774,131 @@ const POSTS = [
     "video": "videos/post198.mp4",
     "poster": "videos/post198.jpg",
     "caption": "#198_tricky_job\nنسخة مكتبة كسرت مشروع تاني؟\nPYTHON | مستوى: مبتدئ\nالتثبيت بدون بيئة بيحط المكتبات على مستوى النظام، فأي مشروع بيشوف نفس النسخ. توثيق Python بيشرح إن venv بتعمل بيئة معزولة فيها interpreter ومكتبات خاصة بالمشروع (docs.python.org/3/library/venv.html).\nالحل: python -m venv .venv لكل مشروع، وفعّلها قبل أي pip install.\nبتستخدم venv لكل مشروع؟\n#Neo #tricky_job #Python #LearnPython #Tooling"
+  },
+  {
+    "id": "post199",
+    "tag": "#199_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 7 يونيو · 12:00 ظهرًا",
+    "video": "videos/post199.mp4",
+    "poster": "videos/post199.jpg",
+    "caption": "#199_tricky_job\nالليستة بتتقل وانت بتنزل؟\nFLUTTER | مستوى: مبتدئ\nListView اللي بياخد children بيبني كل العناصر مرة واحدة عند أول build، فقائمة طويلة بتدفع التكلفة كلها في أول فريم. التوثيق بيقول إن ListView.builder بيبني العناصر على الطلب وقت ما تتحاج (api.flutter.dev/flutter/widgets/ListView/ListView.builder.html).\nالحل: ListView.builder مع itemCount وitemBuilder بدل children.\nعندك ليستة طويلة في التطبيق؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post200",
+    "tag": "#200_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 8 يونيو · 12:00 ظهرًا",
+    "video": "videos/post200.mp4",
+    "poster": "videos/post200.jpg",
+    "caption": "#200_tricky_job\nالدالة بتفتكر نداءات قديمة؟\nPYTHON | مستوى: مبتدئ\nالقيمة الافتراضية بتتحسب مرة واحدة وقت تعريف الدالة، فلو كانت list أو dict بتفضل نفس الكائن بين كل النداءات. توثيق Python بيحذّر من ده وبيقول استخدم None وابني الجداد جوه الدالة (docs.python.org/3/tutorial/controlflow.html#default-argument-values).\nالحل: خلي الافتراضي None وابني الـ list جوه الدالة.\nشفت الـ bug ده قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post201",
+    "tag": "#201_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 9 يونيو · 12:00 ظهرًا",
+    "video": "videos/post201.mp4",
+    "poster": "videos/post201.jpg",
+    "caption": "#201_tricky_job\nعايز ترتيب جوه كل قسم؟\nSQL | مستوى: متوسط\nلما تحط عمود مش في GROUP BY، الاستعلام بيرفضه لأن التجميع بيرجّع صف واحد لكل مجموعة. دوال الـ window بتحسب على مجموعة صفوف وترجّع صف لكل صف، زي ROW_NUMBER مع PARTITION BY (postgresql.org/docs/current/tutorial-window.html).\nالحل: ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) وبعدها فلتر على rn.\nبتستخدم window functions؟\n#Neo #tricky_job #SQL #Database #DataEngineering"
+  },
+  {
+    "id": "post202",
+    "tag": "#202_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 10 يونيو · 12:00 ظهرًا",
+    "video": "videos/post202.mp4",
+    "poster": "videos/post202.jpg",
+    "caption": "#202_tricky_job\nضفت الملف للـ .gitignore وبيفضل يظهر؟\nGIT | مستوى: مبتدئ\ngitignore بيأثر على الملفات اللي git مش بيتابعها، فأي ملف اتضاف قبل كده بيفضل متتبَّع. توثيق git بيقول الملفات المتتبَّعة مش بتتأثر بقواعد الـ ignore (git-scm.com/docs/gitignore).\nالحل: git rm --cached للملف، وبعدها الـ .gitignore هيمشي عليه.\nحصلت معاك؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post203",
+    "tag": "#203_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 11 يونيو · 12:00 ظهرًا",
+    "video": "videos/post203.mp4",
+    "poster": "videos/post203.jpg",
+    "caption": "#203_tricky_job\nبتلف على العناصر تمسح المارجن؟\nCSS | مستوى: مبتدئ\nزمان كان لازم تحط margin على كل عنصر وتشيله من الأخير. CSS gap بقت شغالة في flex وgrid وبتحدد المسافة بين العناصر مباشرة (developer.mozilla.org/en-US/docs/Web/CSS/gap).\nالحل: gap على الأب بدل مارجن على كل ابن.\nلسه بتستخدم مارجن للفليكس؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post204",
+    "tag": "#204_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 12 يونيو · 12:00 ظهرًا",
+    "video": "videos/post204.mp4",
+    "poster": "videos/post204.jpg",
+    "caption": "#204_tricky_job\nالكود اللي بعد اللوب بيشتغل قبله؟\nJAVASCRIPT | مستوى: متوسط\nforEach بتنادي الدالة على كل عنصر وبترمي القيمة اللي بترجعها، فلو الدالة async الـ promise مش بيتمسك. MDN بتوضح إن forEach مش بتستنى الـ promises، والبديل for...of مع await (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach).\nالحل: for...of مع await، أو Promise.all لو مش محتاج الترتيب.\nوقعت في دي؟\n#Neo #tricky_job #JavaScript #AsyncJS #WebDev"
+  },
+  {
+    "id": "post205",
+    "tag": "#205_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 13 يونيو · 12:00 ظهرًا",
+    "video": "videos/post205.mp4",
+    "poster": "videos/post205.jpg",
+    "caption": "#205_tricky_job\nليستة جوه Column وبتطلع خطأ؟\nFLUTTER | مستوى: متوسط\nالـ Column بترتّب الأبناء على ارتفاع غير محدود، والـ ListView عايزة ارتفاع معروف عشان تعرف تقيس. التوثيق بيقول Expanded بتدي الابن المساحة الباقية بعد الأبناء التانية (api.flutter.dev/flutter/widgets/Expanded-class.html).\nالحل: لف الـ ListView في Expanded أو حطها في SizedBox بارتفاع.\nطلعلك الـ error ده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post206",
+    "tag": "#206_tricky_job",
+    "topic": "DART",
+    "date": "الاثنين 14 يونيو · 12:00 ظهرًا",
+    "video": "videos/post206.mp4",
+    "poster": "videos/post206.jpg",
+    "caption": "#206_tricky_job\nالفرق بين final وconst؟\nDART | مستوى: مبتدئ\nfinal بتتحدد مرة واحدة وقت التشغيل، وconst لازم تكون قيمتها معروفة وقت الكومبايل وبتتحسب مرة واحدة. توثيق Dart بيشرح الفرق ده (dart.dev/language/variables#final-and-const).\nالحل: const لكل قيمة معروفة سلفاً، وfinal للباقي.\nبتستخدم أنهي واحدة أكتر؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post207",
+    "tag": "#207_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 15 يونيو · 12:00 ظهرًا",
+    "video": "videos/post207.mp4",
+    "poster": "videos/post207.jpg",
+    "caption": "#207_tricky_job\nبتكتب لوب عشان تعرف فيه عنصر ولا لأ؟\nPYTHON | مستوى: مبتدئ\nany بترجع True أول عنصر يتحقق، وall بترجع False أول عنصر ما يتحققش، فالليستة الكبيرة مش بتتلف كلها. توثيق Python بيوصف الاثنين كـ short-circuit (docs.python.org/3/library/functions.html#any).\nالحل: any() أو all() مع generator expression بدل لوب ومتغير flag.\nهتستخدمها بعد كده؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post208",
+    "tag": "#208_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 16 يونيو · 12:00 ظهرًا",
+    "video": "videos/post208.mp4",
+    "poster": "videos/post208.jpg",
+    "caption": "#208_tricky_job\nالعنوان داخل تحت شريط الحالة؟\nFLUTTER | مستوى: مبتدئ\nالـ MediaQuery بتقول المساحات اللي النظام واخدها، والـ SafeArea بتستخدمها وتضيف padding حوالين الابن. التوثيق بيقول SafeArea بتلف المحتوى بعيد عن التداخلات زي الـ notch وشريط الحالة (api.flutter.dev/flutter/widgets/SafeArea-class.html).\nالحل: لف الـ body في SafeArea، أو استخدم MediaQuery.padding لو محتاج تحكم أدق.\nبتستخدم SafeArea في شاشتك؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
+  },
+  {
+    "id": "post209",
+    "tag": "#209_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 17 يونيو · 12:00 ظهرًا",
+    "video": "videos/post209.mp4",
+    "poster": "videos/post209.jpg",
+    "caption": "#209_tricky_job\nالصفوف الفاضية طالعة فوق؟\nSQL | مستوى: مبتدئ\nPostgres بتعتبر الـ NULL أكبر من أي قيمة، فالترتيب التنازلي بيحطها الأول. التوثيق بيقول NULLS FIRST هي الافتراضي في DESC وNULLS LAST في ASC، وتقدر تحددها بنفسك (postgresql.org/docs/current/queries-order.html).\nالحل: ORDER BY score DESC NULLS LAST.\nشفت الـ NULLs فوق قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post210",
+    "tag": "#210_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 18 يونيو · 12:00 ظهرًا",
+    "video": "videos/post210.mp4",
+    "poster": "videos/post210.jpg",
+    "caption": "#210_tricky_job\nبتخلط بين checkout وrestore؟\nGIT | مستوى: مبتدئ\ngit checkout بتعمل أكتر من حاجة: تبديل برانش أو استرجاع ملف. git restore اتضافت عشان تسترجع الملفات بس، و--staged بتشيل من الـ staging من غير ما تلمس الشغل (git-scm.com/docs/git-restore).\nالحل: git restore للملفات، وgit restore --staged للـ staging، وسيب checkout للبرانشات.\nهتستخدم restore من دلوقتي؟\n#Neo #tricky_job #Git #DevTips #VersionControl"
+  },
+  {
+    "id": "post211",
+    "tag": "#211_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 19 يونيو · 12:00 ظهرًا",
+    "video": "videos/post211.mp4",
+    "poster": "videos/post211.jpg",
+    "caption": "#211_tricky_job\nاللون مش ظاهر والمتغير مش معرّف؟\nCSS | مستوى: متوسط\nلو الـ custom property مش معرّفة، var() بترجع القيمة الاحتياطية اللي بعد الكومّا، ولو مفيش احتياطية الخاصية بتبقى غير صالحة. MDN بتشرح الشكل ده (developer.mozilla.org/en-US/docs/Web/CSS/var).\nالحل: حط احتياطية في var()، وعرّف المتغيرات على :root.\nبتستخدم CSS variables؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post212",
+    "tag": "#212_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 20 يونيو · 12:00 ظهرًا",
+    "video": "videos/post212.mp4",
+    "poster": "videos/post212.jpg",
+    "caption": "#212_tricky_job\nعايز جزء من السطر بولد؟\nFLUTTER | مستوى: متوسط\nلو عايز أكتر من ستايل في نفس السطر، Text واحد مش بيكفي. RichText بتاخد TextSpan فيه children، وكل span بياخد ستايله، والنص بيلف كسطر واحد (api.flutter.dev/flutter/widgets/RichText-class.html).\nالحل: RichText مع TextSpan وchildren لكل جزء بستايله.\nبتعمل ده إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   }
 ];
