@@ -343,5 +343,365 @@ const POSTS = [
     video: "videos/post39.mp4",
     poster: "videos/post39.jpg",
     caption: "#39_tricky_job\nجمع رقمين بيدّي 53؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nقيمة الـ input دايمًا string، والـ + مع string بتعمل concatenation: \"5\" + \"3\" بـ \"53\" مش 8. الـ + في JavaScript بتعمل جمع أرقام أو دمج نصوص حسب النوع. (MDN: Addition operator)\nالحل: Number(a) + Number(b).\nاتخدعت قبل كده بقيمة جاية من input؟\n#JavaScript #Programming #Coding #Beginners #Neo #tricky_job"
+  },
+  {
+    "id": "post40",
+    "tag": "#40_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 30 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post40.mp4",
+    "poster": "videos/post40.jpg",
+    "caption": "#40_tricky_job\nضغطت على الزرار والرقم ما اتغيرش على الشاشة؟\nFLUTTER | مستوى: مبتدئ\ncounter++ بيغيّر المتغير في الذاكرة بس، لكن Flutter مش عارف إن في حاجة اتغيرت فمش بيعيد رسم الشاشة. حسب docs.flutter.dev/ui/interactivity، setState هي اللي بتقول للـ framework يعمل build تاني.\nالحل: حط التعديل جوه setState(() { counter++; }) في StatefulWidget.\nانت بتستخدم إيه لإدارة الـ state في مشاريعك؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post41",
+    "tag": "#41_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الخميس 31 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post41.mp4",
+    "poster": "videos/post41.jpg",
+    "caption": "#41_tricky_job\nشريط أصفر وأسود في الـ Row؟\nFLUTTER | مستوى: مبتدئ\nالـ Row عرضه محدود (360 مثلا)، والـ Text الطويل محتاج مساحة أكبر، فبيحصل RenderFlex overflowed. المصدر: docs.flutter.dev/testing/common-errors.\nالحل: لف الـ Text بـ Expanded عشان ياخد المساحة المتبقية، أو استخدم overflow: TextOverflow.ellipsis.\nمرّ عليك الشريط ده قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post42",
+    "tag": "#42_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 1 يناير · 12:00 ظهرًا",
+    "video": "videos/post42.mp4",
+    "poster": "videos/post42.jpg",
+    "caption": "#42_tricky_job\nغيرت القيمة وعملت hot reload ومفيش حاجة اتغيرت؟\nFLUTTER | مستوى: مبتدئ\nحسب docs.flutter.dev/tools/hot-reload، الـ hot reload مبيعيدش تشغيل main() ولا initState()، فالقيمة اللي اتحسبت في initState فضلت زي ما هي.\nالحل: اعمل hot restart (بيبدأ من الأول وبيصفّر الـ state).\nبتستخدم hot reload ولا hot restart أكتر؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post43",
+    "tag": "#43_tricky_job",
+    "topic": "DART",
+    "date": "السبت 2 يناير · 12:00 ظهرًا",
+    "video": "videos/post43.mp4",
+    "poster": "videos/post43.jpg",
+    "caption": "#43_tricky_job\nfinal ولا const في Dart؟\nDART | مستوى: مبتدئ\nconst لازم قيمتها تكون معروفة وقت الـ compile. DateTime.now() بتتحسب وقت التشغيل، فـ const now = DateTime.now() هتدّي error. المصدر: dart.dev/language/variables.\nالحل: معروفة من الكود؟ const. جاية وقت التشغيل؟ final.\nكنت فاكر الفرق بينهم قبل ما تشوف الفيديو؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post44",
+    "tag": "#44_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 3 يناير · 12:00 ظهرًا",
+    "video": "videos/post44.mp4",
+    "poster": "videos/post44.jpg",
+    "caption": "#44_tricky_job\nليه setState بتضرب؟\nFLUTTER | مستوى: متوسط\nلو استنيت response (await) والمستخدم قفل الصفحة، الـ State بقى disposed، وsetState بعدها بتطلّع \"setState() called after dispose()\". حسب api.flutter.dev (State.mounted/setState)، setState مسموح بس لما mounted تكون true.\nالحل: بعد الـ await اكتب if (mounted) setState(...).\nحصلك الـ error ده في request بيتأخر؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post45",
+    "tag": "#45_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 4 يناير · 12:00 ظهرًا",
+    "video": "videos/post45.mp4",
+    "poster": "videos/post45.jpg",
+    "caption": "#45_tricky_job\nerror بتطلع مع Image.asset؟\nFLUTTER | مستوى: مبتدئ\nالملف موجود في الفولدر بس Flutter مش بيشوف إلا الـ assets المسجلة في pubspec.yaml (docs.flutter.dev/ui/assets/assets-and-images).\nالحل: سجّل الصورة تحت flutter: assets:، وبعدها flutter pub get وrestart للتطبيق.\nوقعت في مشكلة المسافات في pubspec قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post46",
+    "tag": "#46_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 5 يناير · 12:00 ظهرًا",
+    "video": "videos/post46.mp4",
+    "poster": "videos/post46.jpg",
+    "caption": "#46_tricky_job\nRangeError في الـ loop؟\nDART | مستوى: مبتدئ\nالشرط i <= list.length بيخلي i يوصل 3 في list فيها 3 عناصر، وآخر index صالح هو 2. فبيطلع RangeError (api.flutter.dev RangeError).\nالحل: i < list.length، أو for (final item in list) من غير index خالص.\nبتفضل for العادي ولا for in؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post47",
+    "tag": "#47_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 6 يناير · 12:00 ظهرًا",
+    "video": "videos/post47.mp4",
+    "poster": "videos/post47.jpg",
+    "caption": "#47_tricky_job\nSizedBox ولا Container؟\nFLUTTER | مستوى: مبتدئ\nContainer widget كبير بيجمع padding وcolor وconstraints وdecoration. لو عايز مسافة بس، SizedBox أخف وأوضح (api.flutter.dev SizedBox / Container).\nالحل: SizedBox(height: 16) للمسافات، Container لما تحتاج decoration أو padding.\nكنت بتستخدم Container للمسافات؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post48",
+    "tag": "#48_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الخميس 7 يناير · 12:00 ظهرًا",
+    "video": "videos/post48.mp4",
+    "poster": "videos/post48.jpg",
+    "caption": "#48_tricky_job\nمش عارف تختار Stateless ولا Stateful؟\nFLUTTER | مستوى: مبتدئ\nالسؤال: الشاشة دي هتتغير بعد ما تتعرض؟ نص ثابت أو أيقونة يبقى StatelessWidget. counter أو checkbox أو input يبقى StatefulWidget مع State وsetState (docs.flutter.dev/ui/interactivity).\nالحل: ابدأ بـ Stateless، وخلّي Stateful للحاجات اللي بتتغير بس.\nبتبدأ بأنهي نوع لما تعمل widget جديد؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post49",
+    "tag": "#49_tricky_job",
+    "topic": "DART",
+    "date": "الجمعة 8 يناير · 12:00 ظهرًا",
+    "video": "videos/post49.mp4",
+    "poster": "videos/post49.jpg",
+    "caption": "#49_tricky_job\nString? والـ null في Dart\nDART | مستوى: مبتدئ\nString من غير علامة سؤال عمرها ما تبقى null، لكن String? ممكن. عشان كده الـ compiler مش هيسمحلك تكتب name.length عليها (dart.dev/null-safety/understanding-null-safety).\nالحل: افحص الأول (if name != null) أو استخدم name?.length. علامة ! بتقع وقت التشغيل لو القيمة null.\nبتستخدم ! كتير ولا بتفحص الأول؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post50",
+    "tag": "#50_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 9 يناير · 12:00 ظهرًا",
+    "video": "videos/post50.mp4",
+    "poster": "videos/post50.jpg",
+    "caption": "#50_tricky_job\nليه 5 بتساوي \"5\" في JavaScript؟\nJAVASCRIPT | مستوى: مبتدئ\n== بتحوّل النوع قبل المقارنة فـ 5 == \"5\" بترجع true. === بتقارن النوع والقيمة (MDN: Equality comparisons and sameness).\nالحل: استخدم === دايما، و== بس لو عارف ليه.\nشفت bug بسبب == قبل كده؟\n#JavaScript #WebDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post51",
+    "tag": "#51_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 10 يناير · 12:00 ظهرًا",
+    "video": "videos/post51.mp4",
+    "poster": "videos/post51.jpg",
+    "caption": "#51_tricky_job\nmain ولا cross في Column؟\nFLUTTER | مستوى: مبتدئ\nفي الـ Column المحور الرئيسي رأسي، فـ mainAxisAlignment بيحرّك الولاد فوق وتحت. شمال ويمين ده crossAxisAlignment. في الـ Row بيتبدلوا (api.flutter.dev/flutter/widgets/Column-class.html).\nالحل: crossAxisAlignment: CrossAxisAlignment.start للشمال.\nبتفتكر الفرق ولا بتجرب لحد ما يظبط؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post52",
+    "tag": "#52_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 11 يناير · 12:00 ظهرًا",
+    "video": "videos/post52.mp4",
+    "poster": "videos/post52.jpg",
+    "caption": "#52_tricky_job\nالـ state راحت للعنصر الغلط؟\nFLUTTER | مستوى: متوسط\nFlutter بيقارن الـ widget الجديد بالقديم بالنوع والـ key. من غير key، لو شلت عنصر من النص الـ state بتفضل في مكانها وبتبان على عنصر تاني (api.flutter.dev/flutter/widgets/Widget/key.html).\nالحل: اديه key، زي ValueKey(item.id).\nعملت list فيها checkboxes وحصلت لك المشكلة دي؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post53",
+    "tag": "#53_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 12 يناير · 12:00 ظهرًا",
+    "video": "videos/post53.mp4",
+    "poster": "videos/post53.jpg",
+    "caption": "#53_tricky_job\nTextEditingController محتاج dispose؟\nFLUTTER | مستوى: مبتدئ\nالـ controller بيمسك resources، ولما الصفحة تتقفل لازم تقفله بنفسك. الـ docs بتفكّر بكده (api.flutter.dev/flutter/widgets/TextEditingController-class.html).\nالحل: override لـ dispose، وجواها controller.dispose() وبعدها super.dispose().\nبتنسى dispose أحيانا ولا بتكتبها أول ما تعمل controller؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post54",
+    "tag": "#54_tricky_job",
+    "topic": "DART",
+    "date": "الأربعاء 13 يناير · 12:00 ظهرًا",
+    "video": "videos/post54.mp4",
+    "poster": "videos/post54.jpg",
+    "caption": "#54_tricky_job\nadd على List في Dart بتضرب؟\nDART | مستوى: مبتدئ\nList.filled بتعمل list طولها ثابت (fixed-length) بشكل افتراضي، فـ add بترمي UnsupportedError (api.flutter.dev/flutter/dart-core/List/List.filled.html).\nالحل: List.filled(3, 0, growable: true)، أو list فاضية <int>[] وبعدها add.\nكنت فاكر إن كل list في Dart بتكبر؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post55",
+    "tag": "#55_tricky_job",
+    "topic": "DART",
+    "date": "الخميس 14 يناير · 12:00 ظهرًا",
+    "video": "videos/post55.mp4",
+    "poster": "videos/post55.jpg",
+    "caption": "#55_tricky_job\nrequired في named parameters\nDART | مستوى: مبتدئ\nالـ named parameters اختيارية إلا لو كتبت required. من غير required ومن غير default، لازم النوع يقبل null، وإلا الـ compiler يرفض (dart.dev/language/functions).\nالحل: required String name. وده نفس required this.title اللي بتشوفه في الـ widgets.\nبتستخدم required في كل constructor ولا بتسيبها اختيارية؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post56",
+    "tag": "#56_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 15 يناير · 12:00 ظهرًا",
+    "video": "videos/post56.mp4",
+    "poster": "videos/post56.jpg",
+    "caption": "#56_tricky_job\nعايز مسافة جوه الـ Container وكتبت margin؟\nFLUTTER | مستوى: مبتدئ\nالـ Container بيحط الـ padding حوالين الـ child جوه، وبعدين الـ margin حوالين الـ Container نفسه برّه (api.flutter.dev/flutter/widgets/Container-class.html). فاللون بيمتد مع الـ padding ومش بيدخل في الـ margin.\nالحل: مسافة جوه الخلفية؟ padding. مسافة بين عنصرين؟ margin.\nبتفتكر الفرق ولا بتجرب؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post57",
+    "tag": "#57_tricky_job",
+    "topic": "DART",
+    "date": "السبت 16 يناير · 12:00 ظهرًا",
+    "video": "videos/post57.mp4",
+    "poster": "videos/post57.jpg",
+    "caption": "#57_tricky_job\n$user.name بتطبع حاجة غلط في Dart؟\nDART | مستوى: مبتدئ\n$user من غير أقواس بياخد الـ identifier بس، فبيطلع toString بتاع الـ object (Instance of 'User') وبعده .name كنص عادي (dart.dev/language/built-in-types).\nالحل: ${user.name} لأي expression. الأقواس اختيارية للاسم البسيط بس.\nحصلك الموضوع ده قبل كده؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post58",
+    "tag": "#58_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 17 يناير · 12:00 ظهرًا",
+    "video": "videos/post58.mp4",
+    "poster": "videos/post58.jpg",
+    "caption": "#58_tricky_job\ninput() بترجع نص في Python\nPYTHON | مستوى: مبتدئ\ninput بتقرا سطر وترجّعه كنص (str) حتى لو كتبت رقم، فـ age + 1 بتدّي TypeError (docs.python.org/3/library/functions.html).\nالحل: age = int(input(\"age? \")).\nاتعرضت للـ error ده في أول مشروع ليك؟\n#Python #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post59",
+    "tag": "#59_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الاثنين 18 يناير · 12:00 ظهرًا",
+    "video": "videos/post59.mp4",
+    "poster": "videos/post59.jpg",
+    "caption": "#59_tricky_job\nconst array وبتعدّل عليها في JavaScript؟\nJAVASCRIPT | مستوى: مبتدئ\nconst بتمنع إعادة التعيين بس، مش تعديل المحتوى. items.push(3) شغالة، لكن items = [9] بتدّي TypeError (MDN: const).\nالحل: لو عايز تمنع التعديل استخدم Object.freeze.\nكنت فاكر const بتجمّد القيمة؟\n#JavaScript #WebDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post60",
+    "tag": "#60_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 19 يناير · 12:00 ظهرًا",
+    "video": "videos/post60.mp4",
+    "poster": "videos/post60.jpg",
+    "caption": "#60_tricky_job\nlate بتقع التطبيق في Dart؟\nDART | مستوى: متوسط\nlate بتقول للـ compiler إنك هتديه قيمة بعدين، ولو قريت المتغير قبل كده بيطلع runtime error (LateInitializationError) (dart.dev/language/variables).\nالحل: ادّيله قيمة قبل أول استخدام (زي initState)، أو خليه nullable وافحصه.\nبتستخدم late كتير؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post61",
+    "tag": "#61_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 20 يناير · 12:00 ظهرًا",
+    "video": "videos/post61.mp4",
+    "poster": "videos/post61.jpg",
+    "caption": "#61_tricky_job\nالـ request بتتبعت تاني مع كل rebuild؟\nFLUTTER | مستوى: متوسط\nلو عملت الـ future جوه build، كل rebuild للـ parent بيبدأ المهمة من الأول. الـ docs بتقول الـ future لازم يتعمل قبل كده (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: خزّنه في متغير في initState ومرّره للـ FutureBuilder.\nبتعمل الـ future فين عادة؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post62",
+    "tag": "#62_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الخميس 21 يناير · 12:00 ظهرًا",
+    "video": "videos/post62.mp4",
+    "poster": "videos/post62.jpg",
+    "caption": "#62_tricky_job\nالـ while loop مش بتقف؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ while بتنفّذ طول ما الشرط صح (docs.python.org/3/tutorial/introduction.html). لو المتغير اللي في الشرط ما اتغيرش جوه الـ loop، الشرط يفضل صح للأبد.\nالحل: حدّث المتغير جوه الـ loop: a = a + 1.\nعملت infinite loop بالغلط قبل كده؟\n#Programming #Python #Neo #tricky_job"
+  },
+  {
+    "id": "post63",
+    "tag": "#63_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 22 يناير · 12:00 ظهرًا",
+    "video": "videos/post63.mp4",
+    "poster": "videos/post63.jpg",
+    "caption": "#63_tricky_job\nTextField جوه Row وبيطلع error؟\nFLUTTER | مستوى: مبتدئ\nالـ Row بتدّي ولادها عرض مفتوح، والـ TextField عايز أقصى عرض، فبيطلع \"InputDecorator cannot have an unbounded width\" (docs.flutter.dev/testing/common-errors).\nالحل: لف الـ TextField بـ Expanded.\nوقعت في الـ error ده قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+  },
+  {
+    "id": "post64",
+    "tag": "#64_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 23 يناير · 12:00 ظهرًا",
+    "video": "videos/post64.mp4",
+    "poster": "videos/post64.jpg",
+    "caption": "#64_tricky_job\nmap() مش بتنفّذ على طول؟\nFLUTTER | مستوى: مبتدئ\nفي Dart الـ map() بترجّع Iterable lazy، يعني الكود جواها مش بيشتغل إلا لما تعدّي عليها. الـ docs: api.flutter.dev/flutter/dart-core/Iterable/map.html\nالحل: كلّم toList() لو عايز النتيجة تتنفّذ وتتخزّن.\nهل جرّبت تطبع map() وطلعلك حاجة غريبة؟\n#Flutter #Dart #FlutterDev #Programming #CodingTips #Neo #tricky_job"
+  },
+  {
+    "id": "post65",
+    "tag": "#65_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 24 يناير · 12:00 ظهرًا",
+    "video": "videos/post65.mp4",
+    "poster": "videos/post65.jpg",
+    "caption": "#65_tricky_job\nليه تغيير حرف في string بيدّي error؟\nPYTHON | مستوى: مبتدئ\nالـ strings في Python immutable، مينفعش تعدّل حرف جواها. الـ docs: docs.python.org/3/tutorial/introduction.html\nالحل: اعمل string جديد بالـ slicing أو replace().\nكنت عارف إن الـ string مينفعش يتعدّل؟\n#Python #LearnPython #Programming #CodingTips #Developer #Neo #tricky_job"
+  },
+  {
+    "id": "post66",
+    "tag": "#66_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الاثنين 25 يناير · 12:00 ظهرًا",
+    "video": "videos/post66.mp4",
+    "poster": "videos/post66.jpg",
+    "caption": "#66_tricky_job\nليه NaN مش بيساوي نفسه؟\nJAVASCRIPT | مستوى: مبتدئ\nNaN هي القيمة الوحيدة في JS اللي مش بتساوي نفسها، فـ NaN === NaN بترجّع false. الـ docs: developer.mozilla.org (صفحة NaN)\nالحل: استخدم Number.isNaN(x) للفحص.\nقابلتك المشكلة دي قبل كده؟\n#JavaScript #JS #WebDev #Programming #CodingTips #Neo #tricky_job"
+  },
+  {
+    "id": "post67",
+    "tag": "#67_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 26 يناير · 12:00 ظهرًا",
+    "video": "videos/post67.mp4",
+    "poster": "videos/post67.jpg",
+    "caption": "#67_tricky_job\nExpanded ولا Flexible؟\nFLUTTER | مستوى: مبتدئ\nExpanded بيجبر الـ child يملا المساحة (tight)، أما Flexible فالـ fit بتاعه loose بشكل افتراضي، يعني الـ child ياخد اللي محتاجه بس. الـ docs: api.flutter.dev/flutter/widgets/Flexible-class.html\nالحل: لو مش عايز الـ child يتمدّد، استخدم Flexible.\nبتستخدم أنهي واحد أكتر؟\n#Flutter #Dart #FlutterDev #Widgets #CodingTips #Neo #tricky_job"
+  },
+  {
+    "id": "post68",
+    "tag": "#68_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأربعاء 27 يناير · 12:00 ظهرًا",
+    "video": "videos/post68.mp4",
+    "poster": "videos/post68.jpg",
+    "caption": "#68_tricky_job\nليه range بتقف قبل الرقم؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nفي Python الرقم الأخير في range مش جزء من الـ sequence أبدًا، فـ range(5) بتدّي 0 لحد 4. الـ docs: docs.python.org/3/tutorial/controlflow.html\nالحل: لو عايز توصل لـ 5 اكتب range(1, 6).\nوقعت في الغلطة دي قبل كده؟\n#Python #LearnToCode #Programming #CodingTips #Beginners #Neo #tricky_job"
+  },
+  {
+    "id": "post69",
+    "tag": "#69_tricky_job",
+    "topic": "DART",
+    "date": "الخميس 28 يناير · 12:00 ظهرًا",
+    "video": "videos/post69.mp4",
+    "poster": "videos/post69.jpg",
+    "caption": "#69_tricky_job\nالقسمة في Dart بتدّي كسر؟\nDART | مستوى: مبتدئ\nفي Dart الـ / بترجّع double دايمًا، فـ 10 / 4 = 2.5، والـ ~/ هي القسمة الصحيحة. الـ docs: dart.dev/language/operators\nالحل: استخدم ~/ لو عايز int.\nكنت فاكر إن / بتدّي int؟\n#Dart #Flutter #Programming #CodingTips #LearnDart #Neo #tricky_job"
+  },
+  {
+    "id": "post70",
+    "tag": "#70_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 29 يناير · 12:00 ظهرًا",
+    "video": "videos/post70.mp4",
+    "poster": "videos/post70.jpg",
+    "caption": "#70_tricky_job\nInkWell من غير ripple؟\nFLUTTER | مستوى: متوسط\nالـ ripple بتترسم على الـ Material، ولو الـ Container لونه opaque فوقها بيخبّي الـ splash. الـ docs: api.flutter.dev/flutter/material/InkWell-class.html\nالحل: استخدم Ink(color: ...) بدل Container.\nاتعرضتلك المشكلة دي؟\n#Flutter #Dart #FlutterDev #Widgets #UIDesign #Neo #tricky_job"
+  },
+  {
+    "id": "post71",
+    "tag": "#71_tricky_job",
+    "topic": "DART",
+    "date": "السبت 30 يناير · 12:00 ظهرًا",
+    "video": "videos/post71.mp4",
+    "poster": "videos/post71.jpg",
+    "caption": "#71_tricky_job\n?? و ??= في Dart\nDART | مستوى: مبتدئ\n?? بترجّع القيمة الافتراضية لو الطرف الأول null، و ??= بتعمل assign بس لو المتغير null. الـ docs: dart.dev/language/operators\nالحل: name ?? \"guest\" بدل if/else طويلة.\nبتستخدم ??= قبل كده؟\n#Dart #Flutter #NullSafety #Programming #CodingTips #Neo #tricky_job"
+  },
+  {
+    "id": "post72",
+    "tag": "#72_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 31 يناير · 12:00 ظهرًا",
+    "video": "videos/post72.mp4",
+    "poster": "videos/post72.jpg",
+    "caption": "#72_tricky_job\nمقارنة الـ List بتدّي false؟\nDART | مستوى: مبتدئ\nاتنين list بنفس العناصر، بس كل واحدة object لوحدها، والـ == بتقارن الـ object مش المحتوى. الـ docs: api.flutter.dev/flutter/foundation/listEquals.html (بتقارن العناصر واحد واحد)\nالحل: listEquals في Flutter، أو ListEquality من package collection.\nوقعت في المقارنة دي قبل كده؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
+  },
+  {
+    "id": "post73",
+    "tag": "#73_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 1 فبراير · 12:00 ظهرًا",
+    "video": "videos/post73.mp4",
+    "poster": "videos/post73.jpg",
+    "caption": "#73_tricky_job\nالـ list بتفتكر القديم؟\nPYTHON | مستوى: متوسط\nالـ default value بيتحسب مرة واحدة بس وقت تعريف الـ function، فلو list فاضية بتتشارك بين كل النداءات. الـ docs: docs.python.org/3/tutorial/controlflow.html (\"The default value is evaluated only once\")\nالحل: خلّي الـ default يبقى None، واعمل list جديدة جوه الـ function.\nشفت الغلطة دي قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post74",
+    "tag": "#74_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الثلاثاء 2 فبراير · 12:00 ظهرًا",
+    "video": "videos/post74.mp4",
+    "poster": "videos/post74.jpg",
+    "caption": "#74_tricky_job\nالكسور في JS مش دقيقة؟\nJAVASCRIPT | مستوى: مبتدئ\n0.1 + 0.2 بتطلع 0.30000000000000004 لأن الأرقام بتتخزن binary وبعض الكسور مش بالظبط. الـ docs: developer.mozilla.org (صفحة Number.EPSILON)\nالحل: قارن الفرق مع Number.EPSILON بدل ===، أو toFixed للعرض بس.\nقارنت كسور بـ === قبل كده؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post75",
+    "tag": "#75_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 3 فبراير · 12:00 ظهرًا",
+    "video": "videos/post75.mp4",
+    "poster": "videos/post75.jpg",
+    "caption": "#75_tricky_job\nالمحتوى تحت النوتش؟\nFLUTTER | مستوى: مبتدئ\nالـ Column بتبدأ من حافة الشاشة، والـ notch وشريط الحالة بياخدوا مكان. الـ docs: api.flutter.dev/flutter/widgets/SafeArea-class.html (بتحط padding عشان تتفادى حاجات الـ OS)\nالحل: لف الـ body بـ SafeArea.\nبتنسى SafeArea ولا بتحطها دايمًا؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post76",
+    "tag": "#76_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الخميس 4 فبراير · 12:00 ظهرًا",
+    "video": "videos/post76.mp4",
+    "poster": "videos/post76.jpg",
+    "caption": "#76_tricky_job\nالـ function ما اتندهتش؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nand وor بيوقفوا بدري (short-circuit): التاني مش بيتقيّم لو النتيجة اتحددت. الـ docs: docs.python.org/3/library/stdtypes.html (\"only evaluates the second argument if the first one is false/true\")\nالحل: لو الـ function لازم تشتغل، نادِها قبل الشرط.\nكنت عارف إن and بتتخطى التاني؟\n#Neo #tricky_job #Python #Programming #CodingTips"
+  },
+  {
+    "id": "post77",
+    "tag": "#77_tricky_job",
+    "topic": "DART",
+    "date": "الجمعة 5 فبراير · 12:00 ظهرًا",
+    "video": "videos/post77.mp4",
+    "poster": "videos/post77.jpg",
+    "caption": "#77_tricky_job\nvar ولا dynamic؟\nDART | مستوى: مبتدئ\nvar بيحدد النوع من أول قيمة ويقفله، وdynamic بيسيبه مفتوح بس بتخسر حماية الـ compiler. الـ docs: dart.dev/language/variables\nالحل: var أو نوع صريح، وdynamic في الحالات النادرة.\nبتستخدم أنهي واحد؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
+  },
+  {
+    "id": "post78",
+    "tag": "#78_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 6 فبراير · 12:00 ظهرًا",
+    "video": "videos/post78.mp4",
+    "poster": "videos/post78.jpg",
+    "caption": "#78_tricky_job\nis ولا المقارنة؟\nPYTHON | مستوى: مبتدئ\n== بتقارن القيمة، وis بتقارن الـ object نفسه، فاتنين list متشابهين: == True بس is False. الـ docs: docs.python.org/3/reference/expressions.html (Literals and object identity)\nالحل: == للقيم، وis مع None بس.\nكنت بتستخدم is للمقارنة؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post79",
+    "tag": "#79_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 7 فبراير · 12:00 ظهرًا",
+    "video": "videos/post79.mp4",
+    "poster": "videos/post79.jpg",
+    "caption": "#79_tricky_job\nListView بتتقل؟\nFLUTTER | مستوى: مبتدئ\nListView بالـ children بتبني كل العناصر، أما ListView.builder فبيبني الظاهر بس وبيكمّل مع الـ scroll. الـ docs: api.flutter.dev/flutter/widgets/ListView-class.html (children بتتبني lazily)\nالحل: ListView.builder مع itemCount وitemBuilder.\nبتستخدم builder مع القوائم الكبيرة؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   }
 ];
