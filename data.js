@@ -1648,5 +1648,131 @@ const POSTS = [
     "video": "videos/post184.mp4",
     "poster": "videos/post184.jpg",
     "caption": "#184_tricky_job\nحطيت = جوه الشرط؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nعلامة = بتعيّن قيمة، و == بتقارن، وخلطهم جوه الشرط بيدي نتيجة مش اللي انت قاصدها. توثيق Python بيشرح إن الـ assignment مش تعبير فمينفعش جوه if (docs.python.org/3/reference/expressions.html).\nالحل: == أو === للمقارنة، و = للتعيين بس.\nوقعت في = جوه if قبل كده؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post185",
+    "tag": "#185_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 24 مايو · 12:00 ظهرًا",
+    "video": "videos/post185.mp4",
+    "poster": "videos/post185.jpg",
+    "caption": "#185_tricky_job\nعايز الهيدر يتصغّر مع الـ scroll؟\nFLUTTER | مستوى: متوسط\nالـ AppBar العادي مش بيتصغّر مع التمرير لأنه مش جزء من الـ scroll، أما SliverAppBar فبيتحرك جوه الـ CustomScrollView. توثيق Flutter بيشرح إن SliverAppBar بتتحط في slivers وبتتصغّر مع التمرير (api.flutter.dev/flutter/material/SliverAppBar-class.html).\nالحل: CustomScrollView مع SliverAppBar، و pinned: true لو محتاجها تفضل ظاهرة.\nبتستخدم SliverAppBar؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post186",
+    "tag": "#186_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 25 مايو · 12:00 ظهرًا",
+    "video": "videos/post186.mp4",
+    "poster": "videos/post186.jpg",
+    "caption": "#186_tricky_job\nعايز ترتيب بأكتر من حقل؟\nPYTHON | مستوى: متوسط\nالـ key دالة بتتنادى على كل عنصر وبترجع القيمة اللي الترتيب بيحصل عليها، ولو رجّعت tuple الترتيب بيمشي على عناصرها بالترتيب. توثيق Python بيشرح الـ key functions وقاعدة الترتيب (docs.python.org/3/howto/sorting.html#key-functions).\nالحل: key=lambda x: (-x.score, x.name) للترتيب المركب، وسالبة للعكس.\nبتستخدم key في الترتيب؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post187",
+    "tag": "#187_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 26 مايو · 12:00 ظهرًا",
+    "video": "videos/post187.mp4",
+    "poster": "videos/post187.jpg",
+    "caption": "#187_tricky_job\nعدد الصفوف بعد الـ UNION أقل من المتوقع؟\nSQL | مستوى: متوسط\nالـ UNION بيعمل distinct على النتيجة كلها، فالصفوف المتطابقة بتظهر مرة واحدة، أما UNION ALL فبيمرر كل الصفوف. توثيق PostgreSQL بيشرح الفرق بين الاتنين (postgresql.org/docs/current/queries-union.html).\nالحل: UNION ALL لما تكون متأكد إن مفيش تكرار أو انت عايزه، و UNION لما تحتاج قيم فريدة.\nبتكتب UNION ولا UNION ALL؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post188",
+    "tag": "#188_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 27 مايو · 12:00 ظهرًا",
+    "video": "videos/post188.mp4",
+    "poster": "videos/post188.jpg",
+    "caption": "#188_tricky_job\nعملت reset ومحتاج ترجع؟\nGIT | مستوى: متوسط\nالـ reflog بيسجل كل حركة للـ HEAD، فحتى الـ commits اللي خرجت من الـ log ليها أثر تقدر ترجع بيه. توثيق Git بيوصف reflog كسجل للحركات السابقة للـ refs (git-scm.com/docs/git-reflog).\nالحل: git reflog بعدين reset --hard على الـ hash اللي قبل الغلطة.\nجربت ترجع بـ reflog؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post189",
+    "tag": "#189_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 28 مايو · 12:00 ظهرًا",
+    "video": "videos/post189.mp4",
+    "poster": "videos/post189.jpg",
+    "caption": "#189_tricky_job\nflex: 1 ضيّق المحتوى؟\nCSS | مستوى: متوسط\nالاختصار flex: 1 معناه grow 1 و shrink 1 و basis 0%، فالعنصر بيبدأ من غير عرض ويوزّع المساحة. MDN بيشرح إن flex-basis بتحدد الحجم الابتدائي قبل التوزيع (developer.mozilla.org/en-US/docs/Web/CSS/flex-basis).\nالحل: لو محتاج المحتوى يحدد البداية استخدم flex: 1 1 auto أو حدد flex-basis.\nبتعرف flex: 1 بتعمل إيه بالظبط؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post190",
+    "tag": "#190_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 29 مايو · 12:00 ظهرًا",
+    "video": "videos/post190.mp4",
+    "poster": "videos/post190.jpg",
+    "caption": "#190_tricky_job\nحطيت borderRadius على الصورة ومفيش حاجة؟\nFLUTTER | مستوى: مبتدئ\nالـ Image مش بتقرا borderRadius، فلو حطيتها على الـ Container الحواف بتفضل مربعة. توثيق Flutter بيقول إن ClipRRect بيقص الطفل على مستطيل بحواف دائرية (api.flutter.dev/flutter/widgets/ClipRRect-class.html).\nالحل: ClipRRect حوالين الصورة، أو decoration على Container مع clipBehavior.\nبتلف الصور في ClipRRect؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post191",
+    "tag": "#191_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 30 مايو · 12:00 ظهرًا",
+    "video": "videos/post191.mp4",
+    "poster": "videos/post191.jpg",
+    "caption": "#191_tricky_job\nبتقرا JSON من ملف بـ loads؟\nPYTHON | مستوى: متوسط\njson.loads بتاخد نص، أما json.load فبتقرا من ملف أو stream مباشرة. توثيق Python بيشرح الفرق بين الدالتين (docs.python.org/3/library/json.html).\nالحل: json.load مع with open، و loads للنص الجاي من الشبكة.\nبتستخدم load ولا loads؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post192",
+    "tag": "#192_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الاثنين 31 مايو · 12:00 ظهرًا",
+    "video": "videos/post192.mp4",
+    "poster": "videos/post192.jpg",
+    "caption": "#192_tricky_job\nحفظت object ورجع [object Object]؟\nJAVASCRIPT | مستوى: مبتدئ\nlocalStorage بتخزّن أزواج نصية، فأي object بيتحوّل لنص عام مش بياناتك. MDN بيشرح إن القيم بتتخزّن كنصوص وإن JSON.stringify و JSON.parse هما الطريقة لحفظ الكائنات (developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).\nالحل: JSON.stringify قبل setItem و JSON.parse بعد getItem، وافحص null.\nبتعمل stringify قبل الحفظ؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post193",
+    "tag": "#193_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 1 يونيو · 12:00 ظهرًا",
+    "video": "videos/post193.mp4",
+    "poster": "videos/post193.jpg",
+    "caption": "#193_tricky_job\nالـ pull عمل merge وانت مش مستعد؟\nGIT | مستوى: مبتدئ\ngit pull هو fetch متبوع بـ merge أو rebase على طول، فبيغيّر شغلك من غير ما تشوف اللي جاي. توثيق Git بيوصف pull كخطوتين مدموجتين (git-scm.com/docs/git-pull).\nالحل: git fetch الأول و راجع git log، وبعدها merge أو rebase.\nبتعمل fetch قبل الـ merge؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post194",
+    "tag": "#194_tricky_job",
+    "topic": "CSS",
+    "date": "الأربعاء 2 يونيو · 12:00 ظهرًا",
+    "video": "videos/post194.mp4",
+    "poster": "videos/post194.jpg",
+    "caption": "#194_tricky_job\nبتحدد المسافة بين السطور بـ px؟\nCSS | مستوى: مبتدئ\nline-height برقم من غير وحدة بيتضرب في حجم الخط، فبيكبر مع النص بدل ما يفضل ثابت. MDN بيشرح إن القيمة بلا وحدة بتتحسب من حجم خط العنصر (developer.mozilla.org/en-US/docs/Web/CSS/line-height).\nالحل: line-height: 1.5 أو 1.6 للنصوص الطويلة، وسب px للعناوين لو محتاج تحكم دقيق.\nبتستخدم line-height من غير وحدة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post195",
+    "tag": "#195_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الخميس 3 يونيو · 12:00 ظهرًا",
+    "video": "videos/post195.mp4",
+    "poster": "videos/post195.jpg",
+    "caption": "#195_tricky_job\nالكود بقى جوه 4 مستويات if؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nكل if جوه if بيزوّد مستوى تعشيش، والرجوع البدري بيحوّل الشروط لحراس في أول الدالة. توثيق Python بيشرح إن return بتخرج من الدالة على طول بالقيمة (docs.python.org/3/tutorial/controlflow.html#defining-functions).\nالحل: اعكس الشرط وارجع بدري، وخلي المسار الأساسي مش متعشّش.\nبتستخدم early return؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post196",
+    "tag": "#196_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 4 يونيو · 12:00 ظهرًا",
+    "video": "videos/post196.mp4",
+    "poster": "videos/post196.jpg",
+    "caption": "#196_tricky_job\nالمستخدم عامل دارك مود والتطبيق أبيض؟\nFLUTTER | مستوى: متوسط\nMaterialApp بيستخدم theme واحد لو darkTheme مش متحدد، فإعداد النظام مش بيتأثر. توثيق Flutter بيشرح إن themeMode بتحدد إذا كان بيستخدم light أو dark أو إعداد النظام (api.flutter.dev/flutter/material/ThemeMode-class.html).\nالحل: حدد theme و darkTheme و themeMode: ThemeMode.system.\nعندك darkTheme في التطبيق؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post197",
+    "tag": "#197_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 5 يونيو · 12:00 ظهرًا",
+    "video": "videos/post197.mp4",
+    "poster": "videos/post197.jpg",
+    "caption": "#197_tricky_job\nبتاخد [0] من نتيجة filter؟\nJAVASCRIPT | مستوى: مبتدئ\nfilter بتمشي على كل العناصر وترجع ليستة، أما find فبترجع أول عنصر يطابق وتوقف. MDN بيشرح إن find بترجع أول قيمة مطابقة أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find).\nالحل: find للعنصر الواحد، و filter لما تحتاج كل المطابقين.\nبتستخدم find ولا filter[0]؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post198",
+    "tag": "#198_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 6 يونيو · 12:00 ظهرًا",
+    "video": "videos/post198.mp4",
+    "poster": "videos/post198.jpg",
+    "caption": "#198_tricky_job\nنسخة مكتبة كسرت مشروع تاني؟\nPYTHON | مستوى: مبتدئ\nالتثبيت بدون بيئة بيحط المكتبات على مستوى النظام، فأي مشروع بيشوف نفس النسخ. توثيق Python بيشرح إن venv بتعمل بيئة معزولة فيها interpreter ومكتبات خاصة بالمشروع (docs.python.org/3/library/venv.html).\nالحل: python -m venv .venv لكل مشروع، وفعّلها قبل أي pip install.\nبتستخدم venv لكل مشروع؟\n#Neo #tricky_job #Python #LearnPython #Tooling"
   }
 ];
