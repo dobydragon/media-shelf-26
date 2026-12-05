@@ -1396,5 +1396,131 @@ const POSTS = [
     "video": "videos/post156.mp4",
     "poster": "videos/post156.jpg",
     "caption": "#156_tricky_job\nالمستخدم كتب Admin والشرط رفض؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nمقارنة النصوص في Python حساسة لحالة الحروف، فـ Admin و admin قيمتين مختلفتين. توثيق Python بيوصف lower() كدالة بترجع نسخة كل حروفها صغيرة، وده اللي بيستخدم قبل المقارنة (docs.python.org/3/library/stdtypes.html).\nالحل: name.strip().lower() قبل أي مقارنة نص جاي من المستخدم.\nبتعمل lower قبل المقارنة؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post157",
+    "tag": "#157_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 26 أبريل · 12:00 ظهرًا",
+    "video": "videos/post157.mp4",
+    "poster": "videos/post157.jpg",
+    "caption": "#157_tricky_job\nبتعمل متغير عشان تعرف المستخدم اختار إيه؟\nFLUTTER | مستوى: متوسط\nshowDialog بترجع Future بقيمة اللي اتبعتت في Navigator.pop، فتقدر تستقبلها بـ await بدل متغير مشترك. توثيق Flutter بيقول إن الدالة بترجع Future بقيمة نوعها زي ما تحدد (api.flutter.dev/flutter/material/showDialog.html).\nالحل: await showDialog<bool>(...) واستخدم النتيجة، وبعت القيمة من pop.\nبترجّع قيمة من الـ dialogs؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post158",
+    "tag": "#158_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 27 أبريل · 12:00 ظهرًا",
+    "video": "videos/post158.mp4",
+    "poster": "videos/post158.jpg",
+    "caption": "#158_tricky_job\nالـ ! وقّع التطبيق عند المستخدم؟\nDART | مستوى: متوسط\nالـ ! بتقول للـ compiler إن القيمة مش null، ولو طلعت null التطبيق بيرمي error وقت التشغيل. توثيق Dart بيشرح إن الـ null check operator بيستخدم لما تكون متأكد، وإن ?. و ?? بدايل آمنة (dart.dev/null-safety/understanding-null-safety).\nالحل: استخدم ?. مع ?? بدل !، وخلي ! للحالات اللي مستحيل تكون null.\nبتستخدم ! كتير في الكود؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+  },
+  {
+    "id": "post159",
+    "tag": "#159_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 28 أبريل · 12:00 ظهرًا",
+    "video": "videos/post159.mp4",
+    "poster": "videos/post159.jpg",
+    "caption": "#159_tricky_job\nالتقريب طلع مش اللي متوقع؟\nPYTHON | مستوى: متوسط\nround بتحوّل للزوجي عند التعادل بالظبط، فـ 2.5 بتبقى 2 و3.5 بتبقى 4، وده تقريب البنوك مش التقريب لأعلى. توثيق Python بيشرح إن round بترجع أقرب عدد صحيح وبتختار الزوجي في حالة التعادل (docs.python.org/3/library/functions.html#round).\nالحل: لو محتاج تقريب مالي استخدم Decimal و quantize بـ ROUND_HALF_UP.\nاعتمدت على round في حسابات؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post160",
+    "tag": "#160_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 29 أبريل · 12:00 ظهرًا",
+    "video": "videos/post160.mp4",
+    "poster": "videos/post160.jpg",
+    "caption": "#160_tricky_job\nالمتوسط طالع مش منطقي؟\nSQL | مستوى: متوسط\navg و sum و count(col) بتتجاهل الصفوف اللي القيمة فيها NULL، فالمقام بيبقى أصغر من عدد الصفوف. توثيق PostgreSQL بيقول إن دوال التجميع دي بتتخطى الـ NULL إلا لو حددت غير كده (postgresql.org/docs/current/functions-aggregate.html).\nالحل: حدد انت عايز الـ NULL تتحسب إزاي، واستخدم COALESCE أو count(*) للمقام.\nبتحسب المتوسط على عمود فيه NULL؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post161",
+    "tag": "#161_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 30 أبريل · 12:00 ظهرًا",
+    "video": "videos/post161.mp4",
+    "poster": "videos/post161.jpg",
+    "caption": "#161_tricky_job\nنقلت تعديل من فرع لفرع بإيدك؟\nGIT | مستوى: متوسط\ncherry-pick بياخد التغييرات اللي في commit معين ويعملها commit جديد على الفرع الحالي. توثيق Git بيقول إن الأمر بيطبق التغييرات اللي عملها الـ commit المحدد على الفرع الحالي (git-scm.com/docs/git-cherry-pick).\nالحل: git cherry-pick <hash> بدل النسخ اليدوي، ولو فيه conflicts حلها زي الـ merge.\nبتستخدم cherry-pick؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post162",
+    "tag": "#162_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 1 مايو · 12:00 ظهرًا",
+    "video": "videos/post162.mp4",
+    "poster": "videos/post162.jpg",
+    "caption": "#162_tricky_job\nشلت الـ outline من الـ inputs؟\nCSS | مستوى: متوسط\nالـ outline هو العلامة الوحيدة اللي بتوريك فين التركيز وانت بتستخدم الكيبورد، ولو شلتها من غير بديل المستخدم بيفقد مكانه. MDN بيشرح إن :focus-visible بتتفعل لما المتصفح يقرر إن التركيز محتاج يبان، زي التنقل بالكيبورد (developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible).\nالحل: استبدل outline: none بـ style واضح على :focus-visible.\nعندك outline: none في الكود؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
+  },
+  {
+    "id": "post163",
+    "tag": "#163_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأحد 2 مايو · 12:00 ظهرًا",
+    "video": "videos/post163.mp4",
+    "poster": "videos/post163.jpg",
+    "caption": "#163_tricky_job\nبتستخدم == null عشان تمسك الاتنين؟\nJAVASCRIPT | مستوى: مبتدئ\nundefined معناها القيمة مش متحددة أصلاً، وnull معناها القيمة متحددة إنها فاضية. MDN بيوضّح الفرق وإن المقارنة الصارمة === بتفرّق بينهم (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/null).\nالحل: === undefined و === null كل واحدة لوحدها، و ?? للقيمة البديلة.\nبتفرّق بين null و undefined؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post164",
+    "tag": "#164_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 3 مايو · 12:00 ظهرًا",
+    "video": "videos/post164.mp4",
+    "poster": "videos/post164.jpg",
+    "caption": "#164_tricky_job\nطلع error setState بعد ما قفلت الشاشة؟\nFLUTTER | مستوى: متوسط\nTimer.periodic بيفضل بينادي الـ callback بعد ما الشاشة تتقفل، فـ setState بتتنادى على State اتشالت. توثيق Dart بيقول إن cancel بتوقف الـ timer وتمنع أي نداءات تانية (api.dart.dev/stable/dart-core/Timer-class.html).\nالحل: احفظ الـ Timer واعمل cancel في dispose قبل super.dispose().\nبتعمل cancel للـ timers؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post165",
+    "tag": "#165_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 4 مايو · 12:00 ظهرًا",
+    "video": "videos/post165.mp4",
+    "poster": "videos/post165.jpg",
+    "caption": "#165_tricky_job\nبتفحص نص بشروط in متكررة؟\nPYTHON | مستوى: متوسط\nوحدة re بتدوّر على نمط في نص وتقدر تتأكد من الشكل كله بـ fullmatch. توثيق Python بيشرح الدوال الأساسية زي search و match و fullmatch (docs.python.org/3/library/re.html).\nالحل: re.fullmatch للنمط الكامل، و re.search للبحث في أي مكان.\nبتستخدم re ولا شروط in؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post166",
+    "tag": "#166_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 5 مايو · 12:00 ظهرًا",
+    "video": "videos/post166.mp4",
+    "poster": "videos/post166.jpg",
+    "caption": "#166_tricky_job\nنفس الاستعلام بقى بطيء لما البيانات كبرت؟\nSQL | مستوى: متوسط\nمن غير index على العمود اللي بتفلتر بيه، قاعدة البيانات بتقرا الجدول كله لكل استعلام. توثيق PostgreSQL بيشرح إن الـ index بيسمح بالوصول للصفوف المطلوبة من غير مسح كامل (postgresql.org/docs/current/indexes.html).\nالحل: اعمل index على أعمدة الـ WHERE والـ JOIN، وافحص الخطة بـ EXPLAIN.\nبتشوف EXPLAIN قبل ما تضيف index؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post167",
+    "tag": "#167_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 6 مايو · 12:00 ظهرًا",
+    "video": "videos/post167.mp4",
+    "poster": "videos/post167.jpg",
+    "caption": "#167_tricky_job\nبترجع لإصدار قديم إزاي؟\nGIT | مستوى: مبتدئ\nالـ tag بيدّي اسم ثابت لـ commit، فتقدر ترجع لإصدار معين بالاسم بدل ما تدوّر على hash. توثيق Git بيشرح إن -a بتعمل annotated tag مع رسالة، وإن الـ tags محتاجة push لوحدها (git-scm.com/docs/git-tag).\nالحل: git tag -a v1.2 -m 'release' عند كل إصدار، و git push --tags.\nبتعمل tags للإصدارات؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post168",
+    "tag": "#168_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 7 مايو · 12:00 ظهرًا",
+    "video": "videos/post168.mp4",
+    "poster": "videos/post168.jpg",
+    "caption": "#168_tricky_job\nالصفحة بتنطّ وانت بتحمّل الصور؟\nCSS | مستوى: مبتدئ\nمن غير ارتفاع محدد، الصورة بتاخد مساحة صفر لحد ما تحمّل وبعدها الصفحة بتنط. MDN بيشرح إن aspect-ratio بتحدد نسبة العرض للارتفاع فالمتصفح يحجز المكان مقدمًا (developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio).\nالحل: aspect-ratio على الصور أو الأب، مع object-fit: cover.\nبتحدد نسبة الصور في CSS؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post169",
+    "tag": "#169_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 8 مايو · 12:00 ظهرًا",
+    "video": "videos/post169.mp4",
+    "poster": "videos/post169.jpg",
+    "caption": "#169_tricky_job\nبتكتب const لكل حقل في الـ object؟\nJAVASCRIPT | مستوى: مبتدئ\nالـ destructuring بتطلّع قيم متعددة من object أو array في تعبير واحد، وتقدر تحدد قيمة افتراضية. MDN بيشرح صيغة التفكيك للـ objects والـ arrays (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment).\nالحل: const { a, b } = obj، و { a = 0 } لو محتاج default.\nبتستخدم destructuring؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post170",
+    "tag": "#170_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 9 مايو · 12:00 ظهرًا",
+    "video": "videos/post170.mp4",
+    "poster": "videos/post170.jpg",
+    "caption": "#170_tricky_job\nالكود بيقول NameError ومش شايف ليه؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ NameError بتطلع لما الاسم مش متعرّف في المكان ده، وأشهر سبب حرف كبير أو صغير في اسم المتغير. توثيق Python بيوصف NameError كاستثناء بيتنهى لما الاسم مش موجود (docs.python.org/3/library/exceptions.html#NameError).\nالحل: اقرا الاسم في الرسالة وقارنه بسطر التعريف حرف بحرف.\nبتضيّع وقت في NameError؟\n#Neo #tricky_job #Programming #Python #Beginners"
   }
 ];
