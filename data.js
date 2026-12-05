@@ -2152,5 +2152,131 @@ const POSTS = [
     "video": "videos/post240.mp4",
     "poster": "videos/post240.jpg",
     "caption": "#240_tricky_job\nالنص بيرجع فاضي بعد rebuild؟\nFLUTTER | مستوى: متوسط\nلو عملت TextEditingController جوه build، كل rebuild بيعمل واحد جديد والنص القديم بيروح. توثيق Flutter بيقول إن الكنترولر لازم يتعمل مرة ويتشال في dispose (api.flutter.dev/flutter/widgets/TextEditingController-class.html).\nالحل: خزّن الكنترولر في الـ State واعمل dispose في dispose().\nبتحط الكنترولر فين؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post241",
+    "tag": "#241_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 19 يوليو · 12:00 ظهرًا",
+    "video": "videos/post241.mp4",
+    "poster": "videos/post241.jpg",
+    "caption": "#241_tricky_job\nالصف بيعمل overflow لما العناصر تكتر؟\nFLUTTER | مستوى: مبتدئ\nالـ Row بتحط كل الأبناء في سطر واحد ومبتلفش. توثيق Flutter بيقول إن Wrap بتحط الأبناء واحد ورا التاني وبتنقل لسطر جديد لما المساحة تخلص (api.flutter.dev/flutter/widgets/Wrap-class.html).\nالحل: Wrap بدل Row مع spacing وrunSpacing.\nبتستخدم Wrap إمتى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post242",
+    "tag": "#242_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 20 يوليو · 12:00 ظهرًا",
+    "video": "videos/post242.mp4",
+    "poster": "videos/post242.jpg",
+    "caption": "#242_tricky_job\nبرنامجك بياخد رام كتير مع الملفات الكبيرة؟\nPYTHON | مستوى: مبتدئ\nreadlines بتحمّل الملف كله في ليستة قبل ما تبدأ. توثيق Python بيقول إن الملف نفسه iterable وبيقرا سطر بسطر من غير ما يشيله كله (docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects).\nالحل: for line in f بدل readlines لما الملف كبير.\nبتقرا الملفات إزاي؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+  },
+  {
+    "id": "post243",
+    "tag": "#243_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 21 يوليو · 12:00 ظهرًا",
+    "video": "videos/post243.mp4",
+    "poster": "videos/post243.jpg",
+    "caption": "#243_tricky_job\nبتعمل استعلام لكل حالة؟\nSQL | مستوى: متوسط\nلو عايز عدّاد لكل حالة، الاستعلامات المتكررة بتقرا الجدول كذا مرة. توثيق PostgreSQL بيقول إن FILTER بتحدد أي صفوف تدخل في التجميع (postgresql.org/docs/current/sql-expressions.html#SYNTAX-AGGREGATES).\nالحل: COUNT(*) FILTER (WHERE status = 'paid') في نفس الاستعلام.\nبتستخدم FILTER؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post244",
+    "tag": "#244_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 22 يوليو · 12:00 ظهرًا",
+    "video": "videos/post244.mp4",
+    "poster": "videos/post244.jpg",
+    "caption": "#244_tricky_job\nمسحت commit وعايز ترجّع التعديلات؟\nGIT | مستوى: متوسط\nالـ reset بترجّع الـ HEAD لكن الـ mode بيحدد مصير التعديلات. توثيق Git بيقول إن --soft بتسيب التعديلات في الـ staging و--hard بتمسحها من الـ working tree (git-scm.com/docs/git-reset).\nالحل: reset --soft HEAD~1 لتعديل الـ commit، و--hard لما تكون متأكد.\nبتستخدم أنهي mode؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post245",
+    "tag": "#245_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 23 يوليو · 12:00 ظهرًا",
+    "video": "videos/post245.mp4",
+    "poster": "videos/post245.jpg",
+    "caption": "#245_tricky_job\nالأرقام في الجدول مش متراصة؟\nCSS | مستوى: مبتدئ\nبعض الخطوط بتدي كل رقم عرض مختلف عشان النص يبان أحسن. MDN بيشرح إن tabular-nums بتخلي كل الأرقام بنفس العرض (developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric).\nالحل: font-variant-numeric: tabular-nums على خلايا الأرقام.\nلاحظت الفرق ده؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post246",
+    "tag": "#246_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 24 يوليو · 12:00 ظهرًا",
+    "video": "videos/post246.mp4",
+    "poster": "videos/post246.jpg",
+    "caption": "#246_tricky_job\nبتضيف listener لكل عنصر في اللستة؟\nJAVASCRIPT | مستوى: متوسط\nلو ضفت listener لكل عنصر، كل عنصر جديد محتاج واحد وكل حذف محتاج تشيله. MDN بيشرح إن الحدث بيطلع للأب فتسمعه مرة واحدة وتعرف العنصر من target (developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events#event_delegation).\nالحل: listener واحد على الأب مع closest أو matches.\nبتستخدم event delegation؟\n#Neo #tricky_job #JavaScript #WebDev #Performance"
+  },
+  {
+    "id": "post247",
+    "tag": "#247_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 25 يوليو · 12:00 ظهرًا",
+    "video": "videos/post247.mp4",
+    "poster": "videos/post247.jpg",
+    "caption": "#247_tricky_job\nحقل رقمي بياخد قيم غريبة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nدوال التحويل بتفترض إن النص رقم صحيح، وأي حرف زيادة بيوقفها أو بيعدّي قيمة غلط. توثيق Python بيقول إن int بترمي ValueError لو النص مش رقم صحيح (docs.python.org/3/library/functions.html#int).\nالحل: اتأكد إن النص أرقام بس قبل int()، واعرض رسالة واضحة.\nبتتحقق قبل التحويل؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post248",
+    "tag": "#248_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 26 يوليو · 12:00 ظهرًا",
+    "video": "videos/post248.mp4",
+    "poster": "videos/post248.jpg",
+    "caption": "#248_tricky_job\nالمحتوى بيتغير فجأة على الشاشة؟\nFLUTTER | مستوى: متوسط\nلما تبدّل ويدجت بويدجت تاني، Flutter بيشيل القديم ويحط الجديد على طول. توثيق Flutter بيقول إن AnimatedSwitcher بتعمل انتقال لما الابن يتغير (api.flutter.dev/flutter/widgets/AnimatedSwitcher-class.html).\nالحل: AnimatedSwitcher حوالين الابن اللي بيتغير مع duration.\nبتعمل انتقالات إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post249",
+    "tag": "#249_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 27 يوليو · 12:00 ظهرًا",
+    "video": "videos/post249.mp4",
+    "poster": "videos/post249.jpg",
+    "caption": "#249_tricky_job\nبتجمع نصوص بلوب؟\nPYTHON | مستوى: مبتدئ\nكل += على نص بيعمل نص جديد وينسخ القديم، فاللوب بيبقى بطيء مع القوايم الكبيرة. توثيق Python بيقول إن join بترجّع نص واحد من الليستة بفاصل بينهم (docs.python.org/3/library/stdtypes.html#str.join).\nالحل: ' '.join(words) بدل += في لوب.\nبتستخدم join؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+  },
+  {
+    "id": "post250",
+    "tag": "#250_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 28 يوليو · 12:00 ظهرًا",
+    "video": "videos/post250.mp4",
+    "poster": "videos/post250.jpg",
+    "caption": "#250_tricky_job\nالفلتر بـ IN بقى بطيء؟\nSQL | مستوى: متوسط\nالـ IN بتجمّع كل النتائج من الاستعلام الداخلي الأول. توثيق PostgreSQL بيقول إن EXISTS بتوقف أول ما تلاقي صف مطابق (postgresql.org/docs/current/functions-subquery.html#FUNCTIONS-SUBQUERY-EXISTS).\nالحل: EXISTS مع شرط الربط بدل IN على ليستة كبيرة.\nبتستخدم EXISTS؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post251",
+    "tag": "#251_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 29 يوليو · 12:00 ظهرًا",
+    "video": "videos/post251.mp4",
+    "poster": "videos/post251.jpg",
+    "caption": "#251_tricky_job\nمسحت ملفات مش متتبعة بالغلط؟\nGIT | مستوى: مبتدئ\ngit clean بتمسح الملفات اللي مش متتبعة نهائي ومفيش reflog بيرجّعها. توثيق Git بيقول إن -n بتعرض اللي هيتمسح من غير ما تمسح (git-scm.com/docs/git-clean).\nالحل: git clean -nd الأول، وبعد ما تتأكد -fd.\nبتستخدم git clean؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post252",
+    "tag": "#252_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 30 يوليو · 12:00 ظهرًا",
+    "video": "videos/post252.mp4",
+    "poster": "videos/post252.jpg",
+    "caption": "#252_tricky_job\nعايز النص يقف عند سطرين؟\nCSS | مستوى: متوسط\ntext-overflow بتحتاج سطر واحد وnowrap، فمش بتنفع لكارت بعنوان سطرين. MDN بيشرح إن -webkit-line-clamp مع display: -webkit-box بتقص بعد عدد أسطر (developer.mozilla.org/en-US/docs/Web/CSS/-webkit-line-clamp).\nالحل: display: -webkit-box مع -webkit-line-clamp وoverflow: hidden.\nبتقص النصوص إزاي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post253",
+    "tag": "#253_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 31 يوليو · 12:00 ظهرًا",
+    "video": "videos/post253.mp4",
+    "poster": "videos/post253.jpg",
+    "caption": "#253_tricky_job\nخانة الأرقام بتاخد حروف؟\nFLUTTER | مستوى: مبتدئ\nالـ keyboardType بيغيّر شكل الكيبورد بس، والكيبورد الخارجي أو اللصق بيعدّي أي حاجة. توثيق Flutter بيقول إن inputFormatters بتتحكم في النص المسموح قبل ما يظهر (api.flutter.dev/flutter/services/TextInputFormatter-class.html).\nالحل: keyboardType مع inputFormatters: [FilteringTextInputFormatter.digitsOnly].\nبتستخدم inputFormatters؟\n#Neo #tricky_job #Flutter #Dart #MobileDev"
+  },
+  {
+    "id": "post254",
+    "tag": "#254_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 1 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post254.mp4",
+    "poster": "videos/post254.jpg",
+    "caption": "#254_tricky_job\nبتكتب if/else طويل لتحويل قيمة؟\nDART | مستوى: متوسط\nسلسلة if على نفس المتغير بتطول والحالة الافتراضية سهل تتنسى. توثيق Dart بيقول إن switch expression بترجّع قيمة وبتستخدم _ كحالة افتراضية (dart.dev/language/branches#switch-expressions).\nالحل: switch expression مع _ للحالة الافتراضية.\nبتستخدم switch expressions؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
   }
 ];
