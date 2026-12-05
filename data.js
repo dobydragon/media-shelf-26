@@ -1522,5 +1522,131 @@ const POSTS = [
     "video": "videos/post170.mp4",
     "poster": "videos/post170.jpg",
     "caption": "#170_tricky_job\nالكود بيقول NameError ومش شايف ليه؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ NameError بتطلع لما الاسم مش متعرّف في المكان ده، وأشهر سبب حرف كبير أو صغير في اسم المتغير. توثيق Python بيوصف NameError كاستثناء بيتنهى لما الاسم مش موجود (docs.python.org/3/library/exceptions.html#NameError).\nالحل: اقرا الاسم في الرسالة وقارنه بسطر التعريف حرف بحرف.\nبتضيّع وقت في NameError؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post171",
+    "tag": "#171_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 10 مايو · 12:00 ظهرًا",
+    "video": "videos/post171.mp4",
+    "poster": "videos/post171.jpg",
+    "caption": "#171_tricky_job\nالألوان بتتغير من غير انتقال؟\nFLUTTER | مستوى: مبتدئ\nالـ Container بيرسم القيمة الجديدة على طول، فالتغيير بيبان كقفزة. توثيق Flutter بيقول إن AnimatedContainer بيعمل animation بين القيم القديمة والجديدة على مدة تحددها (api.flutter.dev/flutter/widgets/AnimatedContainer-class.html).\nالحل: بدّل Container بـ AnimatedContainer وزوّد duration.\nبتستخدم النسخ المتحركة ولا Container عادي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post172",
+    "tag": "#172_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 11 مايو · 12:00 ظهرًا",
+    "video": "videos/post172.mp4",
+    "poster": "videos/post172.jpg",
+    "caption": "#172_tricky_job\nبتدوّر على الـ commit اللي كسر حاجة؟\nGIT | مستوى: متوسط\ngit bisect بيعمل بحث ثنائي بين commit سليم وcommit فيه المشكلة، وكل خطوة بتقول good أو bad. توثيق Git بيشرح إن bisect بيختار الـ commit في النص ويضيّق المدى لحد ما يحدد أول commit سبب المشكلة (git-scm.com/docs/git-bisect).\nالحل: git bisect start ثم bad ثم good على إصدار سليم، وبعدها reset.\nجربت bisect قبل كده؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post173",
+    "tag": "#173_tricky_job",
+    "topic": "CSS",
+    "date": "الأربعاء 12 مايو · 12:00 ظهرًا",
+    "video": "videos/post173.mp4",
+    "poster": "videos/post173.jpg",
+    "caption": "#173_tricky_job\nالمستخدم كبّر الخط والتطبيق ما اتغيّرش؟\nCSS | مستوى: مبتدئ\nالـ px ثابت ومش بيتأثر بإعدادات المتصفح، أما rem فمربوطة بحجم خط الـ root اللي المستخدم يقدر يغيّره. MDN بيشرح وحدات الطول وإن rem بتتحسب من حجم خط العنصر الجذري (developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units).\nالحل: استخدم rem للنصوص والمسافات، وسب px للحدود والظلال.\nبتكتب النصوص بـ rem ولا px؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
+  },
+  {
+    "id": "post174",
+    "tag": "#174_tricky_job",
+    "topic": "DART",
+    "date": "الخميس 13 مايو · 12:00 ظهرًا",
+    "video": "videos/post174.mp4",
+    "poster": "videos/post174.jpg",
+    "caption": "#174_tricky_job\nبتكتب اسم الكائن في كل سطر إعداد؟\nDART | مستوى: متوسط\nالـ cascade operator (..) بتنادي أعضاء على نفس الكائن وبترجّع الكائن نفسه، فتقدر تجهّزه في تعبير واحد. توثيق Dart بيوصف الـ cascades كطريقة لتنفيذ تسلسل عمليات على نفس الكائن (dart.dev/language/operators).\nالحل: استخدم .. لإعداد كائن جديد، وخلي المتغير مرة واحدة.\nبتستخدم cascades؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+  },
+  {
+    "id": "post175",
+    "tag": "#175_tricky_job",
+    "topic": "PYTHON",
+    "date": "الجمعة 14 مايو · 12:00 ظهرًا",
+    "video": "videos/post175.mp4",
+    "poster": "videos/post175.jpg",
+    "caption": "#175_tricky_job\nالمستخدم كتب yes والشرط رفض؟\nPYTHON | مستوى: مبتدئ\nأي مسافة أو سطر جديد في أول أو آخر النص بيخلي المقارنة تفشل، لأن النص مش متساوي حرف بحرف. توثيق Python بيوصف strip كدالة بترجع نسخة من النص من غير المسافات في الطرفين (docs.python.org/3/library/stdtypes.html).\nالحل: input().strip() لكل نص من المستخدم، و casefold() لو المقارنة مش حساسة.\nبتعمل strip على الـ input؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post176",
+    "tag": "#176_tricky_job",
+    "topic": "SQL",
+    "date": "السبت 15 مايو · 12:00 ظهرًا",
+    "video": "videos/post176.mp4",
+    "poster": "videos/post176.jpg",
+    "caption": "#176_tricky_job\nبتعمل تصنيف الصفوف في كود التطبيق؟\nSQL | مستوى: متوسط\nCASE WHEN بترجّع قيمة حسب شرط، فبتقدر تعمل عمود مصنّف وتجمّع عليه في نفس الاستعلام. توثيق PostgreSQL بيشرح صيغة CASE داخل تعبيرات الـ SELECT (postgresql.org/docs/current/functions-conditional.html).\nالحل: CASE WHEN ... END AS الاسم، و GROUP BY على نفس التعبير لو محتاج.\nبتستخدم CASE WHEN؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post177",
+    "tag": "#177_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأحد 16 مايو · 12:00 ظهرًا",
+    "video": "videos/post177.mp4",
+    "poster": "videos/post177.jpg",
+    "caption": "#177_tricky_job\nالـ loop طلعت مفاتيح مش بتاعتك؟\nJAVASCRIPT | مستوى: مبتدئ\nfor...in بتمر على كل الخصائص الموروثة القابلة للتعداد كمان، فممكن تطلع مفاتيح من الـ prototype. MDN بيشرح إن Object.entries بترجع أزواج [key, value] للخصائص الخاصة بالكائن (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries).\nالحل: Object.entries مع for...of، أو Object.keys لو محتاج المفاتيح بس.\nبتلف على الـ objects بـ إيه؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post178",
+    "tag": "#178_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 17 مايو · 12:00 ظهرًا",
+    "video": "videos/post178.mp4",
+    "poster": "videos/post178.jpg",
+    "caption": "#178_tricky_job\nعايز الصورة تطير للشاشة التانية؟\nFLUTTER | مستوى: متوسط\nالـ Hero بيعمل animation للعنصر اللي ليه نفس الـ tag بين الشاشتين وقت الـ push. توثيق Flutter بيشرح إن العنصر بيتحرك من مكانه في الشاشة الأولى لمكانه في التانية (api.flutter.dev/flutter/widgets/Hero-class.html).\nالحل: Hero بنفس الـ tag على العنصر في الشاشتين، وخلي الـ tag فريد.\nبتستخدم Hero في التنقل؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post179",
+    "tag": "#179_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 18 مايو · 12:00 ظهرًا",
+    "video": "videos/post179.mp4",
+    "poster": "videos/post179.jpg",
+    "caption": "#179_tricky_job\nالترتيب طلع غلط مع إن التواريخ شكلها صح؟\nPYTHON | مستوى: متوسط\nمقارنة النصوص بتحصل حرف بحرف، فـ 2027-10 بتيجي قبل 2027-9 لأن 1 أصغر من 9. توثيق Python بيوفر date.fromisoformat لتحويل نص ISO لتاريخ قابل للمقارنة (docs.python.org/3/library/datetime.html).\nالحل: حوّل بـ date.fromisoformat أو datetime.strptime قبل أي مقارنة.\nبتقارن تواريخ كـ strings؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post180",
+    "tag": "#180_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 19 مايو · 12:00 ظهرًا",
+    "video": "videos/post180.mp4",
+    "poster": "videos/post180.jpg",
+    "caption": "#180_tricky_job\nبتكتب ليستة IDs بإيدك في الـ query؟\nSQL | مستوى: متوسط\nالـ subquery بتتنفّذ جوه استعلام تاني وبتغذّي الشرط بنتيجتها، فمش محتاج تحدّث الليستة يدوي. توثيق PostgreSQL بيشرح صيغة الاستعلامات الفرعية في WHERE و IN (postgresql.org/docs/current/functions-subquery.html).\nالحل: IN (SELECT ...) بدل الليستة الثابتة، و EXISTS لو محتاج فحص وجود.\nبتستخدم subqueries؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post181",
+    "tag": "#181_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 20 مايو · 12:00 ظهرًا",
+    "video": "videos/post181.mp4",
+    "poster": "videos/post181.jpg",
+    "caption": "#181_tricky_job\nمحتاج تعرف سطر معين جاي من إمتى؟\nGIT | مستوى: مبتدئ\ngit blame بيعرض لكل سطر الـ commit والكاتب اللي جابه، فتقدر ترجع للسياق. توثيق Git بيوصف blame كأداة بتوضّح آخر تعديل على كل سطر ومين عمله (git-scm.com/docs/git-blame).\nالحل: git blame على الملف، وبعدها git show على الـ commit.\nبتستخدم blame ولا بتسأل الفريق؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post182",
+    "tag": "#182_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 21 مايو · 12:00 ظهرًا",
+    "video": "videos/post182.mp4",
+    "poster": "videos/post182.jpg",
+    "caption": "#182_tricky_job\nبتحسب place-items بالأرقام كل مرة؟\nCSS | مستوى: متوسط\ngrid-template-areas بترسم شكل الصفحة بالاسم، وكل عنصر بياخد مكانه بـ grid-area. MDN بيشرح إن المناطق بتتحدد بنصوص في الشبكة وبتتكرر بأسماء. (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas)\nالحل: areas للتقسيمات الكبيرة، و line numbers للتفاصيل الصغيرة.\nبتستخدم grid areas؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post183",
+    "tag": "#183_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 22 مايو · 12:00 ظهرًا",
+    "video": "videos/post183.mp4",
+    "poster": "videos/post183.jpg",
+    "caption": "#183_tricky_job\nعدّلت نسخة والليستة الأصلية اتغيرت؟\nJAVASCRIPT | مستوى: مبتدئ\nالـ assignment بينسخ المرجع مش المحتوى، فأي تعديل على copy بيأثر على items. MDN بيشرح إن الـ spread بيعمل نسخة سطحية جديدة من الـ array (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax).\nالحل: [...items] قبل أي تعديل، وافحص لو فيه objects جوه محتاجة نسخة أعمق.\nبتعمل spread قبل التعديل؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post184",
+    "tag": "#184_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 23 مايو · 12:00 ظهرًا",
+    "video": "videos/post184.mp4",
+    "poster": "videos/post184.jpg",
+    "caption": "#184_tricky_job\nحطيت = جوه الشرط؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nعلامة = بتعيّن قيمة، و == بتقارن، وخلطهم جوه الشرط بيدي نتيجة مش اللي انت قاصدها. توثيق Python بيشرح إن الـ assignment مش تعبير فمينفعش جوه if (docs.python.org/3/reference/expressions.html).\nالحل: == أو === للمقارنة، و = للتعيين بس.\nوقعت في = جوه if قبل كده؟\n#Neo #tricky_job #Programming #Python #Beginners"
   }
 ];
