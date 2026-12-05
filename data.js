@@ -1207,5 +1207,68 @@ const POSTS = [
     "video": "videos/post135.mp4",
     "poster": "videos/post135.jpg",
     "caption": "#135_tricky_job\nبتكتب if/else عشان تختار قيمة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالتعبير الشرطي في Python بترجع قيمة واحدة من اتنين حسب الشرط، فبيستبدل if/else اللي بياخد قيمة بس. توثيق Python بيوصف الـ conditional expression بالشكل a if cond else b (docs.python.org/3/reference/expressions.html#conditional-expressions).\nالحل: استخدمه لما تختار قيمة، وسبه بعيد لو فيه منطق أكتر من سطر.\nبتستخدم التعبير الشرطي؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post136",
+    "tag": "#136_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 5 أبريل · 12:00 ظهرًا",
+    "video": "videos/post136.mp4",
+    "poster": "videos/post136.jpg",
+    "caption": "#136_tricky_job\nالكيبورد بيغطي الـ TextField؟\nFLUTTER | مستوى: متوسط\nالـ Scaffold بيصغّر الـ body بمقدار لوحة المفاتيح عن طريق resizeToAvoidBottomInset، ولو قفلتها أو المحتوى مش بيعمل scroll الحقل بيتغطى. توثيق Flutter بيشرح إن الخاصية دي بتحدد إذا كان الـ body بيتصغّر مع الـ keyboard (api.flutter.dev/flutter/material/Scaffold/resizeToAvoidBottomInset.html).\nالحل: سيب resizeToAvoidBottomInset زي ما هي، وحط المحتوى في SingleChildScrollView.\nبتحط Form جوه SingleChildScrollView؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post137",
+    "tag": "#137_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 6 أبريل · 12:00 ظهرًا",
+    "video": "videos/post137.mp4",
+    "poster": "videos/post137.jpg",
+    "caption": "#137_tricky_job\nالشاشة بتاخد وقت طويل في التحميل؟\nDART | مستوى: متوسط\nالـ await جوه loop بيستنى كل Future قبل ما يبدأ اللي بعده، فالمجموع بيبقى مجموع الأوقات. توثيق Dart بيقول إن Future.wait بتستنى مجموعة Futures كلها مع بعض وبترجع نتايجهم بالترتيب (api.dart.dev/stable/dart-core/Future/wait.html).\nالحل: Future.wait على الطلبات المستقلة، وسبه loop لو كل واحدة محتاجة نتيجة اللي قبلها.\nعندك await جوه loop؟\n#Neo #tricky_job #Dart #Flutter #Performance"
+  },
+  {
+    "id": "post138",
+    "tag": "#138_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 7 أبريل · 12:00 ظهرًا",
+    "video": "videos/post138.mp4",
+    "poster": "videos/post138.jpg",
+    "caption": "#138_tricky_job\nعمود فيه نفس القيمة متكررة كل صف؟\nSQL | مستوى: مبتدئ\nDISTINCT بتشيل الصفوف المتكررة من النتيجة، فبترجع قيمة واحدة لكل تركيبة مختلفة. توثيق PostgreSQL بيوضح إن DISTINCT ON و DISTINCT بيشتغلوا على الصفوف الناتجة بعد الـ SELECT (postgresql.org/docs/current/sql-select.html).\nالحل: DISTINCT لما تحتاج قيم فريدة، و GROUP BY لو محتاج تجميع معاه.\nبتستخدم DISTINCT ولا GROUP BY؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post139",
+    "tag": "#139_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 8 أبريل · 12:00 ظهرًا",
+    "video": "videos/post139.mp4",
+    "poster": "videos/post139.jpg",
+    "caption": "#139_tricky_job\ngit push بيرفض ويطلب upstream؟\nGIT | مستوى: مبتدئ\nالفرع المحلي مش مربوط بفرع على الريموت، فـ git push مش عارف يدفع فين. توثيق Git بيقول إن -u أو --set-upstream بتربط الفرع المحلي بالبعيد مرة واحدة وبتخلي push و pull يعرفوا المسار (git-scm.com/docs/git-push).\nالحل: git push -u origin اسم-الفرع أول مرة، وبعدها git push لوحده.\nبتعمل -u أول مرة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post140",
+    "tag": "#140_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 9 أبريل · 12:00 ظهرًا",
+    "video": "videos/post140.mp4",
+    "poster": "videos/post140.jpg",
+    "caption": "#140_tricky_job\nالعنصر طار لآخر الصفحة؟\nCSS | مستوى: متوسط\nالـ absolute بيتحسب بالنسبة لأقرب أب عنده position مش static، ولو مفيش أب كده بيرجع للصفحة كلها. MDN بيشرح إن العنصر المطلق بيتشال من الـ flow وبيتمركز على أقرب containing block متحدد (developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning).\nالحل: position: relative على الأب، وبعدها top و left على العنصر.\nبتحط relative على الأب؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post141",
+    "tag": "#141_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 10 أبريل · 12:00 ظهرًا",
+    "video": "videos/post141.mp4",
+    "poster": "videos/post141.jpg",
+    "caption": "#141_tricky_job\nقراءة حقل جوه object بيكسر الصفحة؟\nJAVASCRIPT | مستوى: متوسط\nلو أي جزء في السلسلة null أو undefined، القراءة العادية بترمي TypeError. MDN بيوضّح إن ?. بترجع undefined بدل ما ترمي لما الجزء اللي قبلها يكون null أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining).\nالحل: ?. على كل مستوى ممكن يكون null، و ?? للقيمة البديلة.\nبتستخدم ?. في القراءات المتداخلة؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post142",
+    "tag": "#142_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 11 أبريل · 12:00 ظهرًا",
+    "video": "videos/post142.mp4",
+    "poster": "videos/post142.jpg",
+    "caption": "#142_tricky_job\nالصورة طلعت مضغوطة؟\nFLUTTER | مستوى: مبتدئ\nلما تحدد عرض وارتفاع مش على نسبة الصورة الأصلية، الصورة بتتمدد. توثيق Flutter بيقول إن AspectRatio بتحاول تحافظ على نسبة معينة للطفل، و BoxFit.cover بيغطي المساحة من غير تشويه (api.flutter.dev/flutter/widgets/AspectRatio-class.html).\nالحل: AspectRatio مع BoxFit.cover، أو Image مع fit لو الأب متحدد.\nبتحدد نسبة الصورة إزاي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   }
 ];
