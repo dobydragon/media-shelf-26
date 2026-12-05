@@ -1081,5 +1081,68 @@ const POSTS = [
     "video": "videos/post121.mp4",
     "poster": "videos/post121.jpg",
     "caption": "#121_tricky_job\nكل الـ callbacks طبعت نفس الرقم؟\nJAVASCRIPT | مستوى: متوسط\nالـ var بتتعمل مرة واحدة على مستوى الـ function، فكل الـ closures بتشاور على نفس المتغير وقيمته النهائية. MDN بيوضّح إن let وconst بيعملوا binding جديد لكل دورة في الـ for (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var).\nالحل: let في أي loop فيه callback، وبلاش var في الكود الجديد.\nلسه بتستخدم var في الـ loops؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
+  },
+  {
+    "id": "post122",
+    "tag": "#122_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 22 مارس · 12:00 ظهرًا",
+    "video": "videos/post122.mp4",
+    "poster": "videos/post122.jpg",
+    "caption": "#122_tricky_job\nالكيبورد بيفضل مفتوح بعد ما تقفل الشاشة؟\nFLUTTER | مستوى: متوسط\nالحقل بيفضل ماسك الـ focus لو الشاشة اتقفلت من غير unfocus، فالكيبورد بيرجع يفتح مع أول لمسة. توثيق Flutter بيوضّح إن FocusNode بتمسك حالة الـ focus وبتنادي unfocus عشان تسيبها (api.flutter.dev/flutter/widgets/FocusNode-class.html).\nالحل: FocusScope.of(context).unfocus() أو node.unfocus() قبل pop، واعمل dispose للـ node.\nبتعمل unfocus قبل ما تقفل الشاشة؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post123",
+    "tag": "#123_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 23 مارس · 12:00 ظهرًا",
+    "video": "videos/post123.mp4",
+    "poster": "videos/post123.jpg",
+    "caption": "#123_tricky_job\nبتكتب helper functions لنصوص كل مرة؟\nDART | مستوى: متوسط\nالـ extension في Dart بتضيف دوال وgetters على نوع موجود من غير ما تورث منه ولا تعدّله. توثيق Dart بيقول إن الـ extension بيتنادى عليه كأنه member عادي على النوع (dart.dev/language/extension-methods).\nالحل: extension على النوع اللي بتكرر عليه helpers، وسمّيها باسم واضح.\nعندك extensions في مشروعك؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+  },
+  {
+    "id": "post124",
+    "tag": "#124_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 24 مارس · 12:00 ظهرًا",
+    "video": "videos/post124.mp4",
+    "poster": "videos/post124.jpg",
+    "caption": "#124_tricky_job\nبتلف على ليستتين بنفس الـ index؟\nPYTHON | مستوى: مبتدئ\nzip بتجيب عنصر من كل iterable في نفس الدورة وبتوقف عند أقصر واحدة، فمفيش IndexError. توثيق Python بيوصف zip كدالة بترجع tuples لحد ما أقصر input يخلص (docs.python.org/3/library/functions.html#zip).\nالحل: for x, y in zip(a, b)، ولو الطولين مختلفين راجع انت عايز إيه.\nبتستخدم zip ولا range(len())؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post125",
+    "tag": "#125_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 25 مارس · 12:00 ظهرًا",
+    "video": "videos/post125.mp4",
+    "poster": "videos/post125.jpg",
+    "caption": "#125_tricky_job\nعمود فاضي في التقرير وانت مش عارف ليه؟\nSQL | مستوى: متوسط\nالـ NULL معناها قيمة غير موجودة، وأي عملية عليها بترجع NULL، فبتوصل للعرض فاضية. توثيق PostgreSQL بيشرح إن COALESCE بترجع أول وسيط مش NULL، وبتستخدم كقيمة بديلة (postgresql.org/docs/current/functions-conditional.html).\nالحل: COALESCE(col, بديل) في الـ query، أو تعامل مع الـ null في الكود.\nبتستخدم COALESCE في التقارير؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post126",
+    "tag": "#126_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 26 مارس · 12:00 ظهرًا",
+    "video": "videos/post126.mp4",
+    "poster": "videos/post126.jpg",
+    "caption": "#126_tricky_job\nالـ merge وقف والملف فيه علامات غريبة؟\nGIT | مستوى: مبتدئ\nلما Git يقف عند conflict بيسيب الملف فيه علامات بتفصل النسختين، والملف بيفضل غير صالح لحد ما تحله. توثيق Git بيقول إن الحل إنك تعدّل الملف، تعمل git add، وبعدين git commit لإكمال الـ merge (git-scm.com/docs/git-merge).\nالحل: افتح الملف، اختار النسخة الصح، امسح العلامات، git add، git commit.\nبتحل الـ conflicts بإيدك ولا بأداة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post127",
+    "tag": "#127_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 27 مارس · 12:00 ظهرًا",
+    "video": "videos/post127.mp4",
+    "poster": "videos/post127.jpg",
+    "caption": "#127_tricky_job\nالعناصر اتزنقت في سطر واحد؟\nCSS | مستوى: مبتدئ\nالـ flex-wrap قيمته الافتراضية nowrap، فالعناصر بتفضل في سطر واحد وبتتضغط بدل ما تنزل. MDN بيشرح إن wrap بتسمح للعناصر تنزل لسطر جديد لما مفيش مساحة (developer.mozilla.org/en-US/docs/Web/CSS/flex-wrap).\nالحل: flex-wrap: wrap مع gap، أو grid لو الصفوف منتظمة.\nبتنسى flex-wrap في الكروت؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post128",
+    "tag": "#128_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 28 مارس · 12:00 ظهرًا",
+    "video": "videos/post128.mp4",
+    "poster": "videos/post128.jpg",
+    "caption": "#128_tricky_job\nفحص الزوجي طلع غلط لكل الأرقام؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nعلامة % بترجّع باقي القسمة، فـ n % 2 بتساوي 0 للأرقام الزوجية و1 للفردية، أما n / 2 فبترجع الناتج نفسه. توثيق Python بيوصف % كعامل باقي القسمة في العمليات الحسابية (docs.python.org/3/reference/expressions.html).\nالحل: n % 2 == 0 للزوجي، و n % 2 != 0 للفردي.\nبتستخدم % ولا / في الفحص؟\n#Neo #tricky_job #Programming #Python #Beginners"
   }
 ];
