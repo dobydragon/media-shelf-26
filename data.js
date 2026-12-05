@@ -1018,5 +1018,68 @@ const POSTS = [
     "video": "videos/post114.mp4",
     "poster": "videos/post114.jpg",
     "caption": "#114_tricky_job\nبتشيل التكرار من ليستة بإيدك؟\nDART | مستوى: مبتدئ\nالـ Set في Dart مجموعة قيم من غير تكرار، وإضافة قيمة موجودة مش بتغيّر حاجة، و contains أسرع من الـ List. توثيق Dart بيقول إن الـ Set بيمنع القيم المتكررة وبيعتمد على == وhashCode في المقارنة (api.dart.dev/stable/dart-core/Set-class.html).\nالحل: Set<int>.from(list) أو list.toSet() لما تكون محتاج قيم فريدة.\nبتستخدم Set ولا بتفلتر بإيدك؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+  },
+  {
+    "id": "post115",
+    "tag": "#115_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 15 مارس · 12:00 ظهرًا",
+    "video": "videos/post115.mp4",
+    "poster": "videos/post115.jpg",
+    "caption": "#115_tricky_job\nالنص الطويل كسر التصميم؟\nFLUTTER | مستوى: مبتدئ\nالـ Text من غير maxLines بيمدّد السطر ويطلع بره حدود الأب. توثيق Flutter بيقول إن overflow بتحدد شكل النص الزيادة، وTextOverflow.ellipsis بتحط نقط بدال الجزء الزيادة (api.flutter.dev/flutter/widgets/Text/overflow.html).\nالحل: maxLines مع TextOverflow.ellipsis لأي نص جاي من المستخدم.\nبتحط maxLines على النصوص الجاية من الـ API؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post116",
+    "tag": "#116_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 16 مارس · 12:00 ظهرًا",
+    "video": "videos/post116.mp4",
+    "poster": "videos/post116.jpg",
+    "caption": "#116_tricky_job\nبتكرر نفس الدالة في كل كلاس؟\nDART | مستوى: متوسط\nالـ mixin في Dart بيسمح لكلاس يستخدم كود من غير ما يورث منه، فبتشارك السلوك بين كلاسات مش بينها علاقة وراثة. توثيق Dart بيقول إن الـ mixin بيتستخدم بـ with وبيتعامل معاه كأنه جزء من الكلاس (dart.dev/language/mixins).\nالحل: mixin للسلوك المشترك، وextends لما تكون فيه علاقة is-a حقيقية.\nبتستخدم mixin ولا بتكرر الكود؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+  },
+  {
+    "id": "post117",
+    "tag": "#117_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 17 مارس · 12:00 ظهرًا",
+    "video": "videos/post117.mp4",
+    "poster": "videos/post117.jpg",
+    "caption": "#117_tricky_job\nبتكتب range(len(list)) كل مرة؟\nPYTHON | مستوى: مبتدئ\nenumerate بترجع الـ index والعنصر مع بعض في كل دورة، فمش محتاج تحسب index بنفسك. توثيق Python بيوصف enumerate كدالة بترجع أزواج (index, value) وبتاخد start لو عايز تبدأ من رقم تاني (docs.python.org/3/library/functions.html#enumerate).\nالحل: for i, x in enumerate(xs) و start=1 لو الترقيم من واحد.\nبتستخدم enumerate ولا range(len())؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post118",
+    "tag": "#118_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 18 مارس · 12:00 ظهرًا",
+    "video": "videos/post118.mp4",
+    "poster": "videos/post118.jpg",
+    "caption": "#118_tricky_job\nالتقرير ناقص ناس مشترتش؟\nSQL | مستوى: متوسط\nالـ JOIN من غير كلمة قبلها معناها INNER JOIN، ودي بترجّع الصفوف اللي ليها match في الجدولين بس. توثيق PostgreSQL بيشرح إن LEFT JOIN بيحتفظ بكل صفوف الجدول الشمال حتى لو مفيش match، وبيحط NULL في الأعمدة التانية (postgresql.org/docs/current/queries-table-expressions.html).\nالحل: LEFT JOIN لما تحتاج كل صفوف الجدول الأساسي، وافحص NULL في الأعمدة الجاية.\nبتكتب JOIN ولا LEFT JOIN في التقارير؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post119",
+    "tag": "#119_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 19 مارس · 12:00 ظهرًا",
+    "video": "videos/post119.mp4",
+    "poster": "videos/post119.jpg",
+    "caption": "#119_tricky_job\nعملت amend والـ push اترفض؟\nGIT | مستوى: متوسط\ngit commit --amend بيستبدل الـ commit الأخير بواحد جديد، فالـ hash بيتغيّر والفرع البعيد مش هيقبل push عادي. توثيق Git بيوضّح إن amend بيعيد كتابة الـ commit، والـ force-with-lease بترفض لو حد تاني دفع قبلك (git-scm.com/docs/git-commit).\nالحل: amend قبل ما تدفع، ولو لازم بعد الدفع استخدم --force-with-lease على فرعك انت.\nبتعمل amend على فرع مشترك؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post120",
+    "tag": "#120_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 20 مارس · 12:00 ظهرًا",
+    "video": "videos/post120.mp4",
+    "poster": "videos/post120.jpg",
+    "caption": "#120_tricky_job\nالعنصر طلع أعرض من الـ 100%؟\nCSS | مستوى: مبتدئ\nالافتراضي في CSS هو content-box، يعني width بتحسب المحتوى بس والـ padding بيتزاد عليها. MDN بيشرح إن border-box بتخلي العرض شامل الـ padding والـ border (developer.mozilla.org/en-US/docs/Web/CSS/box-sizing).\nالحل: box-sizing: border-box على كل العناصر، وده اللي بيعمله معظم الـ resets.\nعندك border-box في الـ reset؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post121",
+    "tag": "#121_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأحد 21 مارس · 12:00 ظهرًا",
+    "video": "videos/post121.mp4",
+    "poster": "videos/post121.jpg",
+    "caption": "#121_tricky_job\nكل الـ callbacks طبعت نفس الرقم؟\nJAVASCRIPT | مستوى: متوسط\nالـ var بتتعمل مرة واحدة على مستوى الـ function، فكل الـ closures بتشاور على نفس المتغير وقيمته النهائية. MDN بيوضّح إن let وconst بيعملوا binding جديد لكل دورة في الـ for (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var).\nالحل: let في أي loop فيه callback، وبلاش var في الكود الجديد.\nلسه بتستخدم var في الـ loops؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
   }
 ];
