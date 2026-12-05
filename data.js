@@ -2026,5 +2026,131 @@ const POSTS = [
     "video": "videos/post226.mp4",
     "poster": "videos/post226.jpg",
     "caption": "#226_tricky_job\nالسكشن أطول من الشاشة في الموبايل؟\nCSS | مستوى: متوسط\nوحدة vh بتتحسب من أكبر ارتفاع للـ viewport، فشريط المتصفح في الموبايل بيخلي القسم أطول من الشاشة. MDN بيشرح إن dvh بتتبع الارتفاع الظاهر فعلاً (developer.mozilla.org/en-US/docs/Web/CSS/length#dynamic_viewport_units).\nالحل: min-height: 100vh كـ fallback وبعدها 100dvh.\nبتستخدم dvh؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post227",
+    "tag": "#227_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 5 يوليو · 12:00 ظهرًا",
+    "video": "videos/post227.mp4",
+    "poster": "videos/post227.jpg",
+    "caption": "#227_tricky_job\nالشاشة بتعمل rebuild مع كل ضغطة؟\nFLUTTER | مستوى: متوسط\nلو القيمة اللي بتتغير صغيرة، setState بتعيد بناء الشاشة كلها. توثيق Flutter بيقول إن ValueListenableBuilder بيسمع على ValueNotifier ويعيد بناء الأبناء بس لما القيمة تتغير (api.flutter.dev/flutter/widgets/ValueListenableBuilder-class.html).\nالحل: ValueNotifier للقيمة وValueListenableBuilder حوالين الجزء اللي بيتغير.\nبتستخدم setState لكل حاجة؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post228",
+    "tag": "#228_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 6 يوليو · 12:00 ظهرًا",
+    "video": "videos/post228.mp4",
+    "poster": "videos/post228.jpg",
+    "caption": "#228_tricky_job\nبتبني مسار بـ +؟\nPYTHON | مستوى: مبتدئ\nجمع النصوص بيفترض فاصل واحد، وده بيختلف بين الأنظمة. توثيق Python بيقول إن Path بتتعامل مع المسارات حسب النظام وتدعم / للتجميع (docs.python.org/3/library/pathlib.html).\nالحل: Path(base) / name بدل جمع النصوص، واستخدم p.exists() وp.suffix.\nبتستخدم pathlib؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post229",
+    "tag": "#229_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 7 يوليو · 12:00 ظهرًا",
+    "video": "videos/post229.mp4",
+    "poster": "videos/post229.jpg",
+    "caption": "#229_tricky_job\nبتعمل INSERT وبعدها SELECT للـ id؟\nSQL | مستوى: متوسط\nلو جبت الـ id باستعلام تاني بعد الـ INSERT، ممكن تلاقي صف مختلف تحت الضغط. توثيق PostgreSQL بيقول RETURNING بترجّع الصفوف اللي اتأثرت في نفس الأمر (postgresql.org/docs/current/sql-insert.html).\nالحل: INSERT ... RETURNING id في نفس الأمر.\nبتستخدم RETURNING؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post230",
+    "tag": "#230_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 8 يوليو · 12:00 ظهرًا",
+    "video": "videos/post230.mp4",
+    "poster": "videos/post230.jpg",
+    "caption": "#230_tricky_job\nبتلاقي commit فيه حاجات ملهاش علاقة؟\nGIT | مستوى: متوسط\ngit add . بيضيف كل التعديلات، فالتغييرات المختلفة بتتجمع في commit واحد. توثيق Git بيقول add -p بيعرض كل جزء من التعديل ويسألك تضيفه ولا لأ (git-scm.com/docs/git-add).\nالحل: git add -p واختار الـ hunks اللي تخص التغيير.\nبتستخدم add -p؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post231",
+    "tag": "#231_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 9 يوليو · 12:00 ظهرًا",
+    "video": "videos/post231.mp4",
+    "poster": "videos/post231.jpg",
+    "caption": "#231_tricky_job\nبتمسح عنصر والتاني بيختفي؟\nFLUTTER | مستوى: متوسط\nالـ Dismissible محتاجة key عشان Flutter يعرف العنصر بعد الحذف. توثيق Flutter بيقول الـ key لازم تكون فريدة ومستقرة لكل عنصر (api.flutter.dev/flutter/widgets/Dismissible-class.html).\nالحل: key: ValueKey(item.id) على كل عنصر في الليستة.\nبتحط keys في الليستات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post232",
+    "tag": "#232_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 10 يوليو · 12:00 ظهرًا",
+    "video": "videos/post232.mp4",
+    "poster": "videos/post232.jpg",
+    "caption": "#232_tricky_job\nالصفر بيتحوّل لقيمة افتراضية؟\nJAVASCRIPT | مستوى: متوسط\nالـ || بترجع الطرف التاني لأي قيمة falsy زي 0 و''، وده غلط لو الصفر قيمة صحيحة. MDN بيشرح إن ?? بترجع الطرف التاني بس لو كانت null أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing).\nالحل: استخدم ?? للقيم الافتراضية اللي ممكن تكون 0 أو ''.\nبتستخدم || ولا ??؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post233",
+    "tag": "#233_tricky_job",
+    "topic": "CSS",
+    "date": "الأحد 11 يوليو · 12:00 ظهرًا",
+    "video": "videos/post233.mp4",
+    "poster": "videos/post233.jpg",
+    "caption": "#233_tricky_job\nمحتاج تنسّق العنصر الأب حسب أولاده؟\nCSS | مستوى: متوسط\nزمان كان لازم تضيف كلاس من الجافاسكربت عشان توصل للأب. MDN بيشرح إن :has() بتختار عنصر لو جواه عنصر مطابق (developer.mozilla.org/en-US/docs/Web/CSS/:has).\nالحل: div:has(> img) بدل كلاس بتضيفه من JS.\nبتستخدم :has()؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post234",
+    "tag": "#234_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الاثنين 12 يوليو · 12:00 ظهرًا",
+    "video": "videos/post234.mp4",
+    "poster": "videos/post234.jpg",
+    "caption": "#234_tricky_job\nبيطلع IndexError في آخر لفة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nrange بتوقف قبل الحد الأخير، فزيادة واحد بتخلي آخر لفة تقرأ خارج الليستة. توثيق Python بيقول إن range(b) بتوقف عند b - 1 (docs.python.org/3/library/stdtypes.html#range).\nالحل: for x in a بدل الفهرس، أو range(len(a)) من غير زيادة.\nبتلف بالفهرس ولا بالعنصر؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post235",
+    "tag": "#235_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 13 يوليو · 12:00 ظهرًا",
+    "video": "videos/post235.mp4",
+    "poster": "videos/post235.jpg",
+    "caption": "#235_tricky_job\nالتابلت بيعرض نفس عدد الأعمدة؟\nFLUTTER | مستوى: متوسط\nالـ MediaQuery بتقيس الشاشة كلها، والـ LayoutBuilder بيقيس المساحة اللي الويدجت واخداها. توثيق Flutter بيقول الـ builder بيتبني بالـ constraints المتاحة (api.flutter.dev/flutter/widgets/LayoutBuilder-class.html).\nالحل: LayoutBuilder وقرر عدد الأعمدة من maxWidth.\nبتعمل تصميم responsive إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post236",
+    "tag": "#236_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 14 يوليو · 12:00 ظهرًا",
+    "video": "videos/post236.mp4",
+    "poster": "videos/post236.jpg",
+    "caption": "#236_tricky_job\nالـ traceback بيخفي السبب الحقيقي؟\nPYTHON | مستوى: متوسط\nلما ترمي exception جديد جوه except، السبب الأصلي بيتشال من الرسالة. توثيق Python بيقول إن from بتربط الاستثناء الجديد بالسبب (docs.python.org/3/tutorial/errors.html#exception-chaining).\nالحل: raise ValueError('bad') from e جوه except.\nبترمي exceptions بنفسك؟\n#Neo #tricky_job #Python #LearnPython #Debugging"
+  },
+  {
+    "id": "post237",
+    "tag": "#237_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 15 يوليو · 12:00 ظهرًا",
+    "video": "videos/post237.mp4",
+    "poster": "videos/post237.jpg",
+    "caption": "#237_tricky_job\nالاستعلام بطيء ومش عارف السبب؟\nSQL | مستوى: متوسط\nالتخمين بيضيّع وقت. توثيق PostgreSQL بيقول إن EXPLAIN ANALYZE بينفّذ الاستعلام وبيوريك الخطة والوقت الفعلي لكل خطوة (postgresql.org/docs/current/using-explain.html).\nالحل: EXPLAIN ANALYZE قبل أي تعديل، واقرا Seq Scan مقابل Index Scan.\nبتقرا خطط الاستعلام؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post238",
+    "tag": "#238_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 16 يوليو · 12:00 ظهرًا",
+    "video": "videos/post238.mp4",
+    "poster": "videos/post238.jpg",
+    "caption": "#238_tricky_job\nبرانشات متمسوحة لسه في اللستة؟\nGIT | مستوى: مبتدئ\ngit fetch بينزّل الجديد بس مش بيشيل المراجع اللي اتمسحت من السيرفر. توثيق Git بيقول إن --prune بتشيل الـ remote-tracking refs اللي مبقاش لها وجود (git-scm.com/docs/git-fetch).\nالحل: git fetch --prune، أو خليها الافتراضية في الإعدادات.\nبتستخدم --prune؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post239",
+    "tag": "#239_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 17 يوليو · 12:00 ظهرًا",
+    "video": "videos/post239.mp4",
+    "poster": "videos/post239.jpg",
+    "caption": "#239_tricky_job\nالسكرول بيوقف في نص العنصر؟\nCSS | مستوى: متوسط\nالسكرول الأفقي بيفضل واقف في أي مكان. MDN بيشرح إن scroll-snap-type على الحاوية وscroll-snap-align على العنصر بيخلوا الوقفة على حدود العناصر (developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-type).\nالحل: scroll-snap-type على الحاوية وscroll-snap-align: start على الكروت.\nبتستخدم scroll snap؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post240",
+    "tag": "#240_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 18 يوليو · 12:00 ظهرًا",
+    "video": "videos/post240.mp4",
+    "poster": "videos/post240.jpg",
+    "caption": "#240_tricky_job\nالنص بيرجع فاضي بعد rebuild؟\nFLUTTER | مستوى: متوسط\nلو عملت TextEditingController جوه build، كل rebuild بيعمل واحد جديد والنص القديم بيروح. توثيق Flutter بيقول إن الكنترولر لازم يتعمل مرة ويتشال في dispose (api.flutter.dev/flutter/widgets/TextEditingController-class.html).\nالحل: خزّن الكنترولر في الـ State واعمل dispose في dispose().\nبتحط الكنترولر فين؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   }
 ];
