@@ -766,5 +766,131 @@ const POSTS = [
     "video": "videos/post86.mp4",
     "poster": "videos/post86.jpg",
     "caption": "#86_tricky_job\ncount(column) بيعدّ ناقص؟\nSQL | مستوى: متوسط\ncount(*) بتعدّ الصفوف كلها، لكن count(column) بتعدّ الصفوف اللي القيمة فيها مش null. توثيق PostgreSQL بيقول بالحرف إن count(\"any\") بترجع عدد الصفوف اللي القيمة فيها not null (postgresql.org/docs/current/functions-aggregate.html). فأي عمود فيه NULLs بيطلع رقم أصغر من الحقيقة.\nالحل: count(*) لعدد الصفوف، وcount(col) بس لما تكون قاصد تعدّ القيم الموجودة.\nالفرق ده وقّعك في تقرير قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post87",
+    "tag": "#87_tricky_job",
+    "topic": "C",
+    "date": "الاثنين 15 فبراير · 12:00 ظهرًا",
+    "video": "videos/post87.mp4",
+    "poster": "videos/post87.jpg",
+    "caption": "#87_tricky_job\nالمتغير مش بيتحدث في الـ loop؟\nC | مستوى: متوسط\nفي روبوت، الـ ISR بتغيّر flag والـ loop مستنية تتغير. مع -O2 الـ compiler بيقرا المتغير مرة ويحتفظ بيه في register، فالـ loop مبتخلصش. cppreference: أي قراءة أو كتابة على متغير volatile بتعتبر observable side effect وبتتنفّذ بالترتيب (en.cppreference.com/w/c/language/volatile).\nالحل: volatile على أي متغير بتكتبه ISR أو hardware وبتقراه في كود عادي.\nشفت infinite loop سببها الـ optimization؟\n#Neo #tricky_job #Embedded #C #Robotics"
+  },
+  {
+    "id": "post88",
+    "tag": "#88_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 16 فبراير · 12:00 ظهرًا",
+    "video": "videos/post88.mp4",
+    "poster": "videos/post88.jpg",
+    "caption": "#88_tricky_job\nالـ Map مش لاقي الـ key؟\nDART | مستوى: متوسط\nالـ Map والـ Set بيدوّروا على الـ key بالـ hashCode وبعدها ==. لو عملت override للـ == من غير hashCode، الـ docs بتحذّر إن الـ object ممكن ما يتلقاش (api.dart.dev/stable/dart-core/Object/hashCode.html). ومن غير override خالص، == بترجّع true بس لو نفس الـ instance.\nالحل: override للاتنين مع بعض، أو استخدم record زي (id: 1) كـ key.\nوقعت في lookup بيرجع null قبل كده؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+  },
+  {
+    "id": "post89",
+    "tag": "#89_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 17 فبراير · 12:00 ظهرًا",
+    "video": "videos/post89.mp4",
+    "poster": "videos/post89.jpg",
+    "caption": "#89_tricky_job\nsetState بعد ما الشاشة اتقفلت؟\nFLUTTER | مستوى: متوسط\nلو المستخدم قفل الشاشة والـ request لسه شغالة، الـ setState بتتنادى على State اتشالت. التوثيق: \"It is an error to call this method after the framework calls dispose. You can determine whether it is legal to call this method by checking whether the mounted property is true\" (api.flutter.dev/flutter/widgets/State/setState.html).\nالحل: if (!mounted) return; بعد أي await وقبل setState.\nبتنسى الفحص ده بعد await؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post90",
+    "tag": "#90_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 18 فبراير · 12:00 ظهرًا",
+    "video": "videos/post90.mp4",
+    "poster": "videos/post90.jpg",
+    "caption": "#90_tricky_job\nالليستة الفاضية بتعدّي الشرط؟\nPYTHON | مستوى: مبتدئ\nالفحص items != None بيسأل: هل فيه ليستة؟ مش: هل فيها حاجة؟ والليستة الفاضية مش None، فبتعدّي الشرط وبعدها items[0] بيرمي IndexError. Python بتعتبر \"\" و () و [] و {} و set() كلها false في الشرط (docs.python.org/3/library/stdtypes.html: Truth Value Testing).\nالحل: if items: بدل المقارنة بـ None، والاتنين مختلفين.\nبتفحص الوجود ولا المحتوى؟\n#Neo #tricky_job #Python #LearnPython #Beginners"
+  },
+  {
+    "id": "post91",
+    "tag": "#91_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الجمعة 19 فبراير · 12:00 ظهرًا",
+    "video": "videos/post91.mp4",
+    "poster": "videos/post91.jpg",
+    "caption": "#91_tricky_job\nالشرط بيتنفّذ غلط؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nفي a and b or c الـ and بتتحسب قبل الـ or، فالمعنى (a and b) or c. لو انت قاصد a and (b or c) النتيجة مختلفة تماماً لما a تكون false و c true. Python بتوثّق ترتيب العمليات: or أقل من and، والاتنين أقل من not (docs.python.org/3/reference/expressions.html: Operator precedence).\nالحل: أقواس على أي شرط فيه and و or مع بعض.\nبتكتب أقواس في الشروط المركّبة؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post92",
+    "tag": "#92_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 20 فبراير · 12:00 ظهرًا",
+    "video": "videos/post92.mp4",
+    "poster": "videos/post92.jpg",
+    "caption": "#92_tricky_job\nfor...in على array؟\nJAVASCRIPT | مستوى: مبتدئ\nfor...in بتلف على أسماء الخصائص كنصوص مش على القيم، وبتشمل الـ inherited enumerable properties كمان. MDN: \"iterates over all enumerable string properties of an object\" و\"Receives a string property name on each iteration\" (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in). فجمع الأرقام بيطلع نص متلزق.\nالحل: for...of للـ arrays، أو forEach و map.\nبتستخدم in ولا of؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post93",
+    "tag": "#93_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 21 فبراير · 12:00 ظهرًا",
+    "video": "videos/post93.mp4",
+    "poster": "videos/post93.jpg",
+    "caption": "#93_tricky_job\nFutureBuilder بيقول مفيش داتا؟\nFLUTTER | مستوى: متوسط\nhasData بتبقى false في الـ frame الأول وأنت لسه بتحمّل، فالشاشة بتقول مفيش داتا قبل ما الداتا توصل. الـ FutureBuilder بيمر بـ ConnectionState.waiting الأول، وممكن يديك AsyncSnapshot.withData(ConnectionState.waiting, null) (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: افحص connectionState == waiting الأول، وبعدها hasData.\nبتفرّق بين loading وفاضي في شاشتك؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post94",
+    "tag": "#94_tricky_job",
+    "topic": "DART",
+    "date": "الاثنين 22 فبراير · 12:00 ظهرًا",
+    "video": "videos/post94.mp4",
+    "poster": "videos/post94.jpg",
+    "caption": "#94_tricky_job\nالوقت بيرجع غلط؟\nDART | مستوى: متوسط\nDateTime في Dart بتبقى مربوطة إما بـ UTC أو بالتوقيت المحلي للجهاز اللي عملها (api.dart.dev/stable/dart-core/DateTime-class.html). فلو parsed نص فيه Z وطبعت الساعة على طول هتشوف رقم UTC، وعلى جهاز في توقيت تاني رقم مختلف.\nالحل: خزّن UTC، وحوّل بـ toLocal() وقت العرض بس.\nبتخزّن التوقيت إزاي؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+  },
+  {
+    "id": "post95",
+    "tag": "#95_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 23 فبراير · 12:00 ظهرًا",
+    "video": "videos/post95.mp4",
+    "poster": "videos/post95.jpg",
+    "caption": "#95_tricky_job\nالـ commits راحت بعد checkout؟\nGIT | مستوى: متوسط\nلما تعمل checkout لـ commit مش branch، الـ HEAD بيتعلّق على الـ commit نفسه بدل ما يشاور على branch، وGit بيسمي ده detached HEAD (git-scm.com/docs/git-checkout: DETACHED HEAD). أي commit هناك مش تابع لأي branch، ولو مشيت عنه ممكن يتوه.\nالحل: git switch -c اسم-الفرع قبل ما تبدأ تكتب.\nاشتغلت على commit من غير branch قبل كده؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post96",
+    "tag": "#96_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 24 فبراير · 12:00 ظهرًا",
+    "video": "videos/post96.mp4",
+    "poster": "videos/post96.jpg",
+    "caption": "#96_tricky_job\nالملف اتقفل ولا لسه مفتوح؟\nPYTHON | مستوى: مبتدئ\nلو فتحت ملف بـ open() ونسيت close()، الملف بيفضل مفتوح لما الـ function تخلص، ولو حصل exception الـ close عمره ما بيتنفّذ. توثيق Python: من الأفضل تستخدم with لأن الملف بيتقفل صح بعد ما البلوك يخلص حتى لو حصل exception (docs.python.org/3/tutorial/inputoutput.html).\nالحل: with open(...) as f: وخلاص.\nبتستخدم with مع الملفات؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post97",
+    "tag": "#97_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الخميس 25 فبراير · 12:00 ظهرًا",
+    "video": "videos/post97.mp4",
+    "poster": "videos/post97.jpg",
+    "caption": "#97_tricky_job\nالتطبيق بيهنج وانت بتحمّل؟\nFLUTTER | مستوى: متوسط\nكل كود Dart بيشتغل على الـ main isolate افتراضياً، فأي شغل تقيل زي jsonDecode لملف كبير بيوقف الـ UI لحد ما يخلص (docs.flutter.dev/perf/isolates). و async/await لوحدها مش بتنقل الشغل لـ isolate تاني.\nالحل: compute() أو Isolate.run() للـ parsing والتشفير والحسابات التقيلة.\nبتشيل الشغل التقيل من الـ main isolate؟\n#Neo #tricky_job #Flutter #Dart #Performance"
+  },
+  {
+    "id": "post98",
+    "tag": "#98_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 26 فبراير · 12:00 ظهرًا",
+    "video": "videos/post98.mp4",
+    "poster": "videos/post98.jpg",
+    "caption": "#98_tricky_job\nposition: fixed بقى جوّه الـ parent؟\nCSS | مستوى: متوسط\nposition: fixed بيتثبت على الشاشة، إلا لو فيه ancestor عليه transform أو perspective أو filter مش none، ساعتها الـ ancestor ده بياخد مكان الـ containing block والـ fixed بيتحبس جواه (developer.mozilla.org/en-US/docs/Web/CSS/position). وأكتر حاجة بتعمل كده animation على الـ card.\nالحل: شيل الـ transform من الـ ancestor، أو حط العنصر بره الشجرة دي.\nشفت الـ fixed بيتحرك مع الـ scroll؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post99",
+    "tag": "#99_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "السبت 27 فبراير · 12:00 ظهرًا",
+    "video": "videos/post99.mp4",
+    "poster": "videos/post99.jpg",
+    "caption": "#99_tricky_job\nالـ break مش بيخرج من الكل؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ break بتخرج من أقرب loop بس، يعني الداخلية، والـ outer بتكمّل عادي. توثيق Python: break بتخرج من أقرب for أو while حاوية ليها (docs.python.org/3/tutorial/controlflow.html: break and continue). فلو عايز توقف الاتنين، محتاج flag أو ترجع من function.\nالحل: flag بتفحصه في الـ outer، أو لف الكود في function وارجع بـ return.\nوقعت في الـ nested break قبل كده؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post100",
+    "tag": "#100_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 28 فبراير · 12:00 ظهرًا",
+    "video": "videos/post100.mp4",
+    "poster": "videos/post100.jpg",
+    "caption": "#100_tricky_job\nTheme.of في initState مش شغالة؟\nFLUTTER | مستوى: متوسط\nالـ initState بتتنفّذ قبل ما الـ widget يتربط بالشجرة، فمينفعش تقرا InheritedWidget زي Theme أو MediaQuery من جواها. التوثيق: \"You should not use BuildContext.dependOnInheritedWidgetOfExactType from this method. However, didChangeDependencies will be called immediately following this method\" (api.flutter.dev/flutter/widgets/State/initState.html).\nالحل: اقرا الـ Theme في didChangeDependencies، أو في build.\nبتحط Theme.of في initState؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   }
 ];
