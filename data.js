@@ -703,5 +703,68 @@ const POSTS = [
     "video": "videos/post79.mp4",
     "poster": "videos/post79.jpg",
     "caption": "#79_tricky_job\nListView بتتقل؟\nFLUTTER | مستوى: مبتدئ\nListView بالـ children بتبني كل العناصر، أما ListView.builder فبيبني الظاهر بس وبيكمّل مع الـ scroll. الـ docs: api.flutter.dev/flutter/widgets/ListView-class.html (children بتتبني lazily)\nالحل: ListView.builder مع itemCount وitemBuilder.\nبتستخدم builder مع القوائم الكبيرة؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post80",
+    "tag": "#80_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 8 فبراير · 12:00 ظهرًا",
+    "video": "videos/post80.mp4",
+    "poster": "videos/post80.jpg",
+    "caption": "#80_tricky_job\nالـ SnackBar مش بتظهر وبيطلع error؟\nFLUTTER | مستوى: مبتدئ\nلو ناديت Scaffold.of(context) جوه نفس الـ build اللي بيعمل الـ Scaffold، الـ context ده فوق الـ Scaffold مش جواه. التوثيق بيقول صريح إن الـ context بتاع الـ build ما ينفعش يتستخدم للوصول لـ Scaffold بيتعمل في نفس الـ function (api.flutter.dev/flutter/material/Scaffold/of.html)، والـ SnackBar بقت بتتعرض عن طريق ScaffoldMessenger مش Scaffold (api.flutter.dev/flutter/material/ScaffoldMessenger-class.html).\nالحل: ScaffoldMessenger.of(context).showSnackBar(...)، ولو محتاج الـ Scaffold نفسه لف الـ widget في Builder.\nشفت الـ error ده قبل كده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post81",
+    "tag": "#81_tricky_job",
+    "topic": "DART",
+    "date": "الثلاثاء 9 فبراير · 12:00 ظهرًا",
+    "video": "videos/post81.mp4",
+    "poster": "videos/post81.jpg",
+    "caption": "#81_tricky_job\nint.parse بترمي exception على input المستخدم؟\nDART | مستوى: مبتدئ\nint.parse بتفترض إن النص رقم صحيح، وأي حرف زيادة بترمي FormatException. الـ docs بتقول إن int.tryParse بترجع null في نفس الحالة اللي parse بترمي فيها FormatException (api.dart.dev/stable/dart-core/int/tryParse.html).\nالحل: int.tryParse للنص اللي جاي من المستخدم، وافحص null قبل ما تكمّل.\nبتستخدم parse ولا tryParse على الـ input؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
+  },
+  {
+    "id": "post82",
+    "tag": "#82_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 10 فبراير · 12:00 ظهرًا",
+    "video": "videos/post82.mp4",
+    "poster": "videos/post82.jpg",
+    "caption": "#82_tricky_job\nsort() بترجّع None؟\nPYTHON | مستوى: مبتدئ\nlist.sort() بتعدّل الليستة في مكانها وبترجّع None، والـ docs بتقولها صريح: \"It modifies the list in-place (and returns None to avoid confusion)\" (docs.python.org/3/howto/sorting.html). فلو كتبت nums = nums.sort() بتخزّن None بدل الليستة.\nالحل: nums.sort() لوحدها، أو sorted(nums) لو عايز ليستة جديدة.\nعملت nums = nums.sort() قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post83",
+    "tag": "#83_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الخميس 11 فبراير · 12:00 ظهرًا",
+    "video": "videos/post83.mp4",
+    "poster": "videos/post83.jpg",
+    "caption": "#83_tricky_job\nالشرط بيتقري بالترتيب؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ && بتقيّم من الشمال لليمين وبتوقف عند أول قيمة falsy. يعني لو حطيت user.name قبل user != null، الكود بيقرا name من null قبل ما الفحص يتنفّذ أصلاً (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_AND). نفس الفكرة في Python بـ and.\nالحل: الفحص الأول ودايماً على الشمال: user != null && user.name.\nبتحط الفحص قبل الاستخدام ولا بعده؟\n#Neo #tricky_job #Programming #JavaScript #Beginners"
+  },
+  {
+    "id": "post84",
+    "tag": "#84_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 12 فبراير · 12:00 ظهرًا",
+    "video": "videos/post84.mp4",
+    "poster": "videos/post84.jpg",
+    "caption": "#84_tricky_job\nزرار الرجوع بيتخطى الحماية؟\nFLUTTER | مستوى: متوسط\nWillPopScope اتشال من Flutter، والبديل PopScope، والـ onPopInvoked نفسه بقى deprecated لصالح onPopInvokedWithResult بعد 3.22 (api.flutter.dev/flutter/widgets/PopScope-class.html). اللي لسه ماسك الكود القديم بيلاقي تحذيرات ومش بياخد الـ callback الجديد.\nالحل: PopScope(canPop: false, onPopInvokedWithResult: ...) بدل WillPopScope.\nلسه بتستخدم WillPopScope؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post85",
+    "tag": "#85_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 13 فبراير · 12:00 ظهرًا",
+    "video": "videos/post85.mp4",
+    "poster": "videos/post85.jpg",
+    "caption": "#85_tricky_job\nthis جوه arrow function بيطلع undefined؟\nJAVASCRIPT | مستوى: متوسط\nالـ arrow functions ملهاش this خاص بيها، بتاخد this من المكان اللي اتكتبت فيه. MDN: \"Arrow functions don't have their own bindings to this\" (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). فلو استخدمتها كـ method جوه object، this مش هتشاور على الـ object.\nالحل: method عادية أو class field لو محتاج this بتاع الـ object.\nبتحط arrow functions كـ methods؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
+  },
+  {
+    "id": "post86",
+    "tag": "#86_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 14 فبراير · 12:00 ظهرًا",
+    "video": "videos/post86.mp4",
+    "poster": "videos/post86.jpg",
+    "caption": "#86_tricky_job\ncount(column) بيعدّ ناقص؟\nSQL | مستوى: متوسط\ncount(*) بتعدّ الصفوف كلها، لكن count(column) بتعدّ الصفوف اللي القيمة فيها مش null. توثيق PostgreSQL بيقول بالحرف إن count(\"any\") بترجع عدد الصفوف اللي القيمة فيها not null (postgresql.org/docs/current/functions-aggregate.html). فأي عمود فيه NULLs بيطلع رقم أصغر من الحقيقة.\nالحل: count(*) لعدد الصفوف، وcount(col) بس لما تكون قاصد تعدّ القيم الموجودة.\nالفرق ده وقّعك في تقرير قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   }
 ];
