@@ -1900,5 +1900,131 @@ const POSTS = [
     "video": "videos/post212.mp4",
     "poster": "videos/post212.jpg",
     "caption": "#212_tricky_job\nعايز جزء من السطر بولد؟\nFLUTTER | مستوى: متوسط\nلو عايز أكتر من ستايل في نفس السطر، Text واحد مش بيكفي. RichText بتاخد TextSpan فيه children، وكل span بياخد ستايله، والنص بيلف كسطر واحد (api.flutter.dev/flutter/widgets/RichText-class.html).\nالحل: RichText مع TextSpan وchildren لكل جزء بستايله.\nبتعمل ده إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post213",
+    "tag": "#213_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 21 يونيو · 12:00 ظهرًا",
+    "video": "videos/post213.mp4",
+    "poster": "videos/post213.jpg",
+    "caption": "#213_tricky_job\nالشاشة بترجع تحمّل لوحدها؟\nFLUTTER | مستوى: متوسط\nلو عملت الـ Future جوه build، كل rebuild بيبني Future جديد والـ FutureBuilder بيبدأ من الأول. توثيق Flutter بيحذّر إن الـ future لازم يتعمل قبل build أو في initState (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: خزّن الـ Future في initState وابعته للـ FutureBuilder.\nبتحط الـ future فين؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post214",
+    "tag": "#214_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 22 يونيو · 12:00 ظهرًا",
+    "video": "videos/post214.mp4",
+    "poster": "videos/post214.jpg",
+    "caption": "#214_tricky_job\nعدّلت النسخة والأصل اتغير؟\nPYTHON | مستوى: متوسط\nالإسناد بينسخ المرجع مش المحتوى، وcopy() بتعمل نسخة سطحية: العناصر جواها لسه نفس الكائنات. توثيق Python بيقول الفرق بين shallow وdeep copy (docs.python.org/3/library/copy.html).\nالحل: deepcopy للهياكل المتداخلة، وcopy لما تكون مسطّحة.\nمحتاج deep copy إمتى؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post215",
+    "tag": "#215_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 23 يونيو · 12:00 ظهرًا",
+    "video": "videos/post215.mp4",
+    "poster": "videos/post215.jpg",
+    "caption": "#215_tricky_job\nعايز تقرير شهري من جدول طلبات؟\nSQL | مستوى: متوسط\nالتجميع على created_at نفسه بيعمل مجموعة لكل قيمة مختلفة. توثيق PostgreSQL بيقول إن date_trunc بتقصّ الطابع الزمني لأول الشهر فالتجميع يبقى شهري (postgresql.org/docs/current/functions-datetime.html#FUNCTIONS-DATETIME-TRUNC).\nالحل: date_trunc('month', created_at) في SELECT وGROUP BY.\nبتعمل تقارير شهرية؟\n#Neo #tricky_job #SQL #PostgreSQL #DataEngineering"
+  },
+  {
+    "id": "post216",
+    "tag": "#216_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 24 يونيو · 12:00 ظهرًا",
+    "video": "videos/post216.mp4",
+    "poster": "videos/post216.jpg",
+    "caption": "#216_tricky_job\nعندك commits كتير لنفس التغيير؟\nGIT | مستوى: متوسط\nالـ interactive rebase بيفتح لستة الـ commits وتقدر تحط squash جنب اللي بعده فيندمجوا في واحد. توثيق Git بيقول إن اللستة دي بتتحكم في الـ commits (git-scm.com/docs/git-rebase).\nالحل: git rebase -i HEAD~n وحدد squash قبل الـ push.\nبتنضف الـ commits قبل الـ push؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post217",
+    "tag": "#217_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 25 يونيو · 12:00 ظهرًا",
+    "video": "videos/post217.mp4",
+    "poster": "videos/post217.jpg",
+    "caption": "#217_tricky_job\nصورك بتطلع ممدودة؟\nCSS | مستوى: مبتدئ\nلما تحدد عرض وارتفاع ثابتين، الصورة بتتمط على المقاس. MDN بيشرح إن object-fit: cover بتخلي الصورة تملأ الصندوق وتقص الزيادة، وcontain بتخليها تظهر كاملة (developer.mozilla.org/en-US/docs/Web/CSS/object-fit).\nالحل: object-fit: cover مع ارتفاع ثابت، أو aspect-ratio بدل الارتفاع.\nبتستخدم object-fit؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post218",
+    "tag": "#218_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 26 يونيو · 12:00 ظهرًا",
+    "video": "videos/post218.mp4",
+    "poster": "videos/post218.jpg",
+    "caption": "#218_tricky_job\nالـ MediaQuery.of بتعمل rebuild كتير؟\nFLUTTER | مستوى: متوسط\nMediaQuery.of بتخلي الويدجت تعتمد على الـ InheritedWidget كله، فأي تغيير في الكيبورد أو الـ padding بيعمل rebuild. توثيق Flutter بيقول استخدم sizeOf أو paddingOf عشان تعتمد على حقل واحد (api.flutter.dev/flutter/widgets/MediaQuery/sizeOf.html).\nالحل: MediaQuery.sizeOf(context) بدل MediaQuery.of(context).size.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post219",
+    "tag": "#219_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأحد 27 يونيو · 12:00 ظهرًا",
+    "video": "videos/post219.mp4",
+    "poster": "videos/post219.jpg",
+    "caption": "#219_tricky_job\nالـ sort بيرتّب الأرقام غلط؟\nJAVASCRIPT | مستوى: مبتدئ\nمن غير دالة مقارنة، sort بتحوّل العناصر لنصوص وبتقارنها بالترتيب الأبجدي، فـ 100 بتيجي قبل 9. MDN بيشرح إن لازم دالة مقارنة للأرقام (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort).\nالحل: sort((a, b) => a - b) للأرقام، ومقارنة على الحقل للأوبجكتس.\nوقعت في دي قبل كده؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post220",
+    "tag": "#220_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الاثنين 28 يونيو · 12:00 ظهرًا",
+    "video": "videos/post220.mp4",
+    "poster": "videos/post220.jpg",
+    "caption": "#220_tricky_job\nالمقارنة بترجع false والمفروض true؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالأرقام العشرية بتتخزن بصيغة ثنائية، و0.1 مش ممثلة بالظبط، فجمعها بيطلع فرق صغير جداً. توثيق Python بيقول إن المشكلة في التمثيل الثنائي (docs.python.org/3/tutorial/floatingpoint.html).\nالحل: قارن بفرق صغير (tolerance) بدل == على الأرقام العشرية.\nشفت الحالة دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post221",
+    "tag": "#221_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 29 يونيو · 12:00 ظهرًا",
+    "video": "videos/post221.mp4",
+    "poster": "videos/post221.jpg",
+    "caption": "#221_tricky_job\nالفورم بتطلع overflow مع الكيبورد؟\nFLUTTER | مستوى: مبتدئ\nلما الكيبورد يفتح، المساحة بتقل والـ Column مبتعرفش تقصّر أبنائها. توثيق Flutter بيقول إن SingleChildScrollView بتدي المحتوى مساحة يتزحلق فيها بدل ما يفيض (api.flutter.dev/flutter/widgets/SingleChildScrollView-class.html).\nالحل: لف الـ Column في SingleChildScrollView، وسيب الـ Scaffold يتعامل مع الـ keyboard.\nبتلف الفورم في إيه؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
+  },
+  {
+    "id": "post222",
+    "tag": "#222_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 30 يونيو · 12:00 ظهرًا",
+    "video": "videos/post222.mp4",
+    "poster": "videos/post222.jpg",
+    "caption": "#222_tricky_job\nبتعدّ تكرارات بكود طويل؟\nPYTHON | مستوى: مبتدئ\nCounter نوع dict بيعدّ العناصر لوحده، وmost_common بيرجّع الأكثر تكراراً مرتب. توثيق Python بيقول إن Counter بيعدّ وmost_common بيرتّب (docs.python.org/3/library/collections.html#collections.Counter).\nالحل: Counter(words) وmost_common(n) بدل اللوب.\nبتستخدم Counter؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post223",
+    "tag": "#223_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 1 يوليو · 12:00 ظهرًا",
+    "video": "videos/post223.mp4",
+    "poster": "videos/post223.jpg",
+    "caption": "#223_tricky_job\nبتكرر نفس الـ subquery؟\nSQL | مستوى: متوسط\nلما تحتاج نفس النتيجة مرتين، الـ CTE بتعرّفها مرة وتستخدم اسمها. توثيق PostgreSQL بيقول إن الـ WITH بتسمح بتقسيم الاستعلام لأجزاء مسماة (postgresql.org/docs/current/queries-with.html).\nالحل: WITH name AS (...) واستخدم الاسم في الـ JOIN.\nبتستخدم CTEs؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post224",
+    "tag": "#224_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 2 يوليو · 12:00 ظهرًا",
+    "video": "videos/post224.mp4",
+    "poster": "videos/post224.jpg",
+    "caption": "#224_tricky_job\nبتستخدم switch ولا checkout؟\nGIT | مستوى: مبتدئ\ngit switch اتعملت عشان تبدّل البرانشات بس، و-c بتعمل برانش جديد وتدخل عليه، فمش هتلمس ملفاتك بالغلط. توثيق Git بيقول إن switch مخصصة للبرانشات (git-scm.com/docs/git-switch).\nالحل: git switch للبرانشات وgit switch -c للجديد، وgit restore للملفات.\nهتجرب switch؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post225",
+    "tag": "#225_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 3 يوليو · 12:00 ظهرًا",
+    "video": "videos/post225.mp4",
+    "poster": "videos/post225.jpg",
+    "caption": "#225_tricky_job\nالـ Expanded بيكبّر العنصر زيادة؟\nFLUTTER | مستوى: متوسط\nExpanded بتفرض على الابن ياخد كل المساحة الباقية، وFlexible بتديه حد أقصى بس. توثيق Flutter بيقول إن Flexible بتخلي الابن أصغر من أو يساوي المساحة المتاحة (api.flutter.dev/flutter/widgets/Flexible-class.html).\nالحل: Flexible لو عايز حجم طبيعي، وExpanded لو عايز يملأ الباقي.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post226",
+    "tag": "#226_tricky_job",
+    "topic": "CSS",
+    "date": "الأحد 4 يوليو · 12:00 ظهرًا",
+    "video": "videos/post226.mp4",
+    "poster": "videos/post226.jpg",
+    "caption": "#226_tricky_job\nالسكشن أطول من الشاشة في الموبايل؟\nCSS | مستوى: متوسط\nوحدة vh بتتحسب من أكبر ارتفاع للـ viewport، فشريط المتصفح في الموبايل بيخلي القسم أطول من الشاشة. MDN بيشرح إن dvh بتتبع الارتفاع الظاهر فعلاً (developer.mozilla.org/en-US/docs/Web/CSS/length#dynamic_viewport_units).\nالحل: min-height: 100vh كـ fallback وبعدها 100dvh.\nبتستخدم dvh؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   }
 ];
