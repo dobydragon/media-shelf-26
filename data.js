@@ -950,10 +950,73 @@ const POSTS = [
   {
     "id": "post107",
     "tag": "#107_tricky_job",
-    "topic": "JAVASCRIPT",
+    "topic": "FLUTTER",
     "date": "الأحد 7 مارس · 12:00 ظهرًا",
     "video": "videos/post107.mp4",
     "poster": "videos/post107.jpg",
-    "caption": "#107_tricky_job\nsort() رتّبت الأرقام غلط؟\nJAVASCRIPT | مستوى: مبتدئ\nArray.sort بتحوّل العناصر لنصوص وتقارنها بترتيب الـ UTF-16، فـ 10 بتيجي قبل 9. MDN بيقول إن من غير comparator العناصر بتتحوّل لـ strings وبتتقارن بترتيب الوحدات (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort).\nالحل: دائماً comparator: (a, b) => a - b للأرقام.\nبتنسى الـ comparator في sort؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
+    "caption": "#107_tricky_job\nالـ GlobalKey.currentState بيرجع null؟\nFLUTTER | مستوى: متوسط\nالـ GlobalKey بتتنادى على الـ State بس بعد ما الـ widget يتربط بالشجرة، فلو قريت currentState في initState أو قبل أول build بترجع null. توثيق Flutter بيوضّح إن الـ currentState بتبقى متاحة للـ widget اللي اتعمل في نفس الـ build اللي فيه الـ key (api.flutter.dev/flutter/widgets/GlobalKey-class.html).\nالحل: اقرا currentState بعد أول frame، واستخدم ?. بدل ! عشان ما تقعش.\nوقعت في currentState null قبل كده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post108",
+    "tag": "#108_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 8 مارس · 12:00 ظهرًا",
+    "video": "videos/post108.mp4",
+    "poster": "videos/post108.jpg",
+    "caption": "#108_tricky_job\nWHERE phone = NULL بيرجع صفر صفوف؟\nSQL | مستوى: مبتدئ\nNULL معناها قيمة غير معروفة، فأي مقارنة بـ = مع NULL بترجع unknown مش true، والصفوف دي مش بتتعدّي. توثيق PostgreSQL بيشرح إن الفحص لازم يكون بـ IS NULL وIS NOT NULL (postgresql.org/docs/current/functions-comparison.html).\nالحل: IS NULL و IS NOT NULL، وممنوع = NULL أو != NULL.\nكتبت = NULL قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post109",
+    "tag": "#109_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 9 مارس · 12:00 ظهرًا",
+    "video": "videos/post109.mp4",
+    "poster": "videos/post109.jpg",
+    "caption": "#109_tricky_job\nعملت stash كذا مرة وpop جاب الغلط؟\nGIT | مستوى: مبتدئ\nكل git stash بتحفظ نسخة فوق اللي قبلها، فالـ pop بيرجّع أحدث واحدة بس ويشيلها من المكدّس. توثيق Git بيقول إن stash list بيعرض المكدّس كله والـ pop بياخد stash@{0} افتراضياً (git-scm.com/docs/git-stash).\nالحل: git stash list الأول، وبعدين pop أو apply بالـ index اللي انت عايزه.\nبتستخدم stash ولا branches مؤقتة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+  },
+  {
+    "id": "post110",
+    "tag": "#110_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 10 مارس · 12:00 ظهرًا",
+    "video": "videos/post110.mp4",
+    "poster": "videos/post110.jpg",
+    "caption": "#110_tricky_job\nالكود بيعدّي غلط من غير ما تعرف؟\nPYTHON | مستوى: مبتدئ\nالـ except من غير نوع بيمسك كل استثناء، حتى SystemExit وKeyboardInterrupt، فالـ bug بيمرّ من غير أثر. توثيق Python بينصح بذكر نوع الاستثناء اللي متوقعته وتجنّب الـ bare except (docs.python.org/3/tutorial/errors.html).\nالحل: except النوع المتوقع، ولو محتاج تسجّل الخطأ سجّله مش تبلعه.\nعندك except من غير نوع؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post111",
+    "tag": "#111_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الخميس 11 مارس · 12:00 ظهرًا",
+    "video": "videos/post111.mp4",
+    "poster": "videos/post111.jpg",
+    "caption": "#111_tricky_job\nالدالة بترجع None وانت حسبت فيها؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nأي دالة في Python من غير return بترجع None، حتى لو جواها حسابات. توثيق Python بيقول إن الـ return من غير تعبير بترجع None، والدالة اللي بتخلص من غير return بترجع None برضه (docs.python.org/3/tutorial/controlflow.html: Defining Functions).\nالحل: return على القيمة اللي حسبتها، وافحص الـ None في اللي بيستدعي.\nرجّعت القيمة ولا نسيت الـ return؟\n#Neo #tricky_job #Programming #Python #Beginners"
+  },
+  {
+    "id": "post112",
+    "tag": "#112_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 12 مارس · 12:00 ظهرًا",
+    "video": "videos/post112.mp4",
+    "poster": "videos/post112.jpg",
+    "caption": "#112_tricky_job\nحطيت margin على الاتنين والمسافة ما اتضاعفتش؟\nCSS | مستوى: متوسط\nالـ margins الرأسية بين عنصرين متجاورين بتندمج في مسافة واحدة بتبقى أكبر الاتنين، مش مجموعهم. MDN بيشرح إن ده اسمه margin collapsing وبيحصل في الـ normal flow، والـ display: flow-root بيمنعه (developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Mastering_margin_collapsing).\nالحل: flow-root أو flex/grid container لو عايز المسافات تتحسب زي ما كتبتها.\nحسبت المسافات وطلعت غلط؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post113",
+    "tag": "#113_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 13 مارس · 12:00 ظهرًا",
+    "video": "videos/post113.mp4",
+    "poster": "videos/post113.jpg",
+    "caption": "#113_tricky_job\nجمعت رقم من input وطلع نص متلزق؟\nJAVASCRIPT | مستوى: مبتدئ\nقيم الـ input بترجع نصوص، والـ + مع نص بيعمل concatenation مش جمع، فـ \"2\" + 1 بتطلع \"21\". MDN بيوضّح إن الـ addition بتحوّل لب نص لو أي طرف نص (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition).\nالحل: Number(value) أو parseInt قبل أي جمع، وافحص NaN.\nبتعمل Number قبل الجمع؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+  },
+  {
+    "id": "post114",
+    "tag": "#114_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 14 مارس · 12:00 ظهرًا",
+    "video": "videos/post114.mp4",
+    "poster": "videos/post114.jpg",
+    "caption": "#114_tricky_job\nبتشيل التكرار من ليستة بإيدك؟\nDART | مستوى: مبتدئ\nالـ Set في Dart مجموعة قيم من غير تكرار، وإضافة قيمة موجودة مش بتغيّر حاجة، و contains أسرع من الـ List. توثيق Dart بيقول إن الـ Set بيمنع القيم المتكررة وبيعتمد على == وhashCode في المقارنة (api.dart.dev/stable/dart-core/Set-class.html).\nالحل: Set<int>.from(list) أو list.toSet() لما تكون محتاج قيم فريدة.\nبتستخدم Set ولا بتفلتر بإيدك؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   }
 ];
