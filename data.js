@@ -3034,5 +3034,131 @@ const POSTS = [
     "video": "videos/post338.mp4",
     "poster": "videos/post338.jpg",
     "caption": "#338_tricky_job\nبتعمل setState للشاشة كلها لرقم واحد؟\nFLUTTER\nتوثيق Flutter بيقول إن ValueListenableBuilder بتسمع على ValueNotifier وبتعيد بناء الجزء اللي جواها بس لما القيمة تتغير (api.flutter.dev/flutter/widgets/ValueListenableBuilder-class.html).\nالحل: ValueNotifier مع ValueListenableBuilder بدل setState للصفحة.\nبتستخدم ValueNotifier؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post339",
+    "tag": "#339_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 25 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post339.mp4",
+    "poster": "videos/post339.jpg",
+    "caption": "#339_tricky_job\nالكارد مش عارف عرضه؟\nFLUTTER\nتوثيق Flutter بيقول إن LayoutBuilder بتبني الابن بالقيود اللي جاية من الأب، وbox.maxWidth هو العرض المتاح فعلاً (api.flutter.dev/flutter/widgets/LayoutBuilder-class.html).\nالحل: LayoutBuilder وخد العرض من maxWidth بدل الشاشة.\nبتستخدم LayoutBuilder؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post340",
+    "tag": "#340_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 26 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post340.mp4",
+    "poster": "videos/post340.jpg",
+    "caption": "#340_tricky_job\nبتلف بـ range وتجيب العنصر بالفهرس؟\nPYTHON\nتوثيق Python بيقول إن enumerate بترجّع أزواج (فهرس، قيمة) من أي iterable، وتقدر تحدد بداية العد من start (docs.python.org/3/library/functions.html#enumerate).\nالحل: for i, item in enumerate(items) بدل range(len()).\nبتستخدم enumerate؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post341",
+    "tag": "#341_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 27 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post341.mp4",
+    "poster": "videos/post341.jpg",
+    "caption": "#341_tricky_job\nعايز ترتيب جوه كل مجموعة؟\nSQL\nتوثيق PostgreSQL بيقول إن OVER بتحدد نافذة الصفوف اللي بتتحسب عليها الدالة، وPARTITION BY بتقسّمها لمجموعات (postgresql.org/docs/current/tutorial-window.html).\nالحل: row_number() OVER (PARTITION BY ... ORDER BY ...) بدل الترتيب في التطبيق.\nبتستخدم window functions؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post342",
+    "tag": "#342_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 28 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post342.mp4",
+    "poster": "videos/post342.jpg",
+    "caption": "#342_tricky_job\nمحتاج تلغي commit من غير ما تمسح التاريخ؟\nGIT\nتوثيق Git بيقول إن git revert بيعمل commit جديد بيلغي تغيير commit قديم، فالتاريخ اللي اتنشر مابيتغيّرش (git-scm.com/docs/git-revert).\nالحل: git revert <hash> على الفروع المشتركة، وreset للمحلي بس.\nبتستخدم revert ولا reset؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post343",
+    "tag": "#343_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 29 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post343.mp4",
+    "poster": "videos/post343.jpg",
+    "caption": "#343_tricky_job\nبتحط margin بين كل عنصر؟\nCSS\nMDN بيشرح إن gap بتحدد المسافة بين صفوف وأعمدة العناصر في flex وgrid، ومن غير أي مسافة على الأطراف (developer.mozilla.org/en-US/docs/Web/CSS/gap).\nالحل: gap على الحاوية بدل margin على كل عنصر.\nبتستخدم gap؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post344",
+    "tag": "#344_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 30 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post344.mp4",
+    "poster": "videos/post344.jpg",
+    "caption": "#344_tricky_job\nالطلب لسه راجع بعد ما المشترك قفل؟\nJAVASCRIPT\nMDN بيشرح إن AbortController بتبعت إشارة signal للطلب، ولما تنادي abort بيتلغي الـ fetch وبيترمي AbortError (developer.mozilla.org/en-US/docs/Web/API/AbortController).\nالحل: signal مع AbortController وabort في الـ cleanup.\nبتلغي الطلبات القديمة؟\n#Neo #tricky_job #JavaScript #WebDev #AsyncJS"
+  },
+  {
+    "id": "post345",
+    "tag": "#345_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 31 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post345.mp4",
+    "poster": "videos/post345.jpg",
+    "caption": "#345_tricky_job\nبتستنى فيوتشر ورا فيوتشر؟\nDART\nتوثيق Dart بيقول إن Future.wait بتستنى لستة فيوتشرز مع بعض وترجّع ليستة نتايجهم بنفس الترتيب (api.dart.dev/stable/dart-async/Future/wait.html).\nالحل: Future.wait للطلبات المستقلة بدل await ورا await.\nبتوازي طلباتك؟\n#Neo #tricky_job #Dart #AsyncDart #Performance"
+  },
+  {
+    "id": "post346",
+    "tag": "#346_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 1 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post346.mp4",
+    "poster": "videos/post346.jpg",
+    "caption": "#346_tricky_job\nالمحتوى داخل تحت النوتش؟\nFLUTTER\nتوثيق Flutter بيقول إن SafeArea بتضيف حشو حوالين الابن بقدر منطقة الأمان اللي بيحددها النظام (api.flutter.dev/flutter/widgets/SafeArea-class.html).\nالحل: SafeArea حوالين محتوى الشاشة الأساسي.\nبتستخدم SafeArea؟\n#Neo #tricky_job #Flutter #FlutterDev #MobileDev"
+  },
+  {
+    "id": "post347",
+    "tag": "#347_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 2 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post347.mp4",
+    "poster": "videos/post347.jpg",
+    "caption": "#347_tricky_job\nبتطبع اسم المتغير وقيمته مرتين؟\nPYTHON\nتوثيق Python بيقول إن علامة = بعد التعبير جوه الـ f-string بتطبع نص التعبير نفسه وبعده قيمته (docs.python.org/3/reference/lexical_analysis.html#f-strings).\nالحل: f'{var = }' بدل كتابة الاسم في كل print.\nجربت الـ = في الـ f-string؟\n#Neo #tricky_job #Python #LearnPython #Debugging"
+  },
+  {
+    "id": "post348",
+    "tag": "#348_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 3 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post348.mp4",
+    "poster": "videos/post348.jpg",
+    "caption": "#348_tricky_job\nبتخمّن الاستعلام بطيء ليه؟\nSQL\nتوثيق PostgreSQL بيقول إن EXPLAIN ANALYZE بينفّذ الاستعلام فعلاً وبيطبع الخطة مع الوقت الحقيقي لكل خطوة (postgresql.org/docs/current/using-explain.html).\nالحل: EXPLAIN ANALYZE قبل أي فهرس جديد.\nبتقرا الخطة؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post349",
+    "tag": "#349_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 4 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post349.mp4",
+    "poster": "videos/post349.jpg",
+    "caption": "#349_tricky_job\nمسحت برانش بالغلط؟\nGIT\nتوثيق Git بيقول إن git reflog بيسجّل كل حركة للـ HEAD، فتقدر ترجّع commit كان على برانش اتمسح (git-scm.com/docs/git-reflog).\nالحل: git reflog وشوف آخر commit قبل الحذف.\nاستخدمت reflog قبل كده؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post350",
+    "tag": "#350_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 5 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post350.mp4",
+    "poster": "videos/post350.jpg",
+    "caption": "#350_tricky_job\nالسكرول بيوقف في نص الكارت؟\nCSS\nMDN بيشرح إن scroll-snap-type على الحاوية بتخلي السكرول يقف عند نقاط snap، وscroll-snap-align بتحدد النقطة في العنصر (developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-type).\nالحل: scroll-snap-type مع scroll-snap-align على العناصر.\nبتستخدم scroll-snap؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post351",
+    "tag": "#351_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "السبت 6 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post351.mp4",
+    "poster": "videos/post351.jpg",
+    "caption": "#351_tricky_job\nالحساب بيطلع غلط من غير سبب؟\nBASIC PROGRAMMING\nMDN بيشرح إن العوامل بتتنفّذ بترتيب أسبقية ثابت (الضرب قبل الجمع)، والأقواس بتغيّر الترتيب ده (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_precedence).\nالحل: أقواس صريحة في أي تعبير فيه أكتر من عملية.\nبتكتب أقواس زيادة؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
+  },
+  {
+    "id": "post352",
+    "tag": "#352_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 7 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post352.mp4",
+    "poster": "videos/post352.jpg",
+    "caption": "#352_tricky_job\nبتعمل أنيميشن يدوي لتغيير حجم؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedContainer بتحرّك القيم اللي بتتغير (الحجم واللون والحواف) على المدة المحددة من غير controller (api.flutter.dev/flutter/widgets/AnimatedContainer-class.html).\nالحل: AnimatedContainer بدل Container لما القيمة بتتغير.\nبتستخدم implicit animations؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
   }
 ];
