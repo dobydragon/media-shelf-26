@@ -2908,5 +2908,131 @@ const POSTS = [
     "video": "videos/post324.mp4",
     "poster": "videos/post324.jpg",
     "caption": "#324_tricky_job\nقارئ الشاشة مش شايف الزرار؟\nFLUTTER\nتوثيق Flutter بيقول إن Semantics بتوصف معنى الويدجت لقارئات الشاشة، ومنها label والدور (api.flutter.dev/flutter/widgets/Semantics-class.html).\nالحل: Semantics(label: ..., button: true) حوالين العناصر المخصصة.\nبتحسب accessibility؟\n#Neo #tricky_job #Flutter #Accessibility #UI"
+  },
+  {
+    "id": "post325",
+    "tag": "#325_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 11 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post325.mp4",
+    "poster": "videos/post325.jpg",
+    "caption": "#325_tricky_job\nالسكرول بيهنج في الليستة الطويلة؟\nFLUTTER\nتوثيق Flutter بيقول إن itemExtent بيدّي الليستة ارتفاع كل عنصر مقدماً، فبتحسب مدى السكرول من غير ما تقيس العناصر (api.flutter.dev/flutter/widgets/ListView/itemExtent.html).\nالحل: itemExtent لما كل العناصر بنفس الارتفاع.\nبتحدد itemExtent؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post326",
+    "tag": "#326_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 12 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post326.mp4",
+    "poster": "videos/post326.jpg",
+    "caption": "#326_tricky_job\nبتبني مسار الملف بـ +؟\nPYTHON\nتوثيق Python بيقول إن Path بتتعامل مع المسار كأجزاء وبتختار الفاصل الصح حسب النظام، والـ / بتضم جزء جديد (docs.python.org/3/library/pathlib.html).\nالحل: Path(base) / name بدل جمع نصوص.\nبتستخدم pathlib؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post327",
+    "tag": "#327_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 13 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post327.mp4",
+    "poster": "videos/post327.jpg",
+    "caption": "#327_tricky_job\nبتحاول تحدّث صف مش موجود؟\nSQL\nتوثيق PostgreSQL بيقول إن ON CONFLICT بتحدد إجراء بديل لما الإدخال يتعارض مع قيد فريد، وexcluded بيشير للصف اللي كان هيتدخل (postgresql.org/docs/current/sql-insert.html).\nالحل: INSERT ... ON CONFLICT (id) DO UPDATE.\nبتعمل upsert إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post328",
+    "tag": "#328_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 14 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post328.mp4",
+    "poster": "videos/post328.jpg",
+    "caption": "#328_tricky_job\nعايز تنقل commit واحد لبرانش تاني؟\nGIT\nتوثيق Git بيقول إن git cherry-pick بياخد التغيير اللي عمله commit معيّن ويعيد تطبيقه على الفرع الحالي كـ commit جديد (git-scm.com/docs/git-cherry-pick).\nالحل: git cherry-pick <hash> بدل merge كامل.\nاستخدمت cherry-pick؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post329",
+    "tag": "#329_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 15 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post329.mp4",
+    "poster": "videos/post329.jpg",
+    "caption": "#329_tricky_job\nبتعمل JS عشان تعرف إن الحقل مليان؟\nCSS\nMDN بيشرح إن :has() بتختار العنصر لو فيه عنصر جواه بيحقق المحدد اللي بين الأقواس، فبتقدر تعتمد على حالة الابن (developer.mozilla.org/en-US/docs/Web/CSS/:has).\nالحل: :has() على الأب بدل مستمعين على كل حقل.\nجربت :has()؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post330",
+    "tag": "#330_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 16 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post330.mp4",
+    "poster": "videos/post330.jpg",
+    "caption": "#330_tricky_job\nالصفر بيتحوّل لقيمة افتراضية؟\nJAVASCRIPT\nMDN بيشرح إن ?? بترجّع الطرف اليمين بس لو الشمال null أو undefined، مش مع باقي القيم اللي بتتحسب false (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing).\nالحل: ?? لما الصفر أو النص الفاضي قيمة صحيحة.\nبتفرّق بينهم؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post331",
+    "tag": "#331_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 17 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post331.mp4",
+    "poster": "videos/post331.jpg",
+    "caption": "#331_tricky_job\nبتعمل helper class لدوال بسيطة؟\nDART\nتوثيق Dart بيقول إن extension بتضيف أعضاء لنوع موجود من غير ما تغيّره ولا تعمل كلاس جديد (dart.dev/language/extension-methods).\nالحل: extension on String بدل كلاس أدوات.\nبتستخدم extensions؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post332",
+    "tag": "#332_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 18 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post332.mp4",
+    "poster": "videos/post332.jpg",
+    "caption": "#332_tricky_job\nالحركة بتأثر على سكرول الليستة؟\nFLUTTER\nتوثيق Flutter بيقول إن RepaintBoundary بتخلي الابن في طبقة رسم منفصلة، فلما الابن يتغير الأب مش بيتعاد رسمه (api.flutter.dev/flutter/widgets/RepaintBoundary-class.html).\nالحل: RepaintBoundary حوالين الجزء اللي بيتحرك لوحده.\nبتستخدم RepaintBoundary؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post333",
+    "tag": "#333_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 19 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post333.mp4",
+    "poster": "videos/post333.jpg",
+    "caption": "#333_tricky_job\nبتعمل try/except فاضي عشان تتجاهل خطأ؟\nPYTHON\nتوثيق Python بيقول إن contextlib.suppress بتتجاهل الاستثناءات المحددة اللي بتحصل جوه بلوك with وترجّع التحكم بعد البلوك (docs.python.org/3/library/contextlib.html#contextlib.suppress).\nالحل: with suppress(FileNotFoundError): بدل try/except pass.\nبتستخدم suppress؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post334",
+    "tag": "#334_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 20 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post334.mp4",
+    "poster": "videos/post334.jpg",
+    "caption": "#334_tricky_job\nعايز كذا عدّاد في استعلام واحد؟\nSQL\nتوثيق PostgreSQL بيقول إن جملة FILTER بعد الدالة التجميعية بتحدد الصفوف اللي بتدخل في الحساب بس من غير ما تغيّر باقي الاستعلام (postgresql.org/docs/current/sql-expressions.html#SYNTAX-AGGREGATES).\nالحل: count(*) FILTER (WHERE ...) بدل استعلام لكل حالة.\nجربت FILTER؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post335",
+    "tag": "#335_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 21 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post335.mp4",
+    "poster": "videos/post335.jpg",
+    "caption": "#335_tricky_job\nمش عارف أي commit كسر الحاجة؟\nGIT\nتوثيق Git بيقول إن git bisect بيعمل بحث ثنائي بين commit سليم وcommit بايظ وبيختار النسخة اللي في النص كل خطوة (git-scm.com/docs/git-bisect).\nالحل: git bisect start وحدد good وbad وسيبه ينصّف.\nاستخدمت bisect؟\n#Neo #tricky_job #Git #VersionControl #Debugging"
+  },
+  {
+    "id": "post336",
+    "tag": "#336_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 22 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post336.mp4",
+    "poster": "videos/post336.jpg",
+    "caption": "#336_tricky_job\nالصورة بتاخد مساحة غلط قبل التحميل؟\nCSS\nMDN بيشرح إن aspect-ratio بتحدد نسبة العرض للارتفاع للعنصر، فالمتصفح بيحجز المساحة قبل ما الصورة تتحمّل (developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio).\nالحل: aspect-ratio مع object-fit بدل ارتفاع ثابت.\nبتحدد النسبة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post337",
+    "tag": "#337_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "السبت 23 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post337.mp4",
+    "poster": "videos/post337.jpg",
+    "caption": "#337_tricky_job\nالدالة بتتنفذ وهي مش محتاجة؟\nBASIC PROGRAMMING\nMDN بيشرح إن && بتوقف التقييم عند أول قيمة falsy وبترجّعها، والطرف اليمين مش بيتنفّذ أصلاً (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_AND).\nالحل: && لما الطرف التاني مش آمن يتنفّذ لوحده.\nبتحسب ترتيب الشروط؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
+  },
+  {
+    "id": "post338",
+    "tag": "#338_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 24 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post338.mp4",
+    "poster": "videos/post338.jpg",
+    "caption": "#338_tricky_job\nبتعمل setState للشاشة كلها لرقم واحد؟\nFLUTTER\nتوثيق Flutter بيقول إن ValueListenableBuilder بتسمع على ValueNotifier وبتعيد بناء الجزء اللي جواها بس لما القيمة تتغير (api.flutter.dev/flutter/widgets/ValueListenableBuilder-class.html).\nالحل: ValueNotifier مع ValueListenableBuilder بدل setState للصفحة.\nبتستخدم ValueNotifier؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
   }
 ];
