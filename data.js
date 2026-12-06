@@ -2404,5 +2404,131 @@ const POSTS = [
     "video": "videos/post268.mp4",
     "poster": "videos/post268.jpg",
     "caption": "#268_tricky_job\nالتاب بينط لحقل غلط؟\nFLUTTER | مستوى: مبتدئ\nتوثيق Flutter بيقول إن textInputAction بتحدد زر الإجراء في الكيبورد، وnext بتنقل للحقل اللي بعده (api.flutter.dev/flutter/services/TextInputAction.html).\nالحل: textInputAction: TextInputAction.next مع FocusScope.of(context).nextFocus().\nبتحدد زر الكيبورد؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
+  },
+  {
+    "id": "post269",
+    "tag": "#269_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 16 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post269.mp4",
+    "poster": "videos/post269.jpg",
+    "caption": "#269_tricky_job\nالفورم بيتبعت وهو فاضي؟\nFLUTTER | مستوى: متوسط\nتوثيق Flutter بيقول إن validate بتشغّل كل validators في الـ Form وترجّع true لو كلهم عدّوا (api.flutter.dev/flutter/widgets/FormState/validate.html).\nالحل: GlobalKey<FormState> على الـ Form وvalidate قبل الإرسال.\nبتتحقق من الفورم إزاي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post270",
+    "tag": "#270_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 17 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post270.mp4",
+    "poster": "videos/post270.jpg",
+    "caption": "#270_tricky_job\nالملف بيتنفذ لما حد يستورده؟\nPYTHON | مستوى: مبتدئ\nتوثيق Python بيقول إن __name__ بيبقى '__main__' بس لما الملف يتشغّل مباشرة، واسم الموديول لما يتستورد (docs.python.org/3/library/__main__.html).\nالحل: حط التنفيذ تحت if __name__ == '__main__'.\nبتستخدم الحارس ده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post271",
+    "tag": "#271_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 18 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post271.mp4",
+    "poster": "videos/post271.jpg",
+    "caption": "#271_tricky_job\nبتقرا حقل جوه عمود JSON؟\nSQL | مستوى: متوسط\nتوثيق PostgreSQL بيقول إن -> بترجّع json و->> بترجّع النص، فالفلتر والمقارنة بتحتاج ->> (postgresql.org/docs/current/functions-json.html).\nالحل: data->>'key' في SELECT وWHERE بدل تحليل الـ JSON في التطبيق.\nبتستخدم jsonb؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post272",
+    "tag": "#272_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 19 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post272.mp4",
+    "poster": "videos/post272.jpg",
+    "caption": "#272_tricky_job\nبتدوّر على إضافة سطر معين؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن -S بتعرض الـ commits اللي غيّرت عدد مرات ظهور النص ده (git-scm.com/docs/git-log).\nالحل: git log -S 'retryLimit' --oneline بدل مراجعة السجل كله.\nجربت الـ pickaxe؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post273",
+    "tag": "#273_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 20 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post273.mp4",
+    "poster": "videos/post273.jpg",
+    "caption": "#273_tricky_job\nالكروت مش بتتمدد مع الشاشة؟\nCSS | مستوى: متوسط\nMDN بيشرح إن repeat مع auto-fit وminmax بتعمل أعمدة بعدد يتحدد من المساحة المتاحة (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns).\nالحل: grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)).\nبتستخدم auto-fit؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post274",
+    "tag": "#274_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 21 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post274.mp4",
+    "poster": "videos/post274.jpg",
+    "caption": "#274_tricky_job\nisNaN بتقول رقم وهو مش رقم؟\nJAVASCRIPT | مستوى: مبتدئ\nMDN بيشرح إن isNaN بتحوّل القيمة لرقم الأول، وNumber.isNaN بتسأل لو القيمة نفسها NaN من غير تحويل (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN).\nالحل: Number.isNaN بدل isNaN، وNumber.isFinite للتحقق من رقم صالح.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post275",
+    "tag": "#275_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 22 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post275.mp4",
+    "poster": "videos/post275.jpg",
+    "caption": "#275_tricky_job\nعايز عنصر فوق التاني؟\nFLUTTER | مستوى: مبتدئ\nتوثيق Flutter بيقول إن Stack بترصّ الأبناء فوق بعض، وPositioned بتحدد مكان الابن من حواف الـ Stack (api.flutter.dev/flutter/widgets/Stack-class.html).\nالحل: Stack مع Positioned للعنصر اللي فوق.\nبتستخدم Stack إمتى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post276",
+    "tag": "#276_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 23 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post276.mp4",
+    "poster": "videos/post276.jpg",
+    "caption": "#276_tricky_job\nبتحسب نفس الدالة كل مرة؟\nPYTHON | مستوى: متوسط\nتوثيق Python بيقول إن lru_cache بتحفظ نتائج الدالة وترجّعها من الكاش لنفس الوسائط (docs.python.org/3/library/functools.html#functools.lru_cache).\nالحل: @lru_cache على الدالة البطيئة المتكررة، مع maxsize مناسب.\nبتستخدم الكاش؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+  },
+  {
+    "id": "post277",
+    "tag": "#277_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الثلاثاء 24 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post277.mp4",
+    "poster": "videos/post277.jpg",
+    "caption": "#277_tricky_job\nالشرط بينفي نفسه؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nتوثيق Python بيقول إن not بترجّع النقيض، وnot (a and b) بيساوي (not a) or (not b) حسب قوانين De Morgan (docs.python.org/3/reference/expressions.html#boolean-operations).\nالحل: افرد النفي على كل جزء واقلبه: not a or not b.\nبتقع في دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post278",
+    "tag": "#278_tricky_job",
+    "topic": "DART",
+    "date": "الأربعاء 25 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post278.mp4",
+    "poster": "videos/post278.jpg",
+    "caption": "#278_tricky_job\nبترجّع أكتر من قيمة من دالة؟\nDART | مستوى: متوسط\nتوثيق Dart بيقول إن الـ record بيجمع قيم بأنواعها وترجعها الدالة كقيمة واحدة (dart.dev/language/records).\nالحل: (int, String) كـ return type وdestructure النتيجة.\nجربت records؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post279",
+    "tag": "#279_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 26 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post279.mp4",
+    "poster": "videos/post279.jpg",
+    "caption": "#279_tricky_job\nبتحسب الفرق بين تاريخين بإيدك؟\nSQL | مستوى: متوسط\nتوثيق PostgreSQL بيقول إن age بترجّع interval بالسنين والشهور والأيام بين تاريخين، وinterval بتضيف مدة لتاريخ (postgresql.org/docs/current/functions-datetime.html).\nالحل: age(now(), created_at) للفرق، وnow() - interval '7 days' للحد.\nبتستخدم interval؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post280",
+    "tag": "#280_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 27 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post280.mp4",
+    "poster": "videos/post280.jpg",
+    "caption": "#280_tricky_job\nالأنيميشن بيلخبط ناس؟\nCSS | مستوى: متوسط\nMDN بيشرح إن @media (prefers-reduced-motion: reduce) بتشتغل لما المستخدم يطلب تقليل الحركة في نظامه (developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion).\nالحل: بلوك @media (prefers-reduced-motion: reduce) بيوقف الانتقالات.\nبتحترم الإعداد ده؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
+  },
+  {
+    "id": "post281",
+    "tag": "#281_tricky_job",
+    "topic": "GIT",
+    "date": "السبت 28 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post281.mp4",
+    "poster": "videos/post281.jpg",
+    "caption": "#281_tricky_job\nكل الملفات اتغيرت بعد clone؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن .gitattributes بتحدد معالجة نهايات السطور لكل نوع ملف في المستودع (git-scm.com/docs/gitattributes).\nالحل: سطر eol=lf في .gitattributes لكل الملفات النصية.\nعندك .gitattributes؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post282",
+    "tag": "#282_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 29 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post282.mp4",
+    "poster": "videos/post282.jpg",
+    "caption": "#282_tricky_job\nعايز فاصل بين عناصر الليستة؟\nFLUTTER | مستوى: مبتدئ\nتوثيق Flutter بيقول إن ListView.separated بتبني فاصل بين كل عنصرين من غير ما تضيفه جوه العنصر (api.flutter.dev/flutter/widgets/ListView/ListView.separated.html).\nالحل: ListView.separated مع separatorBuilder بدل الفاصل جوه العنصر.\nبتستخدم separated؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   }
 ];
