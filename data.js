@@ -3412,5 +3412,131 @@ const POSTS = [
     "video": "videos/post380.mp4",
     "poster": "videos/post380.jpg",
     "caption": "#380_tricky_job\nكل الكولباك بياخد آخر قيمة؟\nBASIC PROGRAMMING\nMDN بيشرح إن let بتعمل ربط جديد لكل دورة في الـ for، بينما var متغير واحد بتشاركه كل الكولباكس (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let).\nالحل: let في اللوب بدل var لما فيه كولباك.\nحصلت معاك؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
+  },
+  {
+    "id": "post381",
+    "tag": "#381_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 6 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post381.mp4",
+    "poster": "videos/post381.jpg",
+    "caption": "#381_tricky_job\nالحواف المدوّرة مش بتشتغل مع الصورة؟\nFLUTTER\nتوثيق Flutter بيقول إن ClipRRect بتقص الابن على شكل مستطيل بحواف مدوّرة، فالحدود بتطبق على المحتوى نفسه (api.flutter.dev/flutter/widgets/ClipRRect-class.html).\nالحل: ClipRRect حوالين الصورة بدل decoration على الحاوية.\nبتستخدم ClipRRect؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post382",
+    "tag": "#382_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 7 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post382.mp4",
+    "poster": "videos/post382.jpg",
+    "caption": "#382_tricky_job\nبتجمّع عناصر متجاورة بإيدك؟\nPYTHON\nتوثيق Python بيقول إن groupby بتجمّع العناصر المتجاورة اللي ليها نفس المفتاح في مجموعات، فالمدخل لازم يكون مرتّب بالمفتاح ده (docs.python.org/3/library/itertools.html#itertools.groupby).\nالحل: groupby(data, key=...) بدل المقارنة اليدوية.\nبتستخدم groupby؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post383",
+    "tag": "#383_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 8 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post383.mp4",
+    "poster": "videos/post383.jpg",
+    "caption": "#383_tricky_job\nالاستعلام بطيء بعد حذف كتير؟\nSQL\nتوثيق PostgreSQL بيقول إن VACUUM بيسترجع المساحة اللي خدتها الصفوف المحذوفة، وANALYZE بيحدّث إحصاءات المخطط اللي بيتعتمد عليها (postgresql.org/docs/current/sql-vacuum.html).\nالحل: VACUUM ANALYZE بعد الحذف الكبير.\nبتعمل vacuum؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post384",
+    "tag": "#384_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 9 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post384.mp4",
+    "poster": "videos/post384.jpg",
+    "caption": "#384_tricky_job\nبتدوّر على commit برسالة معينة؟\nGIT\nتوثيق Git بيقول إن --grep بيفلتر الـ commits اللي رسالتها بتطابق النمط، و-i بتتجاهل حالة الحروف (git-scm.com/docs/git-log).\nالحل: git log --grep='...' -i بدل تمرير المخرجات على grep.\nبتستخدم --grep؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post385",
+    "tag": "#385_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 10 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post385.mp4",
+    "poster": "videos/post385.jpg",
+    "caption": "#385_tricky_job\nبتعمل layout بكود كتير؟\nCSS\nMDN بيشرح إن grid-template-areas بترسم الشبكة كنص بأسماء المناطق، وgrid-area بيربط العنصر باسم المنطقة (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas).\nالحل: grid-template-areas مع grid-area بدل أرقام الخطوط.\nبتستخدم areas؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post386",
+    "tag": "#386_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 11 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post386.mp4",
+    "poster": "videos/post386.jpg",
+    "caption": "#386_tricky_job\nبتلف على المفاتيح عشان تجيب القيم؟\nJAVASCRIPT\nMDN بيشرح إن Object.entries بترجّع ليستة أزواج [مفتاح، قيمة] للمفاتيح الخاصة بالكائن بس (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries).\nالحل: Object.entries مع for..of بدل for..in.\nبتستخدم entries؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post387",
+    "tag": "#387_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 12 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post387.mp4",
+    "poster": "videos/post387.jpg",
+    "caption": "#387_tricky_job\nبتكتب نوع الدالة كل مرة؟\nDART\nتوثيق Dart بيقول إن typedef بتدي اسم لنوع دالة، فتقدر تستخدم الاسم بدل كتابة التوقيع كل مرة (dart.dev/language/typedefs).\nالحل: typedef للتواقيع المتكررة.\nبتستخدم typedef؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post388",
+    "tag": "#388_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 13 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post388.mp4",
+    "poster": "videos/post388.jpg",
+    "caption": "#388_tricky_job\nالديلوج مش بيرجّع اختيار المستخدم؟\nFLUTTER\nتوثيق Flutter بيقول إن showDialog بترجّع Future بالقيمة اللي بيقفل بيها الـ dialog، وnull لو المستخدم قفله من بره (api.flutter.dev/flutter/material/showDialog.html).\nالحل: await showDialog<bool> واستخدم Navigator.pop(context, true).\nبترجّع قيمة من الديلوج؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post389",
+    "tag": "#389_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 14 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post389.mp4",
+    "poster": "videos/post389.jpg",
+    "caption": "#389_tricky_job\nبتحسب الـ property كل مرة؟\nPYTHON\nتوثيق Python بيقول إن cached_property بتحسب القيمة أول مرة وبتخزنها في قاموس الكائن فبترجع نفس القيمة بعد كده (docs.python.org/3/library/functools.html#functools.cached_property).\nالحل: cached_property للحسابات الغالية اللي مبتتغيرش.\nبتستخدمها؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+  },
+  {
+    "id": "post390",
+    "tag": "#390_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 15 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post390.mp4",
+    "poster": "videos/post390.jpg",
+    "caption": "#390_tricky_job\nصفوف بتتعدل مرتين في نفس الوقت؟\nSQL\nتوثيق PostgreSQL بيقول إن FOR UPDATE بتقفل الصفوف المختارة لحد نهاية المعاملة، فأي معاملة تانية بتستنى (postgresql.org/docs/current/sql-select.html).\nالحل: SELECT ... FOR UPDATE حوالين القراءة والكتابة.\nبتستخدم FOR UPDATE؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post391",
+    "tag": "#391_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 16 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post391.mp4",
+    "poster": "videos/post391.jpg",
+    "caption": "#391_tricky_job\nالفرع فيه commits صغيرة كتير؟\nGIT\nتوثيق Git بيقول إن merge --squash بتاخد تغييرات الفرع وتحطها في الشغلة الحالية من غير ما تعمل commit دمج أو تسجّل الفرع كأب (git-scm.com/docs/git-merge).\nالحل: git merge --squash ثم commit واحد واضح.\nبتستخدم squash؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post392",
+    "tag": "#392_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 17 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post392.mp4",
+    "poster": "videos/post392.jpg",
+    "caption": "#392_tricky_job\nبتستثني عناصر بقواعد متكررة؟\nCSS\nMDN بيشرح إن :not() بتمثل العنصر اللي مش مطابق للمحدد اللي بين الأقواس، فبتستثنيه من القاعدة (developer.mozilla.org/en-US/docs/Web/CSS/:not).\nالحل: :not() بدل قاعدة استثناء منفصلة.\nبتستخدم :not؟\n#Neo #tricky_job #CSS #WebDev #CleanCode"
+  },
+  {
+    "id": "post393",
+    "tag": "#393_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 18 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post393.mp4",
+    "poster": "videos/post393.jpg",
+    "caption": "#393_tricky_job\nبتعمل replace في لوب عشان تغيّر الكل؟\nJAVASCRIPT\nMDN بيشرح إن replaceAll بتستبدل كل المطابقات للنص أو النمط، مش أول واحدة زي replace مع نص (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replaceAll).\nالحل: replaceAll بدل اللوب على replace.\nبتستخدم replaceAll؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post394",
+    "tag": "#394_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 19 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post394.mp4",
+    "poster": "videos/post394.jpg",
+    "caption": "#394_tricky_job\nالشرط بيفشل مع النص الفاضي؟\nBASIC PROGRAMMING\nMDN بيشرح إن القيم الفاضية زي '' و0 وnull وundefined بتتحسب false في الشرط، وباقي القيم true (developer.mozilla.org/en-US/docs/Glossary/Falsy).\nالحل: افحص القيمة اللي انت عايزها بالظبط بدل الاعتماد على truthiness.\nبتفحص إزاي؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
   }
 ];
