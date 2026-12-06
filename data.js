@@ -2782,5 +2782,131 @@ const POSTS = [
     "video": "videos/post310.mp4",
     "poster": "videos/post310.jpg",
     "caption": "#310_tricky_job\nعايز المستخدم يرتّب الليستة؟\nFLUTTER\nتوثيق Flutter بيقول إن ReorderableListView بتخلي العناصر تتسحب وتتنقل وبتنادي onReorder بالموقعين (api.flutter.dev/flutter/material/ReorderableListView-class.html).\nالحل: ReorderableListView.builder مع onReorder لتحديث الليستة.\nمحتاج ترتيب في تطبيقك؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post311",
+    "tag": "#311_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 27 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post311.mp4",
+    "poster": "videos/post311.jpg",
+    "caption": "#311_tricky_job\nOpacity حوالين كل حاجة؟\nFLUTTER\nتوثيق Flutter بيقول إن Opacity بتضيف طبقة وبتعيد رسم الابن، وإن AnimatedOpacity بتعمل الحركة على مدة بدل ما تتحسب في كل فريم (api.flutter.dev/flutter/widgets/Opacity-class.html).\nالحل: AnimatedOpacity للحركة، وColor.withOpacity للون بدل لف ويدجت.\nبتستخدم Opacity كتير؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post312",
+    "tag": "#312_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 28 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post312.mp4",
+    "poster": "videos/post312.jpg",
+    "caption": "#312_tricky_job\nبتفصص صفوف CSV بالفهرس؟\nPYTHON\nتوثيق Python بيقول إن DictReader بيقرا أول صف كأسماء أعمدة ويرجّع كل صف قاموس بالمفاتيح دي (docs.python.org/3/library/csv.html#csv.DictReader).\nالحل: csv.DictReader واقرا القيمة بالمفتاح.\nبتقرا CSV إزاي؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post313",
+    "tag": "#313_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 29 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post313.mp4",
+    "poster": "videos/post313.jpg",
+    "caption": "#313_tricky_job\nبيانات غلط داخلة الجدول؟\nSQL\nتوثيق PostgreSQL بيقول إن CHECK بتحدد شرط لازم يتحقق في كل صف جديد أو معدّل (postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-CHECK-CONSTRAINTS).\nالحل: CHECK على العمود بدل التحقق في التطبيق بس.\nعندك CHECK constraints؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post314",
+    "tag": "#314_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 30 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post314.mp4",
+    "poster": "videos/post314.jpg",
+    "caption": "#314_tricky_job\nالـ rebase اتلخبط ووقف؟\nGIT\nتوثيق Git بيقول إن --abort بتوقف العملية وترجّع الـ HEAD والبرانش لحالتهم قبل ما تبدأ (git-scm.com/docs/git-rebase).\nالحل: git rebase --abort ثم ابدأ من جديد بخطوات أصغر.\nحصلت معاك؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post315",
+    "tag": "#315_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 1 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post315.mp4",
+    "poster": "videos/post315.jpg",
+    "caption": "#315_tricky_job\nطبقة فوق زرار وبتاكل الضغطات؟\nCSS\nMDN بيشرح إن pointer-events: none بتخلي العنصر مش هدف لأحداث المؤشر فالأحداث بتوصل للي تحته (developer.mozilla.org/en-US/docs/Web/CSS/pointer-events).\nالحل: pointer-events: none على الطبقة الشفافة.\nوقعت في دي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post316",
+    "tag": "#316_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 2 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post316.mp4",
+    "poster": "videos/post316.jpg",
+    "caption": "#316_tricky_job\nالأرقام مش متنسّقة للمستخدم؟\nJAVASCRIPT\nMDN بيشرح إن Intl.NumberFormat بتنسّق الأرقام حسب اللغة، ومنها العملة والفواصل (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat).\nالحل: Intl.NumberFormat مع style وcurrency بدل جمع النص.\nبتنسّق الأرقام إزاي؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post317",
+    "tag": "#317_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 3 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post317.mp4",
+    "poster": "videos/post317.jpg",
+    "caption": "#317_tricky_job\nعايز نتيجة من الشيت السفلي؟\nFLUTTER\nتوثيق Flutter بيقول إن showModalBottomSheet بترجّع Future بالقيمة اللي اتبعتت مع pop (api.flutter.dev/flutter/material/showModalBottomSheet.html).\nالحل: await showModalBottomSheet مع pop(context, value).\nبتستخدمها؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post318",
+    "tag": "#318_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 4 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post318.mp4",
+    "poster": "videos/post318.jpg",
+    "caption": "#318_tricky_job\nبتستخدم assert للتحقق من المدخلات؟\nPYTHON\nتوثيق Python بيقول إن assert بتتشال لما الكود يتشغّل بـ -O، فمش بديل عن التحقق الحقيقي (docs.python.org/3/reference/simple_stmts.html#the-assert-statement).\nالحل: raise ValueError للتحقق، وassert للتأكيدات الداخلية بس.\nبتستخدم assert فين؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post319",
+    "tag": "#319_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الثلاثاء 5 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post319.mp4",
+    "poster": "videos/post319.jpg",
+    "caption": "#319_tricky_job\nالمتغير بيبدأ بقيمة مش متوقعة؟\nBASIC PROGRAMMING\nتوثيق Python بيقول إن الاسم لازم يتربط بقيمة قبل ما تقراه، وإلا بيطلع NameError (docs.python.org/3/tutorial/introduction.html#first-steps-towards-programming).\nالحل: هيّئ المتغير بقيمة البداية قبل اللوب.\nحصلت معاك؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post320",
+    "tag": "#320_tricky_job",
+    "topic": "DART",
+    "date": "الأربعاء 6 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post320.mp4",
+    "poster": "videos/post320.jpg",
+    "caption": "#320_tricky_job\nالـ enum محتاج بيانات معاه؟\nDART\nتوثيق Dart بيقول إن الـ enum بتقبل حقول وكونستراكتور فكل قيمة بتحمل بياناتها (dart.dev/language/enum).\nالحل: enum بحقول وconst constructor بدل switch لكل مكان.\nبتستخدم enhanced enums؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post321",
+    "tag": "#321_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 7 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post321.mp4",
+    "poster": "videos/post321.jpg",
+    "caption": "#321_tricky_job\nالتقرير ناقص الأيام الفاضية؟\nSQL\nتوثيق PostgreSQL بيقول إن generate_series بتولّد صفوف من بداية لنهاية بخطوة، وتقدر تعمل LEFT JOIN عليها (postgresql.org/docs/current/functions-srf.html).\nالحل: generate_series للأيام مع LEFT JOIN على الجدول.\nبتعمل تقارير زمنية؟\n#Neo #tricky_job #SQL #PostgreSQL #DataEngineering"
+  },
+  {
+    "id": "post322",
+    "tag": "#322_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 8 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post322.mp4",
+    "poster": "videos/post322.jpg",
+    "caption": "#322_tricky_job\nبتكرر نفس القاعدة لكل عنصر؟\nCSS\nMDN بيشرح إن :is() بتاخد ليستة محدِدات وتطابق أي واحد فيهم (developer.mozilla.org/en-US/docs/Web/CSS/:is).\nالحل: :is(h1, h2, h3) بدل تكرار نفس القاعدة.\nبتستخدم :is؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post323",
+    "tag": "#323_tricky_job",
+    "topic": "GIT",
+    "date": "السبت 9 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post323.mp4",
+    "poster": "videos/post323.jpg",
+    "caption": "#323_tricky_job\nالـ blame بيحسبك على المسافات؟\nGIT\nتوثيق Git بيقول إن -w بتتجاهل تغييرات المسافات في blame فالسطر بيرجع لصاحبه الحقيقي (git-scm.com/docs/git-blame).\nالحل: git blame -w بدل blame العادي بعد أي reformat.\nبتستخدم -w؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post324",
+    "tag": "#324_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 10 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post324.mp4",
+    "poster": "videos/post324.jpg",
+    "caption": "#324_tricky_job\nقارئ الشاشة مش شايف الزرار؟\nFLUTTER\nتوثيق Flutter بيقول إن Semantics بتوصف معنى الويدجت لقارئات الشاشة، ومنها label والدور (api.flutter.dev/flutter/widgets/Semantics-class.html).\nالحل: Semantics(label: ..., button: true) حوالين العناصر المخصصة.\nبتحسب accessibility؟\n#Neo #tricky_job #Flutter #Accessibility #UI"
   }
 ];
