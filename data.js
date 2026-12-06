@@ -2530,5 +2530,131 @@ const POSTS = [
     "video": "videos/post282.mp4",
     "poster": "videos/post282.jpg",
     "caption": "#282_tricky_job\nعايز فاصل بين عناصر الليستة؟\nFLUTTER\nتوثيق Flutter بيقول إن ListView.separated بتبني فاصل بين كل عنصرين من غير ما تضيفه جوه العنصر (api.flutter.dev/flutter/widgets/ListView/ListView.separated.html).\nالحل: ListView.separated مع separatorBuilder بدل الفاصل جوه العنصر.\nبتستخدم separated؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post283",
+    "tag": "#283_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 30 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post283.mp4",
+    "poster": "videos/post283.jpg",
+    "caption": "#283_tricky_job\nبتلف الشاشات بكود متكرر؟\nFLUTTER\nتوثيق Flutter بيقول إن routes في MaterialApp بتربط اسم بالشاشة، وpushNamed بتفتح الشاشة بالاسم (api.flutter.dev/flutter/widgets/Navigator/pushNamed.html).\nالحل: عرّف routes في MaterialApp واستخدم pushNamed بالاسم.\nبتستخدم routes؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post284",
+    "tag": "#284_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 31 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post284.mp4",
+    "poster": "videos/post284.jpg",
+    "caption": "#284_tricky_job\nبتسجّل بـ print وخلاص؟\nPYTHON\nتوثيق Python بيقول إن logging بيصنّف الرسالة (debug/info/warning) وبيوجّهها لمعالجات تحدد الشكل والمكان (docs.python.org/3/howto/logging.html).\nالحل: logging.info/debug/warning بدل print، وbasicConfig مرة واحدة في البداية.\nبتستخدم logging؟\n#Neo #tricky_job #Python #Debugging #CleanCode"
+  },
+  {
+    "id": "post285",
+    "tag": "#285_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 1 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post285.mp4",
+    "poster": "videos/post285.jpg",
+    "caption": "#285_tricky_job\nبتلف على شجرة أقسام؟\nSQL\nتوثيق PostgreSQL بيقول إن WITH RECURSIVE بتكرر الاستعلام على نتيجته لحد ما مفيش صفوف جديدة (postgresql.org/docs/current/queries-with.html#QUERIES-WITH-RECURSIVE).\nالحل: WITH RECURSIVE مع UNION ALL تربط الابن بالأب.\nعندك جداول شجرية؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post286",
+    "tag": "#286_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 2 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post286.mp4",
+    "poster": "videos/post286.jpg",
+    "caption": "#286_tricky_job\nالتاريخ ضاع بعد الـ merge؟\nGIT\nتوثيق Git بيقول إن --no-ff بتعمل merge commit دايماً حتى لو كان ممكن fast-forward (git-scm.com/docs/git-merge).\nالحل: git merge --no-ff للبرانشات اللي عايز أثرها يبان.\nبتستخدم --no-ff؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post287",
+    "tag": "#287_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 3 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post287.mp4",
+    "poster": "videos/post287.jpg",
+    "caption": "#287_tricky_job\nالكارت بيتغير حسب الشاشة مش حسب مكانه؟\nCSS\nMDN بيشرح إن @container بتطبّق الستايل حسب عرض الحاوية المحددة بـ container-type مش عرض الشاشة (developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries).\nالحل: container-type على الأب و@container على الابن.\nجربت container queries؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post288",
+    "tag": "#288_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 4 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post288.mp4",
+    "poster": "videos/post288.jpg",
+    "caption": "#288_tricky_job\nآخر عنصر بتجيبه إزاي؟\nJAVASCRIPT\nMDN بيشرح إن at بتاخد فهرس سالب وتحسبه من آخر المصفوفة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/at).\nالحل: arr.at(-1) بدل arr[arr.length - 1].\nبتستخدم at؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post289",
+    "tag": "#289_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 5 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post289.mp4",
+    "poster": "videos/post289.jpg",
+    "caption": "#289_tricky_job\nبتعمل شاشات بتتزحلق؟\nFLUTTER\nتوثيق Flutter بيقول إن PageView بتبني صفحات بتتزحلق واحدة واحدة وبتقول أي صفحة ظاهرة (api.flutter.dev/flutter/widgets/PageView-class.html).\nالحل: PageView مع onPageChanged للمؤشر.\nبتستخدم PageView؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post290",
+    "tag": "#290_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 6 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post290.mp4",
+    "poster": "videos/post290.jpg",
+    "caption": "#290_tricky_job\nبتحسب نفس التعبير مرتين؟\nPYTHON\nتوثيق Python بيقول إن := بتسند القيمة لجزء من تعبير وترجّعها في نفس الوقت (docs.python.org/3/reference/expressions.html#assignment-expressions).\nالحل: استخدم (n := expr) في الشرط واستعمل n بعده.\nبتستخدم الـ walrus؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post291",
+    "tag": "#291_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الثلاثاء 7 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post291.mp4",
+    "poster": "videos/post291.jpg",
+    "caption": "#291_tricky_job\nالمتغير اللي جوه بيخفي اللي بره؟\nBASIC PROGRAMMING\nتوثيق Python بيقول إن الإسناد جوه دالة بيربط الاسم في نطاق الدالة، فالاسم بره بيفضل زي ما هو (docs.python.org/3/reference/executionmodel.html#binding-of-names).\nالحل: مرر القيمة وارجّعها، أو استخدم global لو فعلاً محتاج.\nوقعت في دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post292",
+    "tag": "#292_tricky_job",
+    "topic": "DART",
+    "date": "الأربعاء 8 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post292.mp4",
+    "poster": "videos/post292.jpg",
+    "caption": "#292_tricky_job\nالـ switch مش بيغطي كل الحالات؟\nDART\nتوثيق Dart بيقول إن sealed بتقفل الوراثة على المكتبة نفسها، فالـ switch بيبقى شامل بدون default (dart.dev/language/class-modifiers#sealed).\nالحل: sealed class للنتائج وswitch شامل بدون default.\nبتستخدم sealed؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post293",
+    "tag": "#293_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 9 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post293.mp4",
+    "poster": "videos/post293.jpg",
+    "caption": "#293_tricky_job\nمسحت أب وفضلت صفوف يتيمة؟\nSQL\nتوثيق PostgreSQL بيقول إن ON DELETE CASCADE بتمسح الصفوف اللي بتشاور على الصف الممسوح (postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-FK).\nالحل: عرّف ON DELETE CASCADE على المفتاح الأجنبي، أو امسح الأبناء الأول.\nبتستخدم CASCADE؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post294",
+    "tag": "#294_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 10 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post294.mp4",
+    "poster": "videos/post294.jpg",
+    "caption": "#294_tricky_job\nالعنوان بينزل بكلمة لوحدها؟\nCSS\nMDN بيشرح إن text-wrap: balance بتوزّع النص على الأسطر بالتساوي بدل ما تسيب كلمة لوحدها (developer.mozilla.org/en-US/docs/Web/CSS/text-wrap).\nالحل: text-wrap: balance على العنوان.\nلاحظت الفرق؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post295",
+    "tag": "#295_tricky_job",
+    "topic": "GIT",
+    "date": "السبت 11 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post295.mp4",
+    "poster": "videos/post295.jpg",
+    "caption": "#295_tricky_job\nبترجع نسخة ملف من commit قديم؟\nGIT\nتوثيق Git بيقول إن restore --source بتاخد محتوى الملف من الـ commit المحدد وتسيب الـ HEAD زي ما هو (git-scm.com/docs/git-restore).\nالحل: git restore --source=<sha> -- path/to/file.\nجربتها؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post296",
+    "tag": "#296_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 12 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post296.mp4",
+    "poster": "videos/post296.jpg",
+    "caption": "#296_tricky_job\nالمحتوى بيمتد لعرض الشاشة كلها؟\nFLUTTER\nتوثيق Flutter بيقول إن ConstrainedBox بتضيف قيود على أبعاد الابن، ومنها maxWidth (api.flutter.dev/flutter/widgets/ConstrainedBox-class.html).\nالحل: Center مع ConstrainedBox(maxWidth: 600) حوالين المحتوى.\nبتحدد عرض المحتوى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   }
 ];
