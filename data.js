@@ -3160,5 +3160,131 @@ const POSTS = [
     "video": "videos/post352.mp4",
     "poster": "videos/post352.jpg",
     "caption": "#352_tricky_job\nبتعمل أنيميشن يدوي لتغيير حجم؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedContainer بتحرّك القيم اللي بتتغير (الحجم واللون والحواف) على المدة المحددة من غير controller (api.flutter.dev/flutter/widgets/AnimatedContainer-class.html).\nالحل: AnimatedContainer بدل Container لما القيمة بتتغير.\nبتستخدم implicit animations؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post353",
+    "tag": "#353_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 8 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post353.mp4",
+    "poster": "videos/post353.jpg",
+    "caption": "#353_tricky_job\nالانتقال بين الشاشات فجائي؟\nFLUTTER\nتوثيق Flutter بيقول إن Hero بتعمل حركة للعنصر بين صفحتين لما الاتنين يكون ليهم نفس الـ tag (api.flutter.dev/flutter/widgets/Hero-class.html).\nالحل: Hero بنفس الـ tag في الصفحتين.\nبتستخدم Hero؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post354",
+    "tag": "#354_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 9 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post354.mp4",
+    "poster": "videos/post354.jpg",
+    "caption": "#354_tricky_job\nبتضّم ليستتين بطولين مختلفين؟\nPYTHON\nتوثيق Python بيقول إن zip بـ strict=True بترمي ValueError لو المتتاليات مش بنفس الطول (docs.python.org/3/library/functions.html#zip).\nالحل: zip(..., strict=True) لما الطولين لازم يتساووا.\nبتستخدم strict؟\n#Neo #tricky_job #Python #LearnPython #Debugging"
+  },
+  {
+    "id": "post355",
+    "tag": "#355_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 10 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post355.mp4",
+    "poster": "videos/post355.jpg",
+    "caption": "#355_tricky_job\nالمبلغ بيطلع كسور غريبة؟\nSQL\nتوثيق PostgreSQL بيقول إن numeric بتخزن القيم العشرية بدقة تامة، وreal وdouble precision بيخزنوا تقريب (postgresql.org/docs/current/datatype-numeric.html).\nالحل: numeric للفلوس، وfloat للقياسات التقريبية بس.\nبتخزن الفلوس إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post356",
+    "tag": "#356_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 11 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post356.mp4",
+    "poster": "videos/post356.jpg",
+    "caption": "#356_tricky_job\nبترجع لإصدار قديم ومش لاقيه؟\nGIT\nتوثيق Git بيقول إن git tag -a بيعمل tag معنون فيه رسالة وبيثبّت على commit معيّن وبيفضل ثابت (git-scm.com/docs/git-tag).\nالحل: git tag -a vX.Y -m '...' مع push للـ tag.\nبتعمل tags؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post357",
+    "tag": "#357_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 12 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post357.mp4",
+    "poster": "videos/post357.jpg",
+    "caption": "#357_tricky_job\nالصورة متمططة في الكارت؟\nCSS\nMDN بيشرح إن object-fit بتحدد إزاي محتوى العنصر يتملا الصندوق من غير ما تتغيّر نسبته، زي cover وcontain (developer.mozilla.org/en-US/docs/Web/CSS/object-fit).\nالحل: object-fit: cover مع ارتفاع ثابت للصندوق.\nبتستخدم object-fit؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post358",
+    "tag": "#358_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 13 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post358.mp4",
+    "poster": "videos/post358.jpg",
+    "caption": "#358_tricky_job\nبتعمل map وبعدها flat؟\nJAVASCRIPT\nMDN بيشرح إن flatMap بتعمل map لكل عنصر وبتفكّ النتيجة مستوى واحد في نفس الخطوة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap).\nالحل: flatMap بدل map ثم flat.\nبتستخدم flatMap؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post359",
+    "tag": "#359_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 14 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post359.mp4",
+    "poster": "videos/post359.jpg",
+    "caption": "#359_tricky_job\nبتحسب القيمة في constructor وخلاص؟\nDART\nتوثيق Dart بيقول إن late final بتأجّل التهيئة لأول قراءة، والقيمة بتتحسب مرة واحدة بس (dart.dev/language/variables).\nالحل: late final للحقول الغالية اللي مش بتتقرا دايماً.\nبتستخدم late؟\n#Neo #tricky_job #Dart #Flutter #Performance"
+  },
+  {
+    "id": "post360",
+    "tag": "#360_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 15 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post360.mp4",
+    "poster": "videos/post360.jpg",
+    "caption": "#360_tricky_job\nعايز المستخدم يحدّث بالسحب؟\nFLUTTER\nتوثيق Flutter بيقول إن RefreshIndicator بتعمل سحب للتحديث وبتنادي onRefresh، والسبينر بيفضل لحد ما الـ Future يخلص (api.flutter.dev/flutter/material/RefreshIndicator-class.html).\nالحل: RefreshIndicator حوالين الليستة وonRefresh بيرجّع Future.\nبتعمل pull to refresh؟\n#Neo #tricky_job #Flutter #FlutterDev #MobileDev"
+  },
+  {
+    "id": "post361",
+    "tag": "#361_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 16 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post361.mp4",
+    "poster": "videos/post361.jpg",
+    "caption": "#361_tricky_job\nبتشيل البداية بـ replace؟\nPYTHON\nتوثيق Python بيقول إن removeprefix بتشيل البادئة من أول النص بس، ولو مش موجودة بترجّع النص زي ما هو (docs.python.org/3/library/stdtypes.html#str.removeprefix).\nالحل: removeprefix وremovesuffix بدل replace للبادئة.\nكنت بتستخدم replace؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post362",
+    "tag": "#362_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 17 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post362.mp4",
+    "poster": "videos/post362.jpg",
+    "caption": "#362_tricky_job\nالصفحة التانية بتكرر صفوف؟\nSQL\nتوثيق PostgreSQL بيقول إن LIMIT مع OFFSET لازم يقرا الصفوف اللي اتخطّيتها، والترقيم بالـ keyset بيكمّل من قيمة آخر صف (postgresql.org/docs/current/queries-limit.html).\nالحل: WHERE created_at < آخر قيمة بدل OFFSET.\nبتعمل ترقيم إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post363",
+    "tag": "#363_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 18 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post363.mp4",
+    "poster": "videos/post363.jpg",
+    "caption": "#363_tricky_job\nملفات مش عارف جت منين؟\nGIT\nتوثيق Git بيقول إن git clean بيشيل الملفات غير المتتبعة، و-n بيعرض اللي هيتشال من غير ما يمسح (git-scm.com/docs/git-clean).\nالحل: git clean -nd قبل git clean -fd.\nبتستخدم clean؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post364",
+    "tag": "#364_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 19 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post364.mp4",
+    "poster": "videos/post364.jpg",
+    "caption": "#364_tricky_job\nبتكتب top وright وbottom وleft؟\nCSS\nMDN بيشرح إن inset هي اختصار لـ top وright وbottom وleft بنفس ترتيب قيم الحشو (developer.mozilla.org/en-US/docs/Web/CSS/inset).\nالحل: inset: 0 بدل الأربعة مع بعض.\nبتستخدم inset؟\n#Neo #tricky_job #CSS #WebDev #CleanCode"
+  },
+  {
+    "id": "post365",
+    "tag": "#365_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 20 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post365.mp4",
+    "poster": "videos/post365.jpg",
+    "caption": "#365_tricky_job\nالنسخة بتتغير مع الأصل؟\nJAVASCRIPT\nMDN بيشرح إن structuredClone بتعمل نسخة عميقة من الكائن، فالمراجع الجوه بتتنسخ مش بتتشارك (developer.mozilla.org/en-US/docs/Web/API/structuredClone).\nالحل: structuredClone بدل spread للكائنات المتداخلة.\nبتنسخ الحالة إزاي؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post366",
+    "tag": "#366_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 21 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post366.mp4",
+    "poster": "videos/post366.jpg",
+    "caption": "#366_tricky_job\nبتشيل من الليستة وانت بتلف عليها؟\nBASIC PROGRAMMING\nMDN بيشرح إن splice بتغيّر المصفوفة نفسها، فلو بتلف عليها في نفس الوقت العناصر بتتزحلق وبتتخطى (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice).\nالحل: filter لبناء ليستة جديدة بدل التعديل أثناء اللف.\nبتحصل معاك؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
   }
 ];
