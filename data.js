@@ -2278,5 +2278,131 @@ const POSTS = [
     "video": "videos/post254.mp4",
     "poster": "videos/post254.jpg",
     "caption": "#254_tricky_job\nبتكتب if/else طويل لتحويل قيمة؟\nDART | مستوى: متوسط\nسلسلة if على نفس المتغير بتطول والحالة الافتراضية سهل تتنسى. توثيق Dart بيقول إن switch expression بترجّع قيمة وبتستخدم _ كحالة افتراضية (dart.dev/language/branches#switch-expressions).\nالحل: switch expression مع _ للحالة الافتراضية.\nبتستخدم switch expressions؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post255",
+    "tag": "#255_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 2 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post255.mp4",
+    "poster": "videos/post255.jpg",
+    "caption": "#255_tricky_job\nالسكرول بينط بدل ما ينزل بنعومة؟\nFLUTTER | مستوى: متوسط\njumpTo بتغيّر الموضع في فريم واحد من غير أي حركة. توثيق Flutter بيقول إن animateTo بتحرّك الموضع بحركة على مدة ومنحنى (api.flutter.dev/flutter/widgets/ScrollController/animateTo.html).\nالحل: animateTo مع duration وcurve بدل jumpTo.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post256",
+    "tag": "#256_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 3 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post256.mp4",
+    "poster": "videos/post256.jpg",
+    "caption": "#256_tricky_job\nبتعمل if key in dict كل مرة؟\nPYTHON | مستوى: مبتدئ\nتوثيق Python بيقول إن defaultdict بينادي الدالة الممررة لما المفتاح مش موجود بدل ما يرمي KeyError (docs.python.org/3/library/collections.html#collections.defaultdict).\nالحل: defaultdict(list) بدل الفحص اليدوي قبل كل استخدام.\nبتستخدم defaultdict؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post257",
+    "tag": "#257_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 4 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post257.mp4",
+    "poster": "videos/post257.jpg",
+    "caption": "#257_tricky_job\nعايز أحدث صف لكل مستخدم؟\nSQL | مستوى: متوسط\nتوثيق PostgreSQL بيقول إن DISTINCT ON بترجّع أول صف لكل مجموعة حسب ترتيب ORDER BY (postgresql.org/docs/current/sql-select.html#SQL-DISTINCT).\nالحل: DISTINCT ON (user_id) مع ORDER BY user_id, created_at DESC.\nبتستخدم DISTINCT ON؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post258",
+    "tag": "#258_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 5 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post258.mp4",
+    "poster": "videos/post258.jpg",
+    "caption": "#258_tricky_job\nبتعمل clone تاني عشان تشتغل على برانش؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن worktree بتربط شجرة عمل إضافية بنفس المستودع (git-scm.com/docs/git-worktree).\nالحل: git worktree add ../fix fix-branch بدل clone تاني.\nهتجرب worktree؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post259",
+    "tag": "#259_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 6 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post259.mp4",
+    "poster": "videos/post259.jpg",
+    "caption": "#259_tricky_job\nالخط صغير على الموبايل وكبير على الديسكتوب؟\nCSS | مستوى: مبتدئ\nMDN بيشرح إن clamp() بتاخد حد أدنى وقيمة مرنة وحد أقصى وترجّع القيمة المرنة بينهم (developer.mozilla.org/en-US/docs/Web/CSS/clamp).\nالحل: font-size: clamp(1.5rem, 4vw, 3rem) بدل مقاس ثابت.\nبتستخدم clamp؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post260",
+    "tag": "#260_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 7 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post260.mp4",
+    "poster": "videos/post260.jpg",
+    "caption": "#260_tricky_job\nبتجمّع مجموع بمتغير بره اللوب؟\nJAVASCRIPT | مستوى: مبتدئ\nMDN بيشرح إن reduce بتنادي دالة على كل عنصر ومعاها القيمة المتراكمة وترجّع قيمة واحدة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce).\nالحل: reduce مع قيمة ابتدائية 0 بدل متغير خارجي.\nبتستخدم reduce؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post261",
+    "tag": "#261_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 8 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post261.mp4",
+    "poster": "videos/post261.jpg",
+    "caption": "#261_tricky_job\nالحالة بتضيع لما تتنقل بين التابات؟\nFLUTTER | مستوى: متوسط\nتوثيق Flutter بيقول إن AutomaticKeepAliveClientMixin بتخلي العنصر يفضل حي جوه الـ lazy list (api.flutter.dev/flutter/widgets/AutomaticKeepAliveClientMixin-mixin.html).\nالحل: امزج الـ mixin في الـ State وخلي wantKeepAlive ترجّع true.\nبتستخدم التابات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev\nPart 2 (#262-#268) is in the next message. When all 14 are live, verify the page renders and report the new total count and the highest number on the shelf."
+  },
+  {
+    "id": "post262",
+    "tag": "#262_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 9 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post262.mp4",
+    "poster": "videos/post262.jpg",
+    "caption": "#262_tricky_job\nبتكتب دالة لكل عدد وسائط؟\nPYTHON | مستوى: متوسط\nتوثيق Python بيقول إن *args بتلمّ الوسائط الموضعية الزيادة في tuple و**kwargs بتلمّ المسمّاة في dict (docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists).\nالحل: *args و**kwargs في التوقيع بدل باراميتر لكل حالة.\nبتستخدمهم؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+  },
+  {
+    "id": "post263",
+    "tag": "#263_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الثلاثاء 10 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post263.mp4",
+    "poster": "videos/post263.jpg",
+    "caption": "#263_tricky_job\nالدالة بتستدعي نفسها ومش بتوقف؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالنداء من غير شرط توقف بيفضل ينزل لحد ما الذاكرة تخلص. توثيق Python بيقول إن RecursionError بترفع لما الحد الأقصى لعمق النداءات يتعدى (docs.python.org/3/library/exceptions.html#RecursionError).\nالحل: حالة توقف قبل النداء المتكرر.\nبتكتب recursion كتير؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post264",
+    "tag": "#264_tricky_job",
+    "topic": "DART",
+    "date": "الأربعاء 11 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post264.mp4",
+    "poster": "videos/post264.jpg",
+    "caption": "#264_tricky_job\nبتحسب الليستة كذا مرة؟\nDART | مستوى: متوسط\nتوثيق Dart بيقول إن map وwhere بترجّع Iterable بيتحسب عند الطلب، وtoList بتنفّذه مرة واحدة (api.dart.dev/stable/dart-core/Iterable/map.html).\nالحل: toList() بعد map أو where لو هتستخدم النتيجة أكتر من مرة.\nلاحظت الفرق ده؟\n#Neo #tricky_job #Dart #Flutter #Performance"
+  },
+  {
+    "id": "post265",
+    "tag": "#265_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 12 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post265.mp4",
+    "poster": "videos/post265.jpg",
+    "caption": "#265_tricky_job\nعايز تجمع أسماء في سطر واحد؟\nSQL | مستوى: مبتدئ\nتوثيق PostgreSQL بيقول إن string_agg بتجمع القيم النصية في المجموعة بفاصل بينهم (postgresql.org/docs/current/functions-aggregate.html).\nالحل: string_agg(name, ', ') مع GROUP BY dept.\nبتستخدمها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post266",
+    "tag": "#266_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 13 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post266.mp4",
+    "poster": "videos/post266.jpg",
+    "caption": "#266_tricky_job\nالفورم مش بيبان إنه شغال؟\nCSS | مستوى: متوسط\nMDN بيشرح إن :focus-within بتطابق العنصر لو هو أو أي عنصر جواه واخد focus (developer.mozilla.org/en-US/docs/Web/CSS/:focus-within).\nالحل: :focus-within على الأب بدل تتبع الـ focus بالجافاسكربت.\nبتستخدم :focus-within؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post267",
+    "tag": "#267_tricky_job",
+    "topic": "GIT",
+    "date": "السبت 14 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post267.mp4",
+    "poster": "videos/post267.jpg",
+    "caption": "#267_tricky_job\nنسيت تعديل في commit قديم؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن --fixup بيعمل commit عنوانه fixup! للـ commit المطلوب، و--autosquash بيرتّبه في المكان الصح (git-scm.com/docs/git-commit).\nالحل: git commit --fixup=<sha> ثم rebase -i --autosquash.\nبتنضف الـ commits؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post268",
+    "tag": "#268_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 15 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post268.mp4",
+    "poster": "videos/post268.jpg",
+    "caption": "#268_tricky_job\nالتاب بينط لحقل غلط؟\nFLUTTER | مستوى: مبتدئ\nتوثيق Flutter بيقول إن textInputAction بتحدد زر الإجراء في الكيبورد، وnext بتنقل للحقل اللي بعده (api.flutter.dev/flutter/services/TextInputAction.html).\nالحل: textInputAction: TextInputAction.next مع FocusScope.of(context).nextFocus().\nبتحدد زر الكيبورد؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
   }
 ];
