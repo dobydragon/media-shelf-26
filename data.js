@@ -2340,7 +2340,7 @@ const POSTS = [
     "date": "الأحد 8 أغسطس · 12:00 ظهرًا",
     "video": "videos/post261.mp4",
     "poster": "videos/post261.jpg",
-    "caption": "#261_tricky_job\nالحالة بتضيع لما تتنقل بين التابات؟\nFLUTTER | مستوى: متوسط\nتوثيق Flutter بيقول إن AutomaticKeepAliveClientMixin بتخلي العنصر يفضل حي جوه الـ lazy list (api.flutter.dev/flutter/widgets/AutomaticKeepAliveClientMixin-mixin.html).\nالحل: امزج الـ mixin في الـ State وخلي wantKeepAlive ترجّع true.\nبتستخدم التابات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev\nPart 2 (#262-#268) is in the next message. When all 14 are live, verify the page renders and report the new total count and the highest number on the shelf."
+    "caption": "#261_tricky_job\nالحالة بتضيع لما تتنقل بين التابات؟\nFLUTTER | مستوى: متوسط\nتوثيق Flutter بيقول إن AutomaticKeepAliveClientMixin بتخلي العنصر يفضل حي جوه الـ lazy list (api.flutter.dev/flutter/widgets/AutomaticKeepAliveClientMixin-mixin.html).\nالحل: امزج الـ mixin في الـ State وخلي wantKeepAlive ترجّع true.\nبتستخدم التابات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post262",
