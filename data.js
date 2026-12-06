@@ -2656,5 +2656,131 @@ const POSTS = [
     "video": "videos/post296.mp4",
     "poster": "videos/post296.jpg",
     "caption": "#296_tricky_job\nالمحتوى بيمتد لعرض الشاشة كلها؟\nFLUTTER\nتوثيق Flutter بيقول إن ConstrainedBox بتضيف قيود على أبعاد الابن، ومنها maxWidth (api.flutter.dev/flutter/widgets/ConstrainedBox-class.html).\nالحل: Center مع ConstrainedBox(maxWidth: 600) حوالين المحتوى.\nبتحدد عرض المحتوى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post297",
+    "tag": "#297_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 13 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post297.mp4",
+    "poster": "videos/post297.jpg",
+    "caption": "#297_tricky_job\nبيانات بتتغير باستمرار؟\nFLUTTER\nتوثيق Flutter بيقول إن StreamBuilder بتبني نفسها مع كل قيمة جديدة من الـ stream وبتبني حسب حالة الاتصال (api.flutter.dev/flutter/widgets/StreamBuilder-class.html).\nالحل: StreamBuilder بدل اشتراك يدوي وsetState لكل قيمة.\nبتستخدم StreamBuilder؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+  },
+  {
+    "id": "post298",
+    "tag": "#298_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 14 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post298.mp4",
+    "poster": "videos/post298.jpg",
+    "caption": "#298_tricky_job\nبتكتب __init__ لكل كلاس؟\nPYTHON\nتوثيق Python بيقول إن @dataclass بتولّد __init__ و__repr__ و__eq__ من تعريف الحقول (docs.python.org/3/library/dataclasses.html).\nالحل: @dataclass على الكلاس وحقول بأنواعها.\nبتستخدم dataclasses؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post299",
+    "tag": "#299_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 15 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post299.mp4",
+    "poster": "videos/post299.jpg",
+    "caption": "#299_tricky_job\nالفهرس بيبطّأ الكتابة؟\nSQL\nتوثيق PostgreSQL بيقول إن الفهرس الجزئي بيتبني على الصفوف اللي تحقق شرط WHERE بس (postgresql.org/docs/current/indexes-partial.html).\nالحل: CREATE INDEX مع WHERE الشرط اللي بتستعلم بيه.\nبتستخدم partial indexes؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post300",
+    "tag": "#300_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 16 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post300.mp4",
+    "poster": "videos/post300.jpg",
+    "caption": "#300_tricky_job\nالملف اتغيّر اسمه والسجل اتقطع؟\nGIT\nتوثيق Git بيقول إن --follow بيكمّل تتبّع تاريخ ملف واحد عبر تغيير الاسم (git-scm.com/docs/git-log).\nالحل: git log --follow -- path/to/file.\nجربت --follow؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post301",
+    "tag": "#301_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 17 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post301.mp4",
+    "poster": "videos/post301.jpg",
+    "caption": "#301_tricky_job\nالحركة مش بتشتغل زي ما تتوقع؟\nCSS\nMDN بيشرح إن transition بتحرّك الخاصية لما قيمتها تتغير بين حالتين، والـ @keyframes للحركات اللي بتشتغل لوحدها (developer.mozilla.org/en-US/docs/Web/CSS/transition).\nالحل: transition لتغيير حالة زي hover، و@keyframes للحركة المستقلة.\nبتفرّق بينهم؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post302",
+    "tag": "#302_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 18 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post302.mp4",
+    "poster": "videos/post302.jpg",
+    "caption": "#302_tricky_job\nطلب واحد فشل وقف كل حاجة؟\nJAVASCRIPT\nMDN بيشرح إن allSettled بتستنى كل الـ promises وتحرج حالة كل واحد بدل ما ترمي عند أول فشل (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled).\nالحل: Promise.allSettled لو محتاج نتيجة كل طلب، وall لو الكل لازم ينجح.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #JavaScript #AsyncJS #WebDev"
+  },
+  {
+    "id": "post303",
+    "tag": "#303_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 19 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post303.mp4",
+    "poster": "videos/post303.jpg",
+    "caption": "#303_tricky_job\nالصورة بتظهر فجأة؟\nFLUTTER\nتوثيق Flutter بيقول إن loadingBuilder بتتبني مع تقدم التحميل وتقدر ترجّع مؤشر لحد ما الصورة تجهز (api.flutter.dev/flutter/widgets/Image/loadingBuilder.html).\nالحل: loadingBuilder مع مؤشر، وerrorBuilder للحالة التانية.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+  },
+  {
+    "id": "post304",
+    "tag": "#304_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 20 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post304.mp4",
+    "poster": "videos/post304.jpg",
+    "caption": "#304_tricky_job\nبتدمج dict بـ update؟\nPYTHON\nتوثيق Python بيقول إن | بين قواميس بترجّع قاموس جديد، والقيمة من اليمين بتغلب (docs.python.org/3/library/stdtypes.html#dict).\nالحل: merged = a | b بدل تعديل a بـ update.\nبتستخدم |؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post305",
+    "tag": "#305_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الثلاثاء 21 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post305.mp4",
+    "poster": "videos/post305.jpg",
+    "caption": "#305_tricky_job\nبتعدّل النص وما بيتغيرش؟\nBASIC PROGRAMMING\nتوثيق Python بيقول إن النصوص غير قابلة للتعديل، فأي عملية بترجّع نص جديد (docs.python.org/3/library/stdtypes.html#textseq).\nالحل: ابني نص جديد من الأجزاء بدل تعديل الحرف في مكانه.\nوقعت في دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+  },
+  {
+    "id": "post306",
+    "tag": "#306_tricky_job",
+    "topic": "DART",
+    "date": "الأربعاء 22 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post306.mp4",
+    "poster": "videos/post306.jpg",
+    "caption": "#306_tricky_job\nبتجمع نصوص بـ + في لوب؟\nDART\nتوثيق Dart بيقول إن StringBuffer بتجمع النصوص بكفاءة وتطلّعها بـ toString في الآخر (api.dart.dev/stable/dart-core/StringBuffer-class.html).\nالحل: StringBuffer مع write بدل += في اللوب.\nبتستخدم StringBuffer؟\n#Neo #tricky_job #Dart #Flutter #Performance"
+  },
+  {
+    "id": "post307",
+    "tag": "#307_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 23 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post307.mp4",
+    "poster": "videos/post307.jpg",
+    "caption": "#307_tricky_job\nعايز استعلام فرعي لكل صف؟\nSQL\nتوثيق PostgreSQL بيقول إن LATERAL بتسمح للاستعلام الفرعي يستخدم أعمدة الصفوف اللي قبله في FROM (postgresql.org/docs/current/queries-table-expressions.html#QUERIES-LATERAL).\nالحل: JOIN LATERAL (...) ON true مع شرط بيربط بصف الأب.\nجربت LATERAL؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post308",
+    "tag": "#308_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 24 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post308.mp4",
+    "poster": "videos/post308.jpg",
+    "caption": "#308_tricky_job\nبتكتب بديل لكل خاصية جديدة؟\nCSS\nMDN بيشرح إن @supports بتطبّق البلوك لو المتصفح بيدعم الخاصية والقيمة المذكورين (developer.mozilla.org/en-US/docs/Web/CSS/@supports).\nالحل: @supports (property: value) للجديد، والقديم بره البلوك.\nبتستخدم @supports؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post309",
+    "tag": "#309_tricky_job",
+    "topic": "GIT",
+    "date": "السبت 25 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post309.mp4",
+    "poster": "videos/post309.jpg",
+    "caption": "#309_tricky_job\nبتراجع تغييراتك قبل الـ commit؟\nGIT\nتوثيق Git بيقول إن --staged بتعرض الفرق بين الـ staging area وآخر commit (git-scm.com/docs/git-diff).\nالحل: git diff --staged قبل كل commit.\nبتعملها؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post310",
+    "tag": "#310_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 26 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post310.mp4",
+    "poster": "videos/post310.jpg",
+    "caption": "#310_tricky_job\nعايز المستخدم يرتّب الليستة؟\nFLUTTER\nتوثيق Flutter بيقول إن ReorderableListView بتخلي العناصر تتسحب وتتنقل وبتنادي onReorder بالموقعين (api.flutter.dev/flutter/material/ReorderableListView-class.html).\nالحل: ReorderableListView.builder مع onReorder لتحديث الليستة.\nمحتاج ترتيب في تطبيقك؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   }
 ];
