@@ -3538,5 +3538,113 @@ const POSTS = [
     "video": "videos/post394.mp4",
     "poster": "videos/post394.jpg",
     "caption": "#394_tricky_job\nالشرط بيفشل مع النص الفاضي؟\nBASIC PROGRAMMING\nMDN بيشرح إن القيم الفاضية زي '' و0 وnull وundefined بتتحسب false في الشرط، وباقي القيم true (developer.mozilla.org/en-US/docs/Glossary/Falsy).\nالحل: افحص القيمة اللي انت عايزها بالظبط بدل الاعتماد على truthiness.\nبتفحص إزاي؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
+  },
+  {
+    "id": "post395",
+    "tag": "#395_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 20 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post395.mp4",
+    "poster": "videos/post395.jpg",
+    "caption": "#395_tricky_job\nالخط بيكبر مع إعدادات النظام؟\nFLUTTER\nتوثيق Flutter بيقول إن MediaQuery.textScalerOf بترجّع معامل تكبير النص اللي المستخدم اختاره في النظام (api.flutter.dev/flutter/widgets/MediaQuery/textScalerOf.html).\nالحل: textScaler بدل أحجام ثابتة، وclamp لو عندك حد.\nبتدعم تكبير الخط؟\n#Neo #tricky_job #Flutter #FlutterDev #Accessibility"
+  },
+  {
+    "id": "post396",
+    "tag": "#396_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 21 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post396.mp4",
+    "poster": "videos/post396.jpg",
+    "caption": "#396_tricky_job\nبتعمل if/elif طويل على الشكل؟\nPYTHON\nتوثيق Python بيقول إن match بتطابق الشكل والقيم في case، وتقدر تفكّ القواميس والليستات جوه النمط (docs.python.org/3/reference/compound_stmts.html#the-match-statement).\nالحل: match/case بدل if/elif المتداخلة على الشكل.\nبتستخدم match؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post397",
+    "tag": "#397_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 22 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post397.mp4",
+    "poster": "videos/post397.jpg",
+    "caption": "#397_tricky_job\nIN بطيء مع ليستة كبيرة؟\nSQL\nتوثيق PostgreSQL بيقول إن EXISTS بتختبر وجود صف واحد على الأقل في الاستعلام الفرعي وبتوقف عند أول تطابق (postgresql.org/docs/current/functions-subquery.html).\nالحل: EXISTS مع شرط ربط بدل IN على ليستة كبيرة.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post398",
+    "tag": "#398_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 23 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post398.mp4",
+    "poster": "videos/post398.jpg",
+    "caption": "#398_tricky_job\nالريبو بقى تقيل؟\nGIT\nتوثيق Git بيقول إن git gc بيجمّع الأجسام في packfiles وبيشيل اللي مش متوصّل بيه، فبيصغّر المستودع (git-scm.com/docs/git-gc).\nالحل: git gc --prune=now بعد حذف فروع كتير.\nجربت gc؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post399",
+    "tag": "#399_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 24 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post399.mp4",
+    "poster": "videos/post399.jpg",
+    "caption": "#399_tricky_job\nبتحسب اللون الشفاف بإيدك؟\nCSS\nMDN بيشرح إن color-mix() بتمزج لونين بنسبة محددة في مساحة لون معيّنة (developer.mozilla.org/en-US/docs/Web/CSS/color_value/color-mix).\nالحل: color-mix بدل حساب الشفافية بإيدك.\nجربتها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post400",
+    "tag": "#400_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 25 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post400.mp4",
+    "poster": "videos/post400.jpg",
+    "caption": "#400_tricky_job\nبتستنى كل الطلبات عشان واحد بس؟\nJAVASCRIPT\nMDN بيشرح إن Promise.race بتحسم بأول promise بتتحل أو بتفشل، وبترجّع نتيجتها هي (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race).\nالحل: Promise.race لما محتاج أسرع مصدر يرد.\nبتستخدم race؟\n#Neo #tricky_job #JavaScript #AsyncJS #WebDev"
+  },
+  {
+    "id": "post401",
+    "tag": "#401_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 26 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post401.mp4",
+    "poster": "videos/post401.jpg",
+    "caption": "#401_tricky_job\nبتكرر الكود في كلاسات مش بينها وراثة؟\nDART\nتوثيق Dart بيقول إن mixin بتعرّف كود تقدر تضيفه لأكتر من كلاس بكلمة with من غير وراثة (dart.dev/language/mixins).\nالحل: mixin مع with بدل تكرار الكود.\nبتستخدم mixins؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+  },
+  {
+    "id": "post402",
+    "tag": "#402_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 27 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post402.mp4",
+    "poster": "videos/post402.jpg",
+    "caption": "#402_tricky_job\nالليستة جوه كولوم بتكسر؟\nFLUTTER\nتوثيق Flutter بيقول إن shrinkWrap بتخلي الليستة تاخد قد محتواها بدل ما تتمدد على المساحة المتاحة (api.flutter.dev/flutter/widgets/ListView/shrinkWrap.html).\nالحل: shrinkWrap للليستة القصيرة جوه كولوم، وSliver للطويلة.\nوقعت في دي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post403",
+    "tag": "#403_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 28 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post403.mp4",
+    "poster": "videos/post403.jpg",
+    "caption": "#403_tricky_job\nبتحلل arguments بإيدك؟\nPYTHON\nتوثيق Python بيقول إن argparse بيحلل الوسائط وبيتحقق من الأنواع وبيولّد رسالة --help تلقائياً (docs.python.org/3/library/argparse.html).\nالحل: ArgumentParser بدل قراءة sys.argv.\nبتستخدم argparse؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post404",
+    "tag": "#404_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 29 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post404.mp4",
+    "poster": "videos/post404.jpg",
+    "caption": "#404_tricky_job\nبترفع داتا سطر سطر؟\nSQL\nتوثيق PostgreSQL بيقول إن COPY بيحمّل صفوف ملف كامل في الجدول مرة واحدة، وده أسرع بكتير من INSERT لكل صف (postgresql.org/docs/current/sql-copy.html).\nالحل: COPY FROM للتحميل الجماعي.\nبتستخدم COPY؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post405",
+    "tag": "#405_tricky_job",
+    "topic": "CSS",
+    "date": "الخميس 30 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post405.mp4",
+    "poster": "videos/post405.jpg",
+    "caption": "#405_tricky_job\nالسكرول بيكمّل للصفحة؟\nCSS\nMDN بيشرح إن overscroll-behavior بتمنع سلسلة السكرول لما توصل لنهاية العنصر (developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior).\nالحل: overscroll-behavior: contain على العناصر اللي بتسكرول لوحدها.\nعانيت منها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post406",
+    "tag": "#406_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الجمعة 31 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post406.mp4",
+    "poster": "videos/post406.jpg",
+    "caption": "#406_tricky_job\nكل case بينفّذ اللي بعده؟\nJAVASCRIPT\nMDN بيشرح إن switch بتنفّذ من الـ case المطابق وتكمّل على اللي بعده لحد أول break أو نهاية الـ switch (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch).\nالحل: break بعد كل فرع، أو return.\nحصلت معاك؟\n#Neo #tricky_job #JavaScript #CleanCode #DevTips"
   }
 ];
