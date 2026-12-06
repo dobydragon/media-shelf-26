@@ -3286,5 +3286,131 @@ const POSTS = [
     "video": "videos/post366.mp4",
     "poster": "videos/post366.jpg",
     "caption": "#366_tricky_job\nبتشيل من الليستة وانت بتلف عليها؟\nBASIC PROGRAMMING\nMDN بيشرح إن splice بتغيّر المصفوفة نفسها، فلو بتلف عليها في نفس الوقت العناصر بتتزحلق وبتتخطى (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice).\nالحل: filter لبناء ليستة جديدة بدل التعديل أثناء اللف.\nبتحصل معاك؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
+  },
+  {
+    "id": "post367",
+    "tag": "#367_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 22 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post367.mp4",
+    "poster": "videos/post367.jpg",
+    "caption": "#367_tricky_job\nالتبديل بين التابات بيبطّأ؟\nFLUTTER\nتوثيق Flutter بيقول إن IndexedStack بتبني كل الأبناء وبتعرض واحد بس حسب index، فحالة كل صفحة بتفضل محفوظة (api.flutter.dev/flutter/widgets/IndexedStack-class.html).\nالحل: IndexedStack للتابات اللي محتاجة تحتفظ بحالتها.\nبتستخدم IndexedStack؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post368",
+    "tag": "#368_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 23 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post368.mp4",
+    "poster": "videos/post368.jpg",
+    "caption": "#368_tricky_job\nبتعدّ التكرارات بديكشنري؟\nPYTHON\nتوثيق Python بيقول إن Counter بتحسب تكرار العناصر وبتديك most_common للترتيب (docs.python.org/3/library/collections.html#collections.Counter).\nالحل: Counter(words) بدل العد اليدوي.\nبتستخدم Counter؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post369",
+    "tag": "#369_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 24 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post369.mp4",
+    "poster": "videos/post369.jpg",
+    "caption": "#369_tricky_job\nمحتاج الـ id بعد الإدخال؟\nSQL\nتوثيق PostgreSQL بيقول إن RETURNING بترجّع الأعمدة من الصفوف اللي اتأثرت في نفس أمر الإدخال (postgresql.org/docs/current/dml-returning.html).\nالحل: RETURNING id بدل استعلام تاني بعد الإدخال.\nبتستخدم RETURNING؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post370",
+    "tag": "#370_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 25 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post370.mp4",
+    "poster": "videos/post370.jpg",
+    "caption": "#370_tricky_job\nالـ commits باسم غلط؟\nGIT\nتوثيق Git بيقول إن user.name وuser.email هما اللي بيتكتبوا كصاحب الـ commit، و--global بيطبقهم على كل المستودعات (git-scm.com/docs/git-config).\nالحل: git config --global user.name وuser.email قبل أول commit.\nظبطت الإعدادات؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post371",
+    "tag": "#371_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 26 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post371.mp4",
+    "poster": "videos/post371.jpg",
+    "caption": "#371_tricky_job\nالفوكس بيبان وانت بتستخدم الماوس؟\nCSS\nMDN بيشرح إن :focus-visible بتطابق الفوكس اللي المتصفح بيحسب إنه محتاج مؤشر واضح، وده غالباً الكيبورد مش الكليك (developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible).\nالحل: :focus-visible بدل :focus لحلقة الفوكس.\nبتستخدم :focus-visible؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
+  },
+  {
+    "id": "post372",
+    "tag": "#372_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 27 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post372.mp4",
+    "poster": "videos/post372.jpg",
+    "caption": "#372_tricky_job\nبتبني الكويري سترينج بإيدك؟\nJAVASCRIPT\nMDN بيشرح إن URLSearchParams بتتعامل مع باراميترات الـ query وبتعمل الترميز الصحيح للقيم (developer.mozilla.org/en-US/docs/Web/API/URLSearchParams).\nالحل: URLSearchParams بدل تجميع النص بإيدك.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post373",
+    "tag": "#373_tricky_job",
+    "topic": "DART",
+    "date": "الأحد 28 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post373.mp4",
+    "poster": "videos/post373.jpg",
+    "caption": "#373_tricky_job\nبتبني Stream بإضافة يدوية؟\nDART\nتوثيق Dart بيقول إن دالة async* بترجّع Stream وبتستخدم yield لتبعت القيم واحدة واحدة (dart.dev/language/functions#generators).\nالحل: async* مع yield بدل StreamController.\nبتستخدم async*؟\n#Neo #tricky_job #Dart #AsyncDart #CleanCode"
+  },
+  {
+    "id": "post374",
+    "tag": "#374_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 29 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post374.mp4",
+    "poster": "videos/post374.jpg",
+    "caption": "#374_tricky_job\nالصفوف مش بتتساوى في الطول؟\nFLUTTER\nتوثيق Flutter بيقول إن IntrinsicHeight بتخلي الابن ياخد ارتفاعه الطبيعي وبتساوي عناصر الصف على أطولهم (api.flutter.dev/flutter/widgets/IntrinsicHeight-class.html).\nالحل: IntrinsicHeight حوالين Row لما العناصر لازم تتساوى.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post375",
+    "tag": "#375_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 30 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post375.mp4",
+    "poster": "videos/post375.jpg",
+    "caption": "#375_tricky_job\nبتعمل if key in dict قبل كل إضافة؟\nPYTHON\nتوثيق Python بيقول إن setdefault بترجّع القيمة الموجودة، ولو المفتاح مش موجود بتحط القيمة الافتراضية وترجّعها (docs.python.org/3/library/stdtypes.html#dict.setdefault).\nالحل: d.setdefault(k, []).append(v) بدل الشرط.\nبتستخدمها؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post376",
+    "tag": "#376_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 1 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post376.mp4",
+    "poster": "videos/post376.jpg",
+    "caption": "#376_tricky_job\nعايز مجاميع جزئية وإجمالي؟\nSQL\nتوثيق PostgreSQL بيقول إن GROUPING SETS بتحدد أكتر من مجموعة تجميع في نفس الاستعلام فبترجّع المجاميع الجزئية والإجمالي مع بعض (postgresql.org/docs/current/queries-table-expressions.html).\nالحل: GROUPING SETS بدل استعلام لكل مستوى.\nجربتها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post377",
+    "tag": "#377_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 2 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post377.mp4",
+    "poster": "videos/post377.jpg",
+    "caption": "#377_tricky_job\nمش عارف مين كتب إيه؟\nGIT\nتوثيق Git بيقول إن git shortlog بيجمّع الـ commits حسب الكاتب، و-sn بيديك العدد بس مرتّب (git-scm.com/docs/git-shortlog).\nالحل: git shortlog -sn بدل العد اليدوي.\nبتستخدمه؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post378",
+    "tag": "#378_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 3 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post378.mp4",
+    "poster": "videos/post378.jpg",
+    "caption": "#378_tricky_job\nالوضع الليلي بيتظبط إزاي؟\nCSS\nMDN بيشرح إن @media (prefers-color-scheme: dark) بتطبق القواعد لما المستخدم يختار الوضع الغامق في نظامه (developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme).\nالحل: media query للوضع الغامق بدل لون واحد.\nبتدعم الوضع الليلي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post379",
+    "tag": "#379_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 4 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post379.mp4",
+    "poster": "videos/post379.jpg",
+    "caption": "#379_tricky_job\nبتلف على الليستة عشان تعرف فيها عنصر؟\nJAVASCRIPT\nMDN بيشرح إن some بترجّع true عند أول عنصر بيحقق الشرط وبتوقف المرور، وevery بتوقف عند أول عنصر مش محقق (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some).\nالحل: some وevery بدل متغير وfor كامل.\nبتستخدمهم؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post380",
+    "tag": "#380_tricky_job",
+    "topic": "BASIC PROGRAMMING",
+    "date": "الأحد 5 ديسمبر · 12:00 ظهرًا",
+    "video": "videos/post380.mp4",
+    "poster": "videos/post380.jpg",
+    "caption": "#380_tricky_job\nكل الكولباك بياخد آخر قيمة؟\nBASIC PROGRAMMING\nMDN بيشرح إن let بتعمل ربط جديد لكل دورة في الـ for، بينما var متغير واحد بتشاركه كل الكولباكس (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let).\nالحل: let في اللوب بدل var لما فيه كولباك.\nحصلت معاك؟\n#Neo #tricky_job #Programming #CleanCode #DevTips"
   }
 ];
