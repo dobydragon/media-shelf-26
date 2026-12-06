@@ -144,7 +144,7 @@ const POSTS = [
     date: "الاثنين 7 ديسمبر · 12:00 ظهرًا",
     video: "videos/post17.mp4",
     poster: "videos/post17.jpg",
-    caption: "#17_tricky_job\nليه التطبيق بيكراش بعد await؟ الـ context هو السبب\n\nFLUTTER | مستوى: مبتدئ لمتوسط\n\nبتعمل await لطلب من السيرفر، وبعدها تستخدم context، وفجأة كراش من غير سبب واضح؟\n\nليه؟ الـ context ليه عمر. لو المستخدم رجع لورا والشاشة اتشالت من الشجرة قبل ما الرد يوصل، الكود هيكمّل ويستخدم context ميت. ده مكتوب في الـ lint الرسمي use_build_context_synchronously: لازم تشيك mounted بعد أي asynchronous gap.\n\nالحل:\n- لو الـ context من State: if (!mounted) return;\n- لو الـ context متغير عادي أو argument: if (!context.mounted) return;\n- فعّل use_build_context_synchronously وهو يكشف الغلطة قبل التشغيل.\n\nلما تحط الشيك ده، كراشات غامضة كتير بتختفي.\n\nعندك شيك mounted بعد كل await ولا بتفتكره بس لما يكراش؟\n\n#Flutter #Dart #MobileDevelopment #CleanCode"
+    caption: "#17_tricky_job\nليه التطبيق بيكراش بعد await؟ الـ context هو السبب\n\nFLUTTER\n\nبتعمل await لطلب من السيرفر، وبعدها تستخدم context، وفجأة كراش من غير سبب واضح؟\n\nليه؟ الـ context ليه عمر. لو المستخدم رجع لورا والشاشة اتشالت من الشجرة قبل ما الرد يوصل، الكود هيكمّل ويستخدم context ميت. ده مكتوب في الـ lint الرسمي use_build_context_synchronously: لازم تشيك mounted بعد أي asynchronous gap.\n\nالحل:\n- لو الـ context من State: if (!mounted) return;\n- لو الـ context متغير عادي أو argument: if (!context.mounted) return;\n- فعّل use_build_context_synchronously وهو يكشف الغلطة قبل التشغيل.\n\nلما تحط الشيك ده، كراشات غامضة كتير بتختفي.\n\nعندك شيك mounted بعد كل await ولا بتفتكره بس لما يكراش؟\n\n#Flutter #Dart #MobileDevelopment #CleanCode"
   },
   {
     id: "post18",
@@ -153,7 +153,7 @@ const POSTS = [
     date: "الثلاثاء 8 ديسمبر · 12:00 ظهرًا",
     video: "videos/post18.mp4",
     poster: "videos/post18.jpg",
-    caption: "#18_tricky_job\nListView ولا ListView.builder؟ ليه القايمة بتهنج\n\nFLUTTER | مستوى: مبتدئ\n\nالقايمة بتهنج وانت بتنزّل؟ غالبًا انت بتبني ألف عنصر وانت شايف عشرة بس.\n\nليه؟ الـ ListView العادي بياخد children كاملة، فبيشتغل على كل عنصر، حتى اللي برا الشاشة. أما ListView.builder فبيبني العناصر عند الطلب، واللي باين على الشاشة بس. ده مكتوب في توثيق ListView الرسمي، وفي أفضل ممارسات الأداء: تجنب الـ constructors اللي بتاخد List كاملة لو أغلب العناصر مش باينة.\n\nالحل:\n- قايمة صغيرة وثابتة: ListView عادي كويس.\n- قايمة كبيرة أو بتكبر: ListView.builder مع itemCount وitemBuilder.\n\nنفس الشكل ونفس الداتا، بس الفرق في الأداء كبير لما القايمة تكبر.\n\nعندك قايمة بتاخد وقت وهي بتفتح؟ بص على الـ constructor بتاعها.\n\n#Flutter #Dart #Performance #MobileDevelopment"
+    caption: "#18_tricky_job\nListView ولا ListView.builder؟ ليه القايمة بتهنج\n\nFLUTTER\n\nالقايمة بتهنج وانت بتنزّل؟ غالبًا انت بتبني ألف عنصر وانت شايف عشرة بس.\n\nليه؟ الـ ListView العادي بياخد children كاملة، فبيشتغل على كل عنصر، حتى اللي برا الشاشة. أما ListView.builder فبيبني العناصر عند الطلب، واللي باين على الشاشة بس. ده مكتوب في توثيق ListView الرسمي، وفي أفضل ممارسات الأداء: تجنب الـ constructors اللي بتاخد List كاملة لو أغلب العناصر مش باينة.\n\nالحل:\n- قايمة صغيرة وثابتة: ListView عادي كويس.\n- قايمة كبيرة أو بتكبر: ListView.builder مع itemCount وitemBuilder.\n\nنفس الشكل ونفس الداتا، بس الفرق في الأداء كبير لما القايمة تكبر.\n\nعندك قايمة بتاخد وقت وهي بتفتح؟ بص على الـ constructor بتاعها.\n\n#Flutter #Dart #Performance #MobileDevelopment"
   },
   {
     id: "post19",
@@ -162,7 +162,7 @@ const POSTS = [
     date: "الأربعاء 9 ديسمبر · 12:00 ظهرًا",
     video: "videos/post19.mp4",
     poster: "videos/post19.jpg",
-    caption: "#19_tricky_job\nليه 0.1 + 0.2 مش 0.3؟\nJAVASCRIPT | مستوى: مبتدئ\nJavaScript بتخزن الأرقام كـ binary double (IEEE 754)، فمفيش تمثيل دقيق لـ 0.1 و0.2. النتيجة 0.30000000000000004 والمقارنة بـ === بترجع false.\nالحل: اشتغل بالقروش (integer cents) في الفلوس، أو قارن بفرق صغير: Math.abs(a - b) < Number.EPSILON.\nإنت بتخزن الفلوس في تطبيقك إزاي؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+    caption: "#19_tricky_job\nليه 0.1 + 0.2 مش 0.3؟\nJAVASCRIPT\nJavaScript بتخزن الأرقام كـ binary double (IEEE 754)، فمفيش تمثيل دقيق لـ 0.1 و0.2. النتيجة 0.30000000000000004 والمقارنة بـ === بترجع false.\nالحل: اشتغل بالقروش (integer cents) في الفلوس، أو قارن بفرق صغير: Math.abs(a - b) < Number.EPSILON.\nإنت بتخزن الفلوس في تطبيقك إزاي؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
   },
   {
     id: "post20",
@@ -171,7 +171,7 @@ const POSTS = [
     date: "الخميس 10 ديسمبر · 12:00 ظهرًا",
     video: "videos/post20.mp4",
     poster: "videos/post20.jpg",
-    caption: "#20_tricky_job\nليه sort() بيرتب الأرقام غلط؟\nJAVASCRIPT | مستوى: مبتدئ\n[10, 9, 1].sort() بيدّيك [1, 10, 9]. السبب إن الـ sort الافتراضي بيحوّل العناصر لـ string ويقارنها حرف بحرف، فـ \"10\" بييجي قبل \"9\". كمان sort بيغيّر الـ array الأصلية نفسها.\nالحل: ابعت compare function: arr.sort((a, b) => a - b). ولو عايز نسخة جديدة من غير ما تغيّر الأصل استخدم toSorted.\nأنهي ترتيب كان بيضحك عليك قبل كده؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+    caption: "#20_tricky_job\nليه sort() بيرتب الأرقام غلط؟\nJAVASCRIPT\n[10, 9, 1].sort() بيدّيك [1, 10, 9]. السبب إن الـ sort الافتراضي بيحوّل العناصر لـ string ويقارنها حرف بحرف، فـ \"10\" بييجي قبل \"9\". كمان sort بيغيّر الـ array الأصلية نفسها.\nالحل: ابعت compare function: arr.sort((a, b) => a - b). ولو عايز نسخة جديدة من غير ما تغيّر الأصل استخدم toSorted.\nأنهي ترتيب كان بيضحك عليك قبل كده؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
   },
   {
     id: "post21",
@@ -180,7 +180,7 @@ const POSTS = [
     date: "الجمعة 11 ديسمبر · 12:00 ظهرًا",
     video: "videos/post21.mp4",
     poster: "videos/post21.jpg",
-    caption: "#21_tricky_job\nدالة بـ default list وبتلاقي فيها داتا قديمة؟\nPYTHON | مستوى: متوسط\ndef add(item, box=[]) بتعمل الـ list مرة واحدة بس وقت تعريف الدالة (def)، مش مع كل نداء. فكل النداءات بتشارك نفس الـ list، وadd(1) بعدها add(2) بيدّوك [1, 2].\nالحل المتفق عليه: خلّي الـ default هو None، وجوه الدالة اعمل list جديدة: if box is None: box = []. نفس الكلام مع أي dict أو mutable تاني.\nمرّ عليك الـ bug ده قبل كده؟\n#Python #Programming #Coding #Backend #Neo #tricky_job"
+    caption: "#21_tricky_job\nدالة بـ default list وبتلاقي فيها داتا قديمة؟\nPYTHON\ndef add(item, box=[]) بتعمل الـ list مرة واحدة بس وقت تعريف الدالة (def)، مش مع كل نداء. فكل النداءات بتشارك نفس الـ list، وadd(1) بعدها add(2) بيدّوك [1, 2].\nالحل المتفق عليه: خلّي الـ default هو None، وجوه الدالة اعمل list جديدة: if box is None: box = []. نفس الكلام مع أي dict أو mutable تاني.\nمرّ عليك الـ bug ده قبل كده؟\n#Python #Programming #Coding #Backend #Neo #tricky_job"
   },
   {
     id: "post22",
@@ -189,7 +189,7 @@ const POSTS = [
     date: "السبت 12 ديسمبر · 12:00 ظهرًا",
     video: "videos/post22.mp4",
     poster: "videos/post22.jpg",
-    caption: "#22_tricky_job\nالـ loop مش شايفة الـ ISR؟\nEMBEDDED | مستوى: متوسط\nwhile (flag == 0) والـ flag بيتغيّر جوه الـ ISR. الـ compiler شايف إن الـ main loop مفيش حد بيغيّر فيها، فبيحتفظ بالقيمة في register وما بيقراش الذاكرة تاني، فالـ loop تفضل عالقة. الـ volatile بتمنع الـ compiler من حذف أو تخزين قراءة الـ variable.\nالحل: أي متغير متشارك مع الـ ISR اكتبه volatile int flag = 0.\nاتعلقت قبل كده في loop بسبب optimization؟\n#EmbeddedSystems #Arduino #CProgramming #Firmware #Neo #tricky_job"
+    caption: "#22_tricky_job\nالـ loop مش شايفة الـ ISR؟\nEMBEDDED\nwhile (flag == 0) والـ flag بيتغيّر جوه الـ ISR. الـ compiler شايف إن الـ main loop مفيش حد بيغيّر فيها، فبيحتفظ بالقيمة في register وما بيقراش الذاكرة تاني، فالـ loop تفضل عالقة. الـ volatile بتمنع الـ compiler من حذف أو تخزين قراءة الـ variable.\nالحل: أي متغير متشارك مع الـ ISR اكتبه volatile int flag = 0.\nاتعلقت قبل كده في loop بسبب optimization؟\n#EmbeddedSystems #Arduino #CProgramming #Firmware #Neo #tricky_job"
   },
   {
     id: "post23",
@@ -198,7 +198,7 @@ const POSTS = [
     date: "الأحد 13 ديسمبر · 12:00 ظهرًا",
     video: "videos/post23.mp4",
     poster: "videos/post23.jpg",
-    caption: "#23_tricky_job\nالروبوت بيبوظ بعد 50 يوم؟\nARDUINO | مستوى: متوسط\nmillis() بترجع unsigned long 32-bit، فبترجع لصفر بعد حوالي 49.7 يوم. لو كودك بيقارن now >= start + interval، الجمع بيعدّي الحد وبعدها التوقيت بيبوظ.\nالحل: قارن بالطرح: if (millis() - start >= interval). الطرح بيشتغل صح حتى بعد الـ overflow، فالكود يفضل شغال شهور.\nجربت تسيب مشروع Arduino شغال أكتر من شهر؟\n#Arduino #Embedded #Electronics #IoT #Neo #tricky_job"
+    caption: "#23_tricky_job\nالروبوت بيبوظ بعد 50 يوم؟\nARDUINO\nmillis() بترجع unsigned long 32-bit، فبترجع لصفر بعد حوالي 49.7 يوم. لو كودك بيقارن now >= start + interval، الجمع بيعدّي الحد وبعدها التوقيت بيبوظ.\nالحل: قارن بالطرح: if (millis() - start >= interval). الطرح بيشتغل صح حتى بعد الـ overflow، فالكود يفضل شغال شهور.\nجربت تسيب مشروع Arduino شغال أكتر من شهر؟\n#Arduino #Embedded #Electronics #IoT #Neo #tricky_job"
   },
   {
     id: "post24",
@@ -207,7 +207,7 @@ const POSTS = [
     date: "الاثنين 14 ديسمبر · 12:00 ظهرًا",
     video: "videos/post24.mp4",
     poster: "videos/post24.jpg",
-    caption: "#24_tricky_job\nListView جوه Column بيوقع؟\nFLUTTER | مستوى: مبتدئ\nالـ Column بتدّي ولادها ارتفاع غير محدود، والـ ListView بتحاول تاخد كل الارتفاع، فبتطلع الشاشة الحمرا: Vertical viewport was given unbounded height. (docs.flutter.dev/testing/common-errors)\nالحل: لف الـ ListView بـ Expanded. مثال: الشاشة 800 والـ header 100، فالـ ListView ياخد 700. ولو الليست صغيرة، استخدم shrinkWrap.\nعندك ListView جوه Column من غير Expanded؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    caption: "#24_tricky_job\nListView جوه Column بيوقع؟\nFLUTTER\nالـ Column بتدّي ولادها ارتفاع غير محدود، والـ ListView بتحاول تاخد كل الارتفاع، فبتطلع الشاشة الحمرا: Vertical viewport was given unbounded height. (docs.flutter.dev/testing/common-errors)\nالحل: لف الـ ListView بـ Expanded. مثال: الشاشة 800 والـ header 100، فالـ ListView ياخد 700. ولو الليست صغيرة، استخدم shrinkWrap.\nعندك ListView جوه Column من غير Expanded؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     id: "post25",
@@ -216,7 +216,7 @@ const POSTS = [
     date: "الثلاثاء 15 ديسمبر · 12:00 ظهرًا",
     video: "videos/post25.mp4",
     poster: "videos/post25.jpg",
-    caption: "#25_tricky_job\ntypeof null بترجع \"object\"؟\nJAVASCRIPT | مستوى: مبتدئ\nالشرط typeof value === \"object\" بيعدّي null كمان، وبعدها قراءة value.name بتوقع الكود: Cannot read properties of null. ده سلوك من أول نسخة من JavaScript وموثق في MDN (typeof).\nالحل: value !== null && typeof value === \"object\".\nاتخبطت في null في check عندك قبل كده؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+    caption: "#25_tricky_job\ntypeof null بترجع \"object\"؟\nJAVASCRIPT\nالشرط typeof value === \"object\" بيعدّي null كمان، وبعدها قراءة value.name بتوقع الكود: Cannot read properties of null. ده سلوك من أول نسخة من JavaScript وموثق في MDN (typeof).\nالحل: value !== null && typeof value === \"object\".\nاتخبطت في null في check عندك قبل كده؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
   },
   {
     id: "post26",
@@ -225,7 +225,7 @@ const POSTS = [
     date: "الأربعاء 16 ديسمبر · 12:00 ظهرًا",
     video: "videos/post26.mp4",
     poster: "videos/post26.jpg",
-    caption: "#26_tricky_job\nlambda في loop: نفس القيمة؟\nPYTHON | مستوى: متوسط\nfs.append(lambda: x) في loop بيدّيك [2, 2, 2] بدل [0, 1, 2]، لأن الـ lambda بتحفظ اسم x مش قيمته، وبتقراه وقت النداء بعد ما الـ loop خلصت. (Python FAQ: lambdas defined in a loop)\nالحل: lambda x=x: x، فالقيمة بتتثبت وقت التعريف.\nعندك lambdas جوه loop؟ راجعها.\n#Python #Programming #Coding #Backend #Neo #tricky_job"
+    caption: "#26_tricky_job\nlambda في loop: نفس القيمة؟\nPYTHON\nfs.append(lambda: x) في loop بيدّيك [2, 2, 2] بدل [0, 1, 2]، لأن الـ lambda بتحفظ اسم x مش قيمته، وبتقراه وقت النداء بعد ما الـ loop خلصت. (Python FAQ: lambdas defined in a loop)\nالحل: lambda x=x: x، فالقيمة بتتثبت وقت التعريف.\nعندك lambdas جوه loop؟ راجعها.\n#Python #Programming #Coding #Backend #Neo #tricky_job"
   },
   {
     id: "post27",
@@ -234,7 +234,7 @@ const POSTS = [
     date: "الخميس 17 ديسمبر · 12:00 ظهرًا",
     video: "videos/post27.mp4",
     poster: "videos/post27.jpg",
-    caption: "#27_tricky_job\nليه NOT IN رجّعت فاضي؟\nSQL | مستوى: متوسط\nلو القايمة جواها NULL واحد، NOT IN بترجّع NULL مش true، والـ WHERE بتقبل true بس، فكل الصفوف بتتشال. ده موثق في PostgreSQL (Row and Array Comparisons).\nالحل: استخدم NOT EXISTS، أو شيل الـ NULL بـ WHERE cid IS NOT NULL.\nquery رجعت فاضي من غير سبب قبل كده؟\n#SQL #PostgreSQL #Database #Backend #Neo #tricky_job"
+    caption: "#27_tricky_job\nليه NOT IN رجّعت فاضي؟\nSQL\nلو القايمة جواها NULL واحد، NOT IN بترجّع NULL مش true، والـ WHERE بتقبل true بس، فكل الصفوف بتتشال. ده موثق في PostgreSQL (Row and Array Comparisons).\nالحل: استخدم NOT EXISTS، أو شيل الـ NULL بـ WHERE cid IS NOT NULL.\nquery رجعت فاضي من غير سبب قبل كده؟\n#SQL #PostgreSQL #Database #Backend #Neo #tricky_job"
   },
   {
     id: "post28",
@@ -243,7 +243,7 @@ const POSTS = [
     date: "الجمعة 18 ديسمبر · 12:00 ظهرًا",
     video: "videos/post28.mp4",
     poster: "videos/post28.jpg",
-    caption: "#28_tricky_job\nليه .gitignore مش بيشتغل؟\nGIT | مستوى: مبتدئ\nالـ gitignore بيتجاهل الملفات اللي Git مش متابعها بس. لو الملف اتعمله commit قبل كده، هيفضل متتبع حتى لو كتبته في .gitignore. (git-scm.com/docs/gitignore)\nالحل: git rm --cached .env ثم commit. ولو فيه سر اترفع، غيّره لأنه لسه في التاريخ.\nحصل إنك رفعت .env بالغلط؟\n#Git #GitHub #Programming #Security #Neo #tricky_job"
+    caption: "#28_tricky_job\nليه .gitignore مش بيشتغل؟\nGIT\nالـ gitignore بيتجاهل الملفات اللي Git مش متابعها بس. لو الملف اتعمله commit قبل كده، هيفضل متتبع حتى لو كتبته في .gitignore. (git-scm.com/docs/gitignore)\nالحل: git rm --cached .env ثم commit. ولو فيه سر اترفع، غيّره لأنه لسه في التاريخ.\nحصل إنك رفعت .env بالغلط؟\n#Git #GitHub #Programming #Security #Neo #tricky_job"
   },
   {
     id: "post29",
@@ -252,7 +252,7 @@ const POSTS = [
     date: "السبت 19 ديسمبر · 12:00 ظهرًا",
     video: "videos/post29.mp4",
     poster: "videos/post29.jpg",
-    caption: "#29_tricky_job\nsizeof على array بترجع 8؟\nC | مستوى: متوسط\nلما الـ array تتبعت لـ function بتتحول لـ pointer، فـ sizeof(a) جوه الـ function بيقيس الـ pointer نفسه (8 bytes) مش الـ array. يعني 8 / 4 = 2 بدل 10. (cppreference: array to pointer conversion)\nالحل: ابعت الطول كـ parameter: void f(int *a, size_t n).\nقبل ما تحسب sizeof جوه function، ده array ولا pointer؟\n#C #Embedded #Programming #Coding #Neo #tricky_job"
+    caption: "#29_tricky_job\nsizeof على array بترجع 8؟\nC\nلما الـ array تتبعت لـ function بتتحول لـ pointer، فـ sizeof(a) جوه الـ function بيقيس الـ pointer نفسه (8 bytes) مش الـ array. يعني 8 / 4 = 2 بدل 10. (cppreference: array to pointer conversion)\nالحل: ابعت الطول كـ parameter: void f(int *a, size_t n).\nقبل ما تحسب sizeof جوه function، ده array ولا pointer؟\n#C #Embedded #Programming #Coding #Neo #tricky_job"
   },
   {
     id: "post30",
@@ -261,7 +261,7 @@ const POSTS = [
     date: "الأحد 20 ديسمبر · 12:00 ظهرًا",
     video: "videos/post30.mp4",
     poster: "videos/post30.jpg",
-    caption: "#30_tricky_job\nz-index: 999 مش شغال؟\nCSS | مستوى: متوسط\nz-index بيشتغل على العناصر اللي ليها position، وكل stacking context بيرتّب جواه لوحده، فـ 999 جوه parent أقل مش هتعدّي parent أعلى. (MDN: z-index)\nالحل: position: relative على العنصر، وبص على الـ parents مين عامل context.\nبتزود رقم الـ z-index ولا بتدوّر على السبب؟\n#CSS #WebDev #Frontend #Programming #Neo #tricky_job"
+    caption: "#30_tricky_job\nz-index: 999 مش شغال؟\nCSS\nz-index بيشتغل على العناصر اللي ليها position، وكل stacking context بيرتّب جواه لوحده، فـ 999 جوه parent أقل مش هتعدّي parent أعلى. (MDN: z-index)\nالحل: position: relative على العنصر، وبص على الـ parents مين عامل context.\nبتزود رقم الـ z-index ولا بتدوّر على السبب؟\n#CSS #WebDev #Frontend #Programming #Neo #tricky_job"
   },
   {
     id: "post31",
@@ -270,7 +270,7 @@ const POSTS = [
     date: "الاثنين 21 ديسمبر · 12:00 ظهرًا",
     video: "videos/post31.mp4",
     poster: "videos/post31.jpg",
-    caption: "#31_tricky_job\nFirestore بترفض query؟\nFIREBASE | مستوى: متوسط\nالـ security rules مش filters. Firestore بيفحص الـ query نفسها قبل ما يقرا أي document، فلو الـ query ممكن تطلب document مش مسموح، بيرفضها كلها. (firebase.google.com/docs/firestore/security/rules-query)\nالحل: where(\"ownerId\", \"==\", uid) عشان الـ query نفسها تطابق الـ rule.\nبتكتب الـ query الأول ولا الـ rule؟\n#Firebase #Firestore #Flutter #Backend #Neo #tricky_job"
+    caption: "#31_tricky_job\nFirestore بترفض query؟\nFIREBASE\nالـ security rules مش filters. Firestore بيفحص الـ query نفسها قبل ما يقرا أي document، فلو الـ query ممكن تطلب document مش مسموح، بيرفضها كلها. (firebase.google.com/docs/firestore/security/rules-query)\nالحل: where(\"ownerId\", \"==\", uid) عشان الـ query نفسها تطابق الـ rule.\nبتكتب الـ query الأول ولا الـ rule؟\n#Firebase #Firestore #Flutter #Backend #Neo #tricky_job"
   },
   {
     id: "post32",
@@ -279,7 +279,7 @@ const POSTS = [
     date: "الثلاثاء 22 ديسمبر · 12:00 ظهرًا",
     video: "videos/post32.mp4",
     poster: "videos/post32.jpg",
-    caption: "#32_tricky_job\nليه loop بتطبع undefined؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالشرط i <= arr.length بيخلّي الـ loop تلف مرة زيادة: arr.length بـ 3 والـ index من 0 لـ 2، فلما i تبقى 3 بتقرا arr[3] وبترجع undefined. الـ length دايمًا أكبر من آخر index بواحد. (MDN: Array length)\nالحل: i < arr.length من غير يساوي.\nوقعت في off-by-one قبل كده؟\n#Programming #JavaScript #Coding #Beginners #Neo #tricky_job"
+    caption: "#32_tricky_job\nليه loop بتطبع undefined؟\nBASIC PROGRAMMING\nالشرط i <= arr.length بيخلّي الـ loop تلف مرة زيادة: arr.length بـ 3 والـ index من 0 لـ 2، فلما i تبقى 3 بتقرا arr[3] وبترجع undefined. الـ length دايمًا أكبر من آخر index بواحد. (MDN: Array length)\nالحل: i < arr.length من غير يساوي.\nوقعت في off-by-one قبل كده؟\n#Programming #JavaScript #Coding #Beginners #Neo #tricky_job"
   },
   {
     id: "post33",
@@ -288,7 +288,7 @@ const POSTS = [
     date: "الأربعاء 23 ديسمبر · 12:00 ظهرًا",
     video: "videos/post33.mp4",
     poster: "videos/post33.jpg",
-    caption: "#33_tricky_job\nالقسمة في Python بتدّي 3.5؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ / في Python بترجع float دايمًا: 7 / 2 بـ 3.5 و6 / 2 بـ 3.0. ولو استخدمتها كـ index في list بتاخد TypeError.\nالحل: // (floor division): 7 // 2 بـ 3. خلّي بالك إنها بتقرّب لتحت، فـ -7 // 2 بـ -4. (Python docs: Built-in Types)\nعايز رقم عشري ولا صحيح؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
+    caption: "#33_tricky_job\nالقسمة في Python بتدّي 3.5؟\nBASIC PROGRAMMING\nالـ / في Python بترجع float دايمًا: 7 / 2 بـ 3.5 و6 / 2 بـ 3.0. ولو استخدمتها كـ index في list بتاخد TypeError.\nالحل: // (floor division): 7 // 2 بـ 3. خلّي بالك إنها بتقرّب لتحت، فـ -7 // 2 بـ -4. (Python docs: Built-in Types)\nعايز رقم عشري ولا صحيح؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
   },
   {
     id: "post34",
@@ -297,7 +297,7 @@ const POSTS = [
     date: "الخميس 24 ديسمبر · 12:00 ظهرًا",
     video: "videos/post34.mp4",
     poster: "videos/post34.jpg",
-    caption: "#34_tricky_job\nليه b = a مش نسخة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nb = a ما بيعملش list جديدة، بيعمل اسم تاني لنفس الـ list. فأي تعديل في b بيظهر في a. Python docs: \"Assignment statements in Python do not copy objects\". (docs.python.org/3/library/copy.html)\nالحل: b = a.copy() أو list(a)، ولو جواها lists تانية استخدم copy.deepcopy.\nاتلخبطت في نسخة وreference قبل كده؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
+    caption: "#34_tricky_job\nليه b = a مش نسخة؟\nBASIC PROGRAMMING\nb = a ما بيعملش list جديدة، بيعمل اسم تاني لنفس الـ list. فأي تعديل في b بيظهر في a. Python docs: \"Assignment statements in Python do not copy objects\". (docs.python.org/3/library/copy.html)\nالحل: b = a.copy() أو list(a)، ولو جواها lists تانية استخدم copy.deepcopy.\nاتلخبطت في نسخة وreference قبل كده؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
   },
   {
     id: "post35",
@@ -306,7 +306,7 @@ const POSTS = [
     date: "الجمعة 25 ديسمبر · 12:00 ظهرًا",
     video: "videos/post35.mp4",
     poster: "videos/post35.jpg",
-    caption: "#35_tricky_job\nليه UnboundLocalError؟\nBASIC PROGRAMMING | مستوى: متوسط\nلما تعمل assignment لمتغير جوه function، Python بتعتبره local في الـ function كلها. فالسطر x = x + 1 بيقرا x local لسه ما اتعملتش، وبيطلع UnboundLocalError حتى لو x موجود برّه. (Python FAQ)\nالحل: global x لو لازم، والأحسن تبعت x كـ parameter وترجّع القيمة.\nشفت الخطأ ده في كود كان شغال؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
+    caption: "#35_tricky_job\nليه UnboundLocalError؟\nBASIC PROGRAMMING\nلما تعمل assignment لمتغير جوه function، Python بتعتبره local في الـ function كلها. فالسطر x = x + 1 بيقرا x local لسه ما اتعملتش، وبيطلع UnboundLocalError حتى لو x موجود برّه. (Python FAQ)\nالحل: global x لو لازم، والأحسن تبعت x كـ parameter وترجّع القيمة.\nشفت الخطأ ده في كود كان شغال؟\n#Python #Programming #Coding #Beginners #Neo #tricky_job"
   },
   {
     id: "post36",
@@ -315,7 +315,7 @@ const POSTS = [
     date: "السبت 26 ديسمبر · 12:00 ظهرًا",
     video: "videos/post36.mp4",
     poster: "videos/post36.jpg",
-    caption: "#36_tricky_job\nليه setTimeout بيطبع 3 و3 و3؟\nJAVASCRIPT | مستوى: متوسط\nvar ما بيعملش scope جديد لكل لفة، فيه i واحدة للكل. الـ timeouts بتشتغل بعد ما الـ loop تخلص وكلها بتقرا i = 3. MDN بيسميها \"Creating closures in loops: a common mistake\".\nالحل: let بدل var، فكل لفة ليها i لوحدها.\nلسه بتكتب var في الـ loops؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
+    caption: "#36_tricky_job\nليه setTimeout بيطبع 3 و3 و3؟\nJAVASCRIPT\nvar ما بيعملش scope جديد لكل لفة، فيه i واحدة للكل. الـ timeouts بتشتغل بعد ما الـ loop تخلص وكلها بتقرا i = 3. MDN بيسميها \"Creating closures in loops: a common mistake\".\nالحل: let بدل var، فكل لفة ليها i لوحدها.\nلسه بتكتب var في الـ loops؟\n#JavaScript #WebDev #Programming #Coding #Neo #tricky_job"
   },
   {
     id: "post37",
@@ -324,7 +324,7 @@ const POSTS = [
     date: "الأحد 27 ديسمبر · 12:00 ظهرًا",
     video: "videos/post37.mp4",
     poster: "videos/post37.jpg",
-    caption: "#37_tricky_job\nليه طلع Instance of Future؟\nDART | مستوى: مبتدئ\nالـ async function بترجع Future<String> فورًا، وده وعد بقيمة هتيجي بعدين مش القيمة نفسها. لو طبعته من غير await بيطلع Instance of 'Future<String>'. (dart.dev: Asynchronous programming)\nالحل: await قبل النداء جوه function async.\nنسيت await قبل كده؟\n#Dart #Flutter #Programming #Coding #Neo #tricky_job"
+    caption: "#37_tricky_job\nليه طلع Instance of Future؟\nDART\nالـ async function بترجع Future<String> فورًا، وده وعد بقيمة هتيجي بعدين مش القيمة نفسها. لو طبعته من غير await بيطلع Instance of 'Future<String>'. (dart.dev: Asynchronous programming)\nالحل: await قبل النداء جوه function async.\nنسيت await قبل كده؟\n#Dart #Flutter #Programming #Coding #Neo #tricky_job"
   },
   {
     id: "post38",
@@ -333,7 +333,7 @@ const POSTS = [
     date: "الاثنين 28 ديسمبر · 12:00 ظهرًا",
     video: "videos/post38.mp4",
     poster: "videos/post38.jpg",
-    caption: "#38_tricky_job\nليه force push بيمسح شغل زميلك؟\nGIT | مستوى: متوسط\ngit push --force بيكتب فوق الـ branch على الـ remote من غير ما يتأكد، فلو زميلك عمل push قبلك commit بتاعه بيتمسح.\nالحل: git push --force-with-lease، بيرفض الـ push لو الـ remote اتغير من آخر مرة شوفته. (git-scm.com/docs/git-push)\nبتستخدم --force ولا --force-with-lease؟\n#Git #GitHub #Programming #DevOps #Neo #tricky_job"
+    caption: "#38_tricky_job\nليه force push بيمسح شغل زميلك؟\nGIT\ngit push --force بيكتب فوق الـ branch على الـ remote من غير ما يتأكد، فلو زميلك عمل push قبلك commit بتاعه بيتمسح.\nالحل: git push --force-with-lease، بيرفض الـ push لو الـ remote اتغير من آخر مرة شوفته. (git-scm.com/docs/git-push)\nبتستخدم --force ولا --force-with-lease؟\n#Git #GitHub #Programming #DevOps #Neo #tricky_job"
   },
   {
     id: "post39",
@@ -342,7 +342,7 @@ const POSTS = [
     date: "الثلاثاء 29 ديسمبر · 12:00 ظهرًا",
     video: "videos/post39.mp4",
     poster: "videos/post39.jpg",
-    caption: "#39_tricky_job\nجمع رقمين بيدّي 53؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nقيمة الـ input دايمًا string، والـ + مع string بتعمل concatenation: \"5\" + \"3\" بـ \"53\" مش 8. الـ + في JavaScript بتعمل جمع أرقام أو دمج نصوص حسب النوع. (MDN: Addition operator)\nالحل: Number(a) + Number(b).\nاتخدعت قبل كده بقيمة جاية من input؟\n#JavaScript #Programming #Coding #Beginners #Neo #tricky_job"
+    caption: "#39_tricky_job\nجمع رقمين بيدّي 53؟\nBASIC PROGRAMMING\nقيمة الـ input دايمًا string، والـ + مع string بتعمل concatenation: \"5\" + \"3\" بـ \"53\" مش 8. الـ + في JavaScript بتعمل جمع أرقام أو دمج نصوص حسب النوع. (MDN: Addition operator)\nالحل: Number(a) + Number(b).\nاتخدعت قبل كده بقيمة جاية من input؟\n#JavaScript #Programming #Coding #Beginners #Neo #tricky_job"
   },
   {
     "id": "post40",
@@ -351,7 +351,7 @@ const POSTS = [
     "date": "الأربعاء 30 ديسمبر · 12:00 ظهرًا",
     "video": "videos/post40.mp4",
     "poster": "videos/post40.jpg",
-    "caption": "#40_tricky_job\nضغطت على الزرار والرقم ما اتغيرش على الشاشة؟\nFLUTTER | مستوى: مبتدئ\ncounter++ بيغيّر المتغير في الذاكرة بس، لكن Flutter مش عارف إن في حاجة اتغيرت فمش بيعيد رسم الشاشة. حسب docs.flutter.dev/ui/interactivity، setState هي اللي بتقول للـ framework يعمل build تاني.\nالحل: حط التعديل جوه setState(() { counter++; }) في StatefulWidget.\nانت بتستخدم إيه لإدارة الـ state في مشاريعك؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#40_tricky_job\nضغطت على الزرار والرقم ما اتغيرش على الشاشة؟\nFLUTTER\ncounter++ بيغيّر المتغير في الذاكرة بس، لكن Flutter مش عارف إن في حاجة اتغيرت فمش بيعيد رسم الشاشة. حسب docs.flutter.dev/ui/interactivity، setState هي اللي بتقول للـ framework يعمل build تاني.\nالحل: حط التعديل جوه setState(() { counter++; }) في StatefulWidget.\nانت بتستخدم إيه لإدارة الـ state في مشاريعك؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post41",
@@ -360,7 +360,7 @@ const POSTS = [
     "date": "الخميس 31 ديسمبر · 12:00 ظهرًا",
     "video": "videos/post41.mp4",
     "poster": "videos/post41.jpg",
-    "caption": "#41_tricky_job\nشريط أصفر وأسود في الـ Row؟\nFLUTTER | مستوى: مبتدئ\nالـ Row عرضه محدود (360 مثلا)، والـ Text الطويل محتاج مساحة أكبر، فبيحصل RenderFlex overflowed. المصدر: docs.flutter.dev/testing/common-errors.\nالحل: لف الـ Text بـ Expanded عشان ياخد المساحة المتبقية، أو استخدم overflow: TextOverflow.ellipsis.\nمرّ عليك الشريط ده قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#41_tricky_job\nشريط أصفر وأسود في الـ Row؟\nFLUTTER\nالـ Row عرضه محدود (360 مثلا)، والـ Text الطويل محتاج مساحة أكبر، فبيحصل RenderFlex overflowed. المصدر: docs.flutter.dev/testing/common-errors.\nالحل: لف الـ Text بـ Expanded عشان ياخد المساحة المتبقية، أو استخدم overflow: TextOverflow.ellipsis.\nمرّ عليك الشريط ده قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post42",
@@ -369,7 +369,7 @@ const POSTS = [
     "date": "الجمعة 1 يناير · 12:00 ظهرًا",
     "video": "videos/post42.mp4",
     "poster": "videos/post42.jpg",
-    "caption": "#42_tricky_job\nغيرت القيمة وعملت hot reload ومفيش حاجة اتغيرت؟\nFLUTTER | مستوى: مبتدئ\nحسب docs.flutter.dev/tools/hot-reload، الـ hot reload مبيعيدش تشغيل main() ولا initState()، فالقيمة اللي اتحسبت في initState فضلت زي ما هي.\nالحل: اعمل hot restart (بيبدأ من الأول وبيصفّر الـ state).\nبتستخدم hot reload ولا hot restart أكتر؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#42_tricky_job\nغيرت القيمة وعملت hot reload ومفيش حاجة اتغيرت؟\nFLUTTER\nحسب docs.flutter.dev/tools/hot-reload، الـ hot reload مبيعيدش تشغيل main() ولا initState()، فالقيمة اللي اتحسبت في initState فضلت زي ما هي.\nالحل: اعمل hot restart (بيبدأ من الأول وبيصفّر الـ state).\nبتستخدم hot reload ولا hot restart أكتر؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post43",
@@ -378,7 +378,7 @@ const POSTS = [
     "date": "السبت 2 يناير · 12:00 ظهرًا",
     "video": "videos/post43.mp4",
     "poster": "videos/post43.jpg",
-    "caption": "#43_tricky_job\nfinal ولا const في Dart؟\nDART | مستوى: مبتدئ\nconst لازم قيمتها تكون معروفة وقت الـ compile. DateTime.now() بتتحسب وقت التشغيل، فـ const now = DateTime.now() هتدّي error. المصدر: dart.dev/language/variables.\nالحل: معروفة من الكود؟ const. جاية وقت التشغيل؟ final.\nكنت فاكر الفرق بينهم قبل ما تشوف الفيديو؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+    "caption": "#43_tricky_job\nfinal ولا const في Dart؟\nDART\nconst لازم قيمتها تكون معروفة وقت الـ compile. DateTime.now() بتتحسب وقت التشغيل، فـ const now = DateTime.now() هتدّي error. المصدر: dart.dev/language/variables.\nالحل: معروفة من الكود؟ const. جاية وقت التشغيل؟ final.\nكنت فاكر الفرق بينهم قبل ما تشوف الفيديو؟\n#Dart #Flutter #Programming #Neo #tricky_job"
   },
   {
     "id": "post44",
@@ -387,7 +387,7 @@ const POSTS = [
     "date": "الأحد 3 يناير · 12:00 ظهرًا",
     "video": "videos/post44.mp4",
     "poster": "videos/post44.jpg",
-    "caption": "#44_tricky_job\nليه setState بتضرب؟\nFLUTTER | مستوى: متوسط\nلو استنيت response (await) والمستخدم قفل الصفحة، الـ State بقى disposed، وsetState بعدها بتطلّع \"setState() called after dispose()\". حسب api.flutter.dev (State.mounted/setState)، setState مسموح بس لما mounted تكون true.\nالحل: بعد الـ await اكتب if (mounted) setState(...).\nحصلك الـ error ده في request بيتأخر؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#44_tricky_job\nليه setState بتضرب؟\nFLUTTER\nلو استنيت response (await) والمستخدم قفل الصفحة، الـ State بقى disposed، وsetState بعدها بتطلّع \"setState() called after dispose()\". حسب api.flutter.dev (State.mounted/setState)، setState مسموح بس لما mounted تكون true.\nالحل: بعد الـ await اكتب if (mounted) setState(...).\nحصلك الـ error ده في request بيتأخر؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post45",
@@ -396,7 +396,7 @@ const POSTS = [
     "date": "الاثنين 4 يناير · 12:00 ظهرًا",
     "video": "videos/post45.mp4",
     "poster": "videos/post45.jpg",
-    "caption": "#45_tricky_job\nerror بتطلع مع Image.asset؟\nFLUTTER | مستوى: مبتدئ\nالملف موجود في الفولدر بس Flutter مش بيشوف إلا الـ assets المسجلة في pubspec.yaml (docs.flutter.dev/ui/assets/assets-and-images).\nالحل: سجّل الصورة تحت flutter: assets:، وبعدها flutter pub get وrestart للتطبيق.\nوقعت في مشكلة المسافات في pubspec قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#45_tricky_job\nerror بتطلع مع Image.asset؟\nFLUTTER\nالملف موجود في الفولدر بس Flutter مش بيشوف إلا الـ assets المسجلة في pubspec.yaml (docs.flutter.dev/ui/assets/assets-and-images).\nالحل: سجّل الصورة تحت flutter: assets:، وبعدها flutter pub get وrestart للتطبيق.\nوقعت في مشكلة المسافات في pubspec قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post46",
@@ -405,7 +405,7 @@ const POSTS = [
     "date": "الثلاثاء 5 يناير · 12:00 ظهرًا",
     "video": "videos/post46.mp4",
     "poster": "videos/post46.jpg",
-    "caption": "#46_tricky_job\nRangeError في الـ loop؟\nDART | مستوى: مبتدئ\nالشرط i <= list.length بيخلي i يوصل 3 في list فيها 3 عناصر، وآخر index صالح هو 2. فبيطلع RangeError (api.flutter.dev RangeError).\nالحل: i < list.length، أو for (final item in list) من غير index خالص.\nبتفضل for العادي ولا for in؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+    "caption": "#46_tricky_job\nRangeError في الـ loop؟\nDART\nالشرط i <= list.length بيخلي i يوصل 3 في list فيها 3 عناصر، وآخر index صالح هو 2. فبيطلع RangeError (api.flutter.dev RangeError).\nالحل: i < list.length، أو for (final item in list) من غير index خالص.\nبتفضل for العادي ولا for in؟\n#Dart #Flutter #Programming #Neo #tricky_job"
   },
   {
     "id": "post47",
@@ -414,7 +414,7 @@ const POSTS = [
     "date": "الأربعاء 6 يناير · 12:00 ظهرًا",
     "video": "videos/post47.mp4",
     "poster": "videos/post47.jpg",
-    "caption": "#47_tricky_job\nSizedBox ولا Container؟\nFLUTTER | مستوى: مبتدئ\nContainer widget كبير بيجمع padding وcolor وconstraints وdecoration. لو عايز مسافة بس، SizedBox أخف وأوضح (api.flutter.dev SizedBox / Container).\nالحل: SizedBox(height: 16) للمسافات، Container لما تحتاج decoration أو padding.\nكنت بتستخدم Container للمسافات؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#47_tricky_job\nSizedBox ولا Container؟\nFLUTTER\nContainer widget كبير بيجمع padding وcolor وconstraints وdecoration. لو عايز مسافة بس، SizedBox أخف وأوضح (api.flutter.dev SizedBox / Container).\nالحل: SizedBox(height: 16) للمسافات، Container لما تحتاج decoration أو padding.\nكنت بتستخدم Container للمسافات؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post48",
@@ -423,7 +423,7 @@ const POSTS = [
     "date": "الخميس 7 يناير · 12:00 ظهرًا",
     "video": "videos/post48.mp4",
     "poster": "videos/post48.jpg",
-    "caption": "#48_tricky_job\nمش عارف تختار Stateless ولا Stateful؟\nFLUTTER | مستوى: مبتدئ\nالسؤال: الشاشة دي هتتغير بعد ما تتعرض؟ نص ثابت أو أيقونة يبقى StatelessWidget. counter أو checkbox أو input يبقى StatefulWidget مع State وsetState (docs.flutter.dev/ui/interactivity).\nالحل: ابدأ بـ Stateless، وخلّي Stateful للحاجات اللي بتتغير بس.\nبتبدأ بأنهي نوع لما تعمل widget جديد؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#48_tricky_job\nمش عارف تختار Stateless ولا Stateful؟\nFLUTTER\nالسؤال: الشاشة دي هتتغير بعد ما تتعرض؟ نص ثابت أو أيقونة يبقى StatelessWidget. counter أو checkbox أو input يبقى StatefulWidget مع State وsetState (docs.flutter.dev/ui/interactivity).\nالحل: ابدأ بـ Stateless، وخلّي Stateful للحاجات اللي بتتغير بس.\nبتبدأ بأنهي نوع لما تعمل widget جديد؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post49",
@@ -432,7 +432,7 @@ const POSTS = [
     "date": "الجمعة 8 يناير · 12:00 ظهرًا",
     "video": "videos/post49.mp4",
     "poster": "videos/post49.jpg",
-    "caption": "#49_tricky_job\nString? والـ null في Dart\nDART | مستوى: مبتدئ\nString من غير علامة سؤال عمرها ما تبقى null، لكن String? ممكن. عشان كده الـ compiler مش هيسمحلك تكتب name.length عليها (dart.dev/null-safety/understanding-null-safety).\nالحل: افحص الأول (if name != null) أو استخدم name?.length. علامة ! بتقع وقت التشغيل لو القيمة null.\nبتستخدم ! كتير ولا بتفحص الأول؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+    "caption": "#49_tricky_job\nString? والـ null في Dart\nDART\nString من غير علامة سؤال عمرها ما تبقى null، لكن String? ممكن. عشان كده الـ compiler مش هيسمحلك تكتب name.length عليها (dart.dev/null-safety/understanding-null-safety).\nالحل: افحص الأول (if name != null) أو استخدم name?.length. علامة ! بتقع وقت التشغيل لو القيمة null.\nبتستخدم ! كتير ولا بتفحص الأول؟\n#Dart #Flutter #Programming #Neo #tricky_job"
   },
   {
     "id": "post50",
@@ -441,7 +441,7 @@ const POSTS = [
     "date": "السبت 9 يناير · 12:00 ظهرًا",
     "video": "videos/post50.mp4",
     "poster": "videos/post50.jpg",
-    "caption": "#50_tricky_job\nليه 5 بتساوي \"5\" في JavaScript؟\nJAVASCRIPT | مستوى: مبتدئ\n== بتحوّل النوع قبل المقارنة فـ 5 == \"5\" بترجع true. === بتقارن النوع والقيمة (MDN: Equality comparisons and sameness).\nالحل: استخدم === دايما، و== بس لو عارف ليه.\nشفت bug بسبب == قبل كده؟\n#JavaScript #WebDev #Programming #Neo #tricky_job"
+    "caption": "#50_tricky_job\nليه 5 بتساوي \"5\" في JavaScript؟\nJAVASCRIPT\n== بتحوّل النوع قبل المقارنة فـ 5 == \"5\" بترجع true. === بتقارن النوع والقيمة (MDN: Equality comparisons and sameness).\nالحل: استخدم === دايما، و== بس لو عارف ليه.\nشفت bug بسبب == قبل كده؟\n#JavaScript #WebDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post51",
@@ -450,7 +450,7 @@ const POSTS = [
     "date": "الأحد 10 يناير · 12:00 ظهرًا",
     "video": "videos/post51.mp4",
     "poster": "videos/post51.jpg",
-    "caption": "#51_tricky_job\nmain ولا cross في Column؟\nFLUTTER | مستوى: مبتدئ\nفي الـ Column المحور الرئيسي رأسي، فـ mainAxisAlignment بيحرّك الولاد فوق وتحت. شمال ويمين ده crossAxisAlignment. في الـ Row بيتبدلوا (api.flutter.dev/flutter/widgets/Column-class.html).\nالحل: crossAxisAlignment: CrossAxisAlignment.start للشمال.\nبتفتكر الفرق ولا بتجرب لحد ما يظبط؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#51_tricky_job\nmain ولا cross في Column؟\nFLUTTER\nفي الـ Column المحور الرئيسي رأسي، فـ mainAxisAlignment بيحرّك الولاد فوق وتحت. شمال ويمين ده crossAxisAlignment. في الـ Row بيتبدلوا (api.flutter.dev/flutter/widgets/Column-class.html).\nالحل: crossAxisAlignment: CrossAxisAlignment.start للشمال.\nبتفتكر الفرق ولا بتجرب لحد ما يظبط؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post52",
@@ -459,7 +459,7 @@ const POSTS = [
     "date": "الاثنين 11 يناير · 12:00 ظهرًا",
     "video": "videos/post52.mp4",
     "poster": "videos/post52.jpg",
-    "caption": "#52_tricky_job\nالـ state راحت للعنصر الغلط؟\nFLUTTER | مستوى: متوسط\nFlutter بيقارن الـ widget الجديد بالقديم بالنوع والـ key. من غير key، لو شلت عنصر من النص الـ state بتفضل في مكانها وبتبان على عنصر تاني (api.flutter.dev/flutter/widgets/Widget/key.html).\nالحل: اديه key، زي ValueKey(item.id).\nعملت list فيها checkboxes وحصلت لك المشكلة دي؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#52_tricky_job\nالـ state راحت للعنصر الغلط؟\nFLUTTER\nFlutter بيقارن الـ widget الجديد بالقديم بالنوع والـ key. من غير key، لو شلت عنصر من النص الـ state بتفضل في مكانها وبتبان على عنصر تاني (api.flutter.dev/flutter/widgets/Widget/key.html).\nالحل: اديه key، زي ValueKey(item.id).\nعملت list فيها checkboxes وحصلت لك المشكلة دي؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post53",
@@ -468,7 +468,7 @@ const POSTS = [
     "date": "الثلاثاء 12 يناير · 12:00 ظهرًا",
     "video": "videos/post53.mp4",
     "poster": "videos/post53.jpg",
-    "caption": "#53_tricky_job\nTextEditingController محتاج dispose؟\nFLUTTER | مستوى: مبتدئ\nالـ controller بيمسك resources، ولما الصفحة تتقفل لازم تقفله بنفسك. الـ docs بتفكّر بكده (api.flutter.dev/flutter/widgets/TextEditingController-class.html).\nالحل: override لـ dispose، وجواها controller.dispose() وبعدها super.dispose().\nبتنسى dispose أحيانا ولا بتكتبها أول ما تعمل controller؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#53_tricky_job\nTextEditingController محتاج dispose؟\nFLUTTER\nالـ controller بيمسك resources، ولما الصفحة تتقفل لازم تقفله بنفسك. الـ docs بتفكّر بكده (api.flutter.dev/flutter/widgets/TextEditingController-class.html).\nالحل: override لـ dispose، وجواها controller.dispose() وبعدها super.dispose().\nبتنسى dispose أحيانا ولا بتكتبها أول ما تعمل controller؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post54",
@@ -477,7 +477,7 @@ const POSTS = [
     "date": "الأربعاء 13 يناير · 12:00 ظهرًا",
     "video": "videos/post54.mp4",
     "poster": "videos/post54.jpg",
-    "caption": "#54_tricky_job\nadd على List في Dart بتضرب؟\nDART | مستوى: مبتدئ\nList.filled بتعمل list طولها ثابت (fixed-length) بشكل افتراضي، فـ add بترمي UnsupportedError (api.flutter.dev/flutter/dart-core/List/List.filled.html).\nالحل: List.filled(3, 0, growable: true)، أو list فاضية <int>[] وبعدها add.\nكنت فاكر إن كل list في Dart بتكبر؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+    "caption": "#54_tricky_job\nadd على List في Dart بتضرب؟\nDART\nList.filled بتعمل list طولها ثابت (fixed-length) بشكل افتراضي، فـ add بترمي UnsupportedError (api.flutter.dev/flutter/dart-core/List/List.filled.html).\nالحل: List.filled(3, 0, growable: true)، أو list فاضية <int>[] وبعدها add.\nكنت فاكر إن كل list في Dart بتكبر؟\n#Dart #Flutter #Programming #Neo #tricky_job"
   },
   {
     "id": "post55",
@@ -486,7 +486,7 @@ const POSTS = [
     "date": "الخميس 14 يناير · 12:00 ظهرًا",
     "video": "videos/post55.mp4",
     "poster": "videos/post55.jpg",
-    "caption": "#55_tricky_job\nrequired في named parameters\nDART | مستوى: مبتدئ\nالـ named parameters اختيارية إلا لو كتبت required. من غير required ومن غير default، لازم النوع يقبل null، وإلا الـ compiler يرفض (dart.dev/language/functions).\nالحل: required String name. وده نفس required this.title اللي بتشوفه في الـ widgets.\nبتستخدم required في كل constructor ولا بتسيبها اختيارية؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+    "caption": "#55_tricky_job\nrequired في named parameters\nDART\nالـ named parameters اختيارية إلا لو كتبت required. من غير required ومن غير default، لازم النوع يقبل null، وإلا الـ compiler يرفض (dart.dev/language/functions).\nالحل: required String name. وده نفس required this.title اللي بتشوفه في الـ widgets.\nبتستخدم required في كل constructor ولا بتسيبها اختيارية؟\n#Dart #Flutter #Programming #Neo #tricky_job"
   },
   {
     "id": "post56",
@@ -495,7 +495,7 @@ const POSTS = [
     "date": "الجمعة 15 يناير · 12:00 ظهرًا",
     "video": "videos/post56.mp4",
     "poster": "videos/post56.jpg",
-    "caption": "#56_tricky_job\nعايز مسافة جوه الـ Container وكتبت margin؟\nFLUTTER | مستوى: مبتدئ\nالـ Container بيحط الـ padding حوالين الـ child جوه، وبعدين الـ margin حوالين الـ Container نفسه برّه (api.flutter.dev/flutter/widgets/Container-class.html). فاللون بيمتد مع الـ padding ومش بيدخل في الـ margin.\nالحل: مسافة جوه الخلفية؟ padding. مسافة بين عنصرين؟ margin.\nبتفتكر الفرق ولا بتجرب؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#56_tricky_job\nعايز مسافة جوه الـ Container وكتبت margin؟\nFLUTTER\nالـ Container بيحط الـ padding حوالين الـ child جوه، وبعدين الـ margin حوالين الـ Container نفسه برّه (api.flutter.dev/flutter/widgets/Container-class.html). فاللون بيمتد مع الـ padding ومش بيدخل في الـ margin.\nالحل: مسافة جوه الخلفية؟ padding. مسافة بين عنصرين؟ margin.\nبتفتكر الفرق ولا بتجرب؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post57",
@@ -504,7 +504,7 @@ const POSTS = [
     "date": "السبت 16 يناير · 12:00 ظهرًا",
     "video": "videos/post57.mp4",
     "poster": "videos/post57.jpg",
-    "caption": "#57_tricky_job\n$user.name بتطبع حاجة غلط في Dart؟\nDART | مستوى: مبتدئ\n$user من غير أقواس بياخد الـ identifier بس، فبيطلع toString بتاع الـ object (Instance of 'User') وبعده .name كنص عادي (dart.dev/language/built-in-types).\nالحل: ${user.name} لأي expression. الأقواس اختيارية للاسم البسيط بس.\nحصلك الموضوع ده قبل كده؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+    "caption": "#57_tricky_job\n$user.name بتطبع حاجة غلط في Dart؟\nDART\n$user من غير أقواس بياخد الـ identifier بس، فبيطلع toString بتاع الـ object (Instance of 'User') وبعده .name كنص عادي (dart.dev/language/built-in-types).\nالحل: ${user.name} لأي expression. الأقواس اختيارية للاسم البسيط بس.\nحصلك الموضوع ده قبل كده؟\n#Dart #Flutter #Programming #Neo #tricky_job"
   },
   {
     "id": "post58",
@@ -513,7 +513,7 @@ const POSTS = [
     "date": "الأحد 17 يناير · 12:00 ظهرًا",
     "video": "videos/post58.mp4",
     "poster": "videos/post58.jpg",
-    "caption": "#58_tricky_job\ninput() بترجع نص في Python\nPYTHON | مستوى: مبتدئ\ninput بتقرا سطر وترجّعه كنص (str) حتى لو كتبت رقم، فـ age + 1 بتدّي TypeError (docs.python.org/3/library/functions.html).\nالحل: age = int(input(\"age? \")).\nاتعرضت للـ error ده في أول مشروع ليك؟\n#Python #Programming #Neo #tricky_job"
+    "caption": "#58_tricky_job\ninput() بترجع نص في Python\nPYTHON\ninput بتقرا سطر وترجّعه كنص (str) حتى لو كتبت رقم، فـ age + 1 بتدّي TypeError (docs.python.org/3/library/functions.html).\nالحل: age = int(input(\"age? \")).\nاتعرضت للـ error ده في أول مشروع ليك؟\n#Python #Programming #Neo #tricky_job"
   },
   {
     "id": "post59",
@@ -522,7 +522,7 @@ const POSTS = [
     "date": "الاثنين 18 يناير · 12:00 ظهرًا",
     "video": "videos/post59.mp4",
     "poster": "videos/post59.jpg",
-    "caption": "#59_tricky_job\nconst array وبتعدّل عليها في JavaScript؟\nJAVASCRIPT | مستوى: مبتدئ\nconst بتمنع إعادة التعيين بس، مش تعديل المحتوى. items.push(3) شغالة، لكن items = [9] بتدّي TypeError (MDN: const).\nالحل: لو عايز تمنع التعديل استخدم Object.freeze.\nكنت فاكر const بتجمّد القيمة؟\n#JavaScript #WebDev #Programming #Neo #tricky_job"
+    "caption": "#59_tricky_job\nconst array وبتعدّل عليها في JavaScript؟\nJAVASCRIPT\nconst بتمنع إعادة التعيين بس، مش تعديل المحتوى. items.push(3) شغالة، لكن items = [9] بتدّي TypeError (MDN: const).\nالحل: لو عايز تمنع التعديل استخدم Object.freeze.\nكنت فاكر const بتجمّد القيمة؟\n#JavaScript #WebDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post60",
@@ -531,7 +531,7 @@ const POSTS = [
     "date": "الثلاثاء 19 يناير · 12:00 ظهرًا",
     "video": "videos/post60.mp4",
     "poster": "videos/post60.jpg",
-    "caption": "#60_tricky_job\nlate بتقع التطبيق في Dart؟\nDART | مستوى: متوسط\nlate بتقول للـ compiler إنك هتديه قيمة بعدين، ولو قريت المتغير قبل كده بيطلع runtime error (LateInitializationError) (dart.dev/language/variables).\nالحل: ادّيله قيمة قبل أول استخدام (زي initState)، أو خليه nullable وافحصه.\nبتستخدم late كتير؟\n#Dart #Flutter #Programming #Neo #tricky_job"
+    "caption": "#60_tricky_job\nlate بتقع التطبيق في Dart؟\nDART\nlate بتقول للـ compiler إنك هتديه قيمة بعدين، ولو قريت المتغير قبل كده بيطلع runtime error (LateInitializationError) (dart.dev/language/variables).\nالحل: ادّيله قيمة قبل أول استخدام (زي initState)، أو خليه nullable وافحصه.\nبتستخدم late كتير؟\n#Dart #Flutter #Programming #Neo #tricky_job"
   },
   {
     "id": "post61",
@@ -540,7 +540,7 @@ const POSTS = [
     "date": "الأربعاء 20 يناير · 12:00 ظهرًا",
     "video": "videos/post61.mp4",
     "poster": "videos/post61.jpg",
-    "caption": "#61_tricky_job\nالـ request بتتبعت تاني مع كل rebuild؟\nFLUTTER | مستوى: متوسط\nلو عملت الـ future جوه build، كل rebuild للـ parent بيبدأ المهمة من الأول. الـ docs بتقول الـ future لازم يتعمل قبل كده (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: خزّنه في متغير في initState ومرّره للـ FutureBuilder.\nبتعمل الـ future فين عادة؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#61_tricky_job\nالـ request بتتبعت تاني مع كل rebuild؟\nFLUTTER\nلو عملت الـ future جوه build، كل rebuild للـ parent بيبدأ المهمة من الأول. الـ docs بتقول الـ future لازم يتعمل قبل كده (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: خزّنه في متغير في initState ومرّره للـ FutureBuilder.\nبتعمل الـ future فين عادة؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post62",
@@ -549,7 +549,7 @@ const POSTS = [
     "date": "الخميس 21 يناير · 12:00 ظهرًا",
     "video": "videos/post62.mp4",
     "poster": "videos/post62.jpg",
-    "caption": "#62_tricky_job\nالـ while loop مش بتقف؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ while بتنفّذ طول ما الشرط صح (docs.python.org/3/tutorial/introduction.html). لو المتغير اللي في الشرط ما اتغيرش جوه الـ loop، الشرط يفضل صح للأبد.\nالحل: حدّث المتغير جوه الـ loop: a = a + 1.\nعملت infinite loop بالغلط قبل كده؟\n#Programming #Python #Neo #tricky_job"
+    "caption": "#62_tricky_job\nالـ while loop مش بتقف؟\nBASIC PROGRAMMING\nالـ while بتنفّذ طول ما الشرط صح (docs.python.org/3/tutorial/introduction.html). لو المتغير اللي في الشرط ما اتغيرش جوه الـ loop، الشرط يفضل صح للأبد.\nالحل: حدّث المتغير جوه الـ loop: a = a + 1.\nعملت infinite loop بالغلط قبل كده؟\n#Programming #Python #Neo #tricky_job"
   },
   {
     "id": "post63",
@@ -558,7 +558,7 @@ const POSTS = [
     "date": "الجمعة 22 يناير · 12:00 ظهرًا",
     "video": "videos/post63.mp4",
     "poster": "videos/post63.jpg",
-    "caption": "#63_tricky_job\nTextField جوه Row وبيطلع error؟\nFLUTTER | مستوى: مبتدئ\nالـ Row بتدّي ولادها عرض مفتوح، والـ TextField عايز أقصى عرض، فبيطلع \"InputDecorator cannot have an unbounded width\" (docs.flutter.dev/testing/common-errors).\nالحل: لف الـ TextField بـ Expanded.\nوقعت في الـ error ده قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
+    "caption": "#63_tricky_job\nTextField جوه Row وبيطلع error؟\nFLUTTER\nالـ Row بتدّي ولادها عرض مفتوح، والـ TextField عايز أقصى عرض، فبيطلع \"InputDecorator cannot have an unbounded width\" (docs.flutter.dev/testing/common-errors).\nالحل: لف الـ TextField بـ Expanded.\nوقعت في الـ error ده قبل كده؟\n#Flutter #Dart #MobileDev #Programming #Neo #tricky_job"
   },
   {
     "id": "post64",
@@ -567,7 +567,7 @@ const POSTS = [
     "date": "السبت 23 يناير · 12:00 ظهرًا",
     "video": "videos/post64.mp4",
     "poster": "videos/post64.jpg",
-    "caption": "#64_tricky_job\nmap() مش بتنفّذ على طول؟\nFLUTTER | مستوى: مبتدئ\nفي Dart الـ map() بترجّع Iterable lazy، يعني الكود جواها مش بيشتغل إلا لما تعدّي عليها. الـ docs: api.flutter.dev/flutter/dart-core/Iterable/map.html\nالحل: كلّم toList() لو عايز النتيجة تتنفّذ وتتخزّن.\nهل جرّبت تطبع map() وطلعلك حاجة غريبة؟\n#Flutter #Dart #FlutterDev #Programming #CodingTips #Neo #tricky_job"
+    "caption": "#64_tricky_job\nmap() مش بتنفّذ على طول؟\nFLUTTER\nفي Dart الـ map() بترجّع Iterable lazy، يعني الكود جواها مش بيشتغل إلا لما تعدّي عليها. الـ docs: api.flutter.dev/flutter/dart-core/Iterable/map.html\nالحل: كلّم toList() لو عايز النتيجة تتنفّذ وتتخزّن.\nهل جرّبت تطبع map() وطلعلك حاجة غريبة؟\n#Flutter #Dart #FlutterDev #Programming #CodingTips #Neo #tricky_job"
   },
   {
     "id": "post65",
@@ -576,7 +576,7 @@ const POSTS = [
     "date": "الأحد 24 يناير · 12:00 ظهرًا",
     "video": "videos/post65.mp4",
     "poster": "videos/post65.jpg",
-    "caption": "#65_tricky_job\nليه تغيير حرف في string بيدّي error؟\nPYTHON | مستوى: مبتدئ\nالـ strings في Python immutable، مينفعش تعدّل حرف جواها. الـ docs: docs.python.org/3/tutorial/introduction.html\nالحل: اعمل string جديد بالـ slicing أو replace().\nكنت عارف إن الـ string مينفعش يتعدّل؟\n#Python #LearnPython #Programming #CodingTips #Developer #Neo #tricky_job"
+    "caption": "#65_tricky_job\nليه تغيير حرف في string بيدّي error؟\nPYTHON\nالـ strings في Python immutable، مينفعش تعدّل حرف جواها. الـ docs: docs.python.org/3/tutorial/introduction.html\nالحل: اعمل string جديد بالـ slicing أو replace().\nكنت عارف إن الـ string مينفعش يتعدّل؟\n#Python #LearnPython #Programming #CodingTips #Developer #Neo #tricky_job"
   },
   {
     "id": "post66",
@@ -585,7 +585,7 @@ const POSTS = [
     "date": "الاثنين 25 يناير · 12:00 ظهرًا",
     "video": "videos/post66.mp4",
     "poster": "videos/post66.jpg",
-    "caption": "#66_tricky_job\nليه NaN مش بيساوي نفسه؟\nJAVASCRIPT | مستوى: مبتدئ\nNaN هي القيمة الوحيدة في JS اللي مش بتساوي نفسها، فـ NaN === NaN بترجّع false. الـ docs: developer.mozilla.org (صفحة NaN)\nالحل: استخدم Number.isNaN(x) للفحص.\nقابلتك المشكلة دي قبل كده؟\n#JavaScript #JS #WebDev #Programming #CodingTips #Neo #tricky_job"
+    "caption": "#66_tricky_job\nليه NaN مش بيساوي نفسه؟\nJAVASCRIPT\nNaN هي القيمة الوحيدة في JS اللي مش بتساوي نفسها، فـ NaN === NaN بترجّع false. الـ docs: developer.mozilla.org (صفحة NaN)\nالحل: استخدم Number.isNaN(x) للفحص.\nقابلتك المشكلة دي قبل كده؟\n#JavaScript #JS #WebDev #Programming #CodingTips #Neo #tricky_job"
   },
   {
     "id": "post67",
@@ -594,7 +594,7 @@ const POSTS = [
     "date": "الثلاثاء 26 يناير · 12:00 ظهرًا",
     "video": "videos/post67.mp4",
     "poster": "videos/post67.jpg",
-    "caption": "#67_tricky_job\nExpanded ولا Flexible؟\nFLUTTER | مستوى: مبتدئ\nExpanded بيجبر الـ child يملا المساحة (tight)، أما Flexible فالـ fit بتاعه loose بشكل افتراضي، يعني الـ child ياخد اللي محتاجه بس. الـ docs: api.flutter.dev/flutter/widgets/Flexible-class.html\nالحل: لو مش عايز الـ child يتمدّد، استخدم Flexible.\nبتستخدم أنهي واحد أكتر؟\n#Flutter #Dart #FlutterDev #Widgets #CodingTips #Neo #tricky_job"
+    "caption": "#67_tricky_job\nExpanded ولا Flexible؟\nFLUTTER\nExpanded بيجبر الـ child يملا المساحة (tight)، أما Flexible فالـ fit بتاعه loose بشكل افتراضي، يعني الـ child ياخد اللي محتاجه بس. الـ docs: api.flutter.dev/flutter/widgets/Flexible-class.html\nالحل: لو مش عايز الـ child يتمدّد، استخدم Flexible.\nبتستخدم أنهي واحد أكتر؟\n#Flutter #Dart #FlutterDev #Widgets #CodingTips #Neo #tricky_job"
   },
   {
     "id": "post68",
@@ -603,7 +603,7 @@ const POSTS = [
     "date": "الأربعاء 27 يناير · 12:00 ظهرًا",
     "video": "videos/post68.mp4",
     "poster": "videos/post68.jpg",
-    "caption": "#68_tricky_job\nليه range بتقف قبل الرقم؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nفي Python الرقم الأخير في range مش جزء من الـ sequence أبدًا، فـ range(5) بتدّي 0 لحد 4. الـ docs: docs.python.org/3/tutorial/controlflow.html\nالحل: لو عايز توصل لـ 5 اكتب range(1, 6).\nوقعت في الغلطة دي قبل كده؟\n#Python #LearnToCode #Programming #CodingTips #Beginners #Neo #tricky_job"
+    "caption": "#68_tricky_job\nليه range بتقف قبل الرقم؟\nBASIC PROGRAMMING\nفي Python الرقم الأخير في range مش جزء من الـ sequence أبدًا، فـ range(5) بتدّي 0 لحد 4. الـ docs: docs.python.org/3/tutorial/controlflow.html\nالحل: لو عايز توصل لـ 5 اكتب range(1, 6).\nوقعت في الغلطة دي قبل كده؟\n#Python #LearnToCode #Programming #CodingTips #Beginners #Neo #tricky_job"
   },
   {
     "id": "post69",
@@ -612,7 +612,7 @@ const POSTS = [
     "date": "الخميس 28 يناير · 12:00 ظهرًا",
     "video": "videos/post69.mp4",
     "poster": "videos/post69.jpg",
-    "caption": "#69_tricky_job\nالقسمة في Dart بتدّي كسر؟\nDART | مستوى: مبتدئ\nفي Dart الـ / بترجّع double دايمًا، فـ 10 / 4 = 2.5، والـ ~/ هي القسمة الصحيحة. الـ docs: dart.dev/language/operators\nالحل: استخدم ~/ لو عايز int.\nكنت فاكر إن / بتدّي int؟\n#Dart #Flutter #Programming #CodingTips #LearnDart #Neo #tricky_job"
+    "caption": "#69_tricky_job\nالقسمة في Dart بتدّي كسر؟\nDART\nفي Dart الـ / بترجّع double دايمًا، فـ 10 / 4 = 2.5، والـ ~/ هي القسمة الصحيحة. الـ docs: dart.dev/language/operators\nالحل: استخدم ~/ لو عايز int.\nكنت فاكر إن / بتدّي int؟\n#Dart #Flutter #Programming #CodingTips #LearnDart #Neo #tricky_job"
   },
   {
     "id": "post70",
@@ -621,7 +621,7 @@ const POSTS = [
     "date": "الجمعة 29 يناير · 12:00 ظهرًا",
     "video": "videos/post70.mp4",
     "poster": "videos/post70.jpg",
-    "caption": "#70_tricky_job\nInkWell من غير ripple؟\nFLUTTER | مستوى: متوسط\nالـ ripple بتترسم على الـ Material، ولو الـ Container لونه opaque فوقها بيخبّي الـ splash. الـ docs: api.flutter.dev/flutter/material/InkWell-class.html\nالحل: استخدم Ink(color: ...) بدل Container.\nاتعرضتلك المشكلة دي؟\n#Flutter #Dart #FlutterDev #Widgets #UIDesign #Neo #tricky_job"
+    "caption": "#70_tricky_job\nInkWell من غير ripple؟\nFLUTTER\nالـ ripple بتترسم على الـ Material، ولو الـ Container لونه opaque فوقها بيخبّي الـ splash. الـ docs: api.flutter.dev/flutter/material/InkWell-class.html\nالحل: استخدم Ink(color: ...) بدل Container.\nاتعرضتلك المشكلة دي؟\n#Flutter #Dart #FlutterDev #Widgets #UIDesign #Neo #tricky_job"
   },
   {
     "id": "post71",
@@ -630,7 +630,7 @@ const POSTS = [
     "date": "السبت 30 يناير · 12:00 ظهرًا",
     "video": "videos/post71.mp4",
     "poster": "videos/post71.jpg",
-    "caption": "#71_tricky_job\n?? و ??= في Dart\nDART | مستوى: مبتدئ\n?? بترجّع القيمة الافتراضية لو الطرف الأول null، و ??= بتعمل assign بس لو المتغير null. الـ docs: dart.dev/language/operators\nالحل: name ?? \"guest\" بدل if/else طويلة.\nبتستخدم ??= قبل كده؟\n#Dart #Flutter #NullSafety #Programming #CodingTips #Neo #tricky_job"
+    "caption": "#71_tricky_job\n?? و ??= في Dart\nDART\n?? بترجّع القيمة الافتراضية لو الطرف الأول null، و ??= بتعمل assign بس لو المتغير null. الـ docs: dart.dev/language/operators\nالحل: name ?? \"guest\" بدل if/else طويلة.\nبتستخدم ??= قبل كده؟\n#Dart #Flutter #NullSafety #Programming #CodingTips #Neo #tricky_job"
   },
   {
     "id": "post72",
@@ -639,7 +639,7 @@ const POSTS = [
     "date": "الأحد 31 يناير · 12:00 ظهرًا",
     "video": "videos/post72.mp4",
     "poster": "videos/post72.jpg",
-    "caption": "#72_tricky_job\nمقارنة الـ List بتدّي false؟\nDART | مستوى: مبتدئ\nاتنين list بنفس العناصر، بس كل واحدة object لوحدها، والـ == بتقارن الـ object مش المحتوى. الـ docs: api.flutter.dev/flutter/foundation/listEquals.html (بتقارن العناصر واحد واحد)\nالحل: listEquals في Flutter، أو ListEquality من package collection.\nوقعت في المقارنة دي قبل كده؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
+    "caption": "#72_tricky_job\nمقارنة الـ List بتدّي false؟\nDART\nاتنين list بنفس العناصر، بس كل واحدة object لوحدها، والـ == بتقارن الـ object مش المحتوى. الـ docs: api.flutter.dev/flutter/foundation/listEquals.html (بتقارن العناصر واحد واحد)\nالحل: listEquals في Flutter، أو ListEquality من package collection.\nوقعت في المقارنة دي قبل كده؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
   },
   {
     "id": "post73",
@@ -648,7 +648,7 @@ const POSTS = [
     "date": "الاثنين 1 فبراير · 12:00 ظهرًا",
     "video": "videos/post73.mp4",
     "poster": "videos/post73.jpg",
-    "caption": "#73_tricky_job\nالـ list بتفتكر القديم؟\nPYTHON | مستوى: متوسط\nالـ default value بيتحسب مرة واحدة بس وقت تعريف الـ function، فلو list فاضية بتتشارك بين كل النداءات. الـ docs: docs.python.org/3/tutorial/controlflow.html (\"The default value is evaluated only once\")\nالحل: خلّي الـ default يبقى None، واعمل list جديدة جوه الـ function.\nشفت الغلطة دي قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#73_tricky_job\nالـ list بتفتكر القديم؟\nPYTHON\nالـ default value بيتحسب مرة واحدة بس وقت تعريف الـ function، فلو list فاضية بتتشارك بين كل النداءات. الـ docs: docs.python.org/3/tutorial/controlflow.html (\"The default value is evaluated only once\")\nالحل: خلّي الـ default يبقى None، واعمل list جديدة جوه الـ function.\nشفت الغلطة دي قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post74",
@@ -657,7 +657,7 @@ const POSTS = [
     "date": "الثلاثاء 2 فبراير · 12:00 ظهرًا",
     "video": "videos/post74.mp4",
     "poster": "videos/post74.jpg",
-    "caption": "#74_tricky_job\nالكسور في JS مش دقيقة؟\nJAVASCRIPT | مستوى: مبتدئ\n0.1 + 0.2 بتطلع 0.30000000000000004 لأن الأرقام بتتخزن binary وبعض الكسور مش بالظبط. الـ docs: developer.mozilla.org (صفحة Number.EPSILON)\nالحل: قارن الفرق مع Number.EPSILON بدل ===، أو toFixed للعرض بس.\nقارنت كسور بـ === قبل كده؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#74_tricky_job\nالكسور في JS مش دقيقة؟\nJAVASCRIPT\n0.1 + 0.2 بتطلع 0.30000000000000004 لأن الأرقام بتتخزن binary وبعض الكسور مش بالظبط. الـ docs: developer.mozilla.org (صفحة Number.EPSILON)\nالحل: قارن الفرق مع Number.EPSILON بدل ===، أو toFixed للعرض بس.\nقارنت كسور بـ === قبل كده؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post75",
@@ -666,7 +666,7 @@ const POSTS = [
     "date": "الأربعاء 3 فبراير · 12:00 ظهرًا",
     "video": "videos/post75.mp4",
     "poster": "videos/post75.jpg",
-    "caption": "#75_tricky_job\nالمحتوى تحت النوتش؟\nFLUTTER | مستوى: مبتدئ\nالـ Column بتبدأ من حافة الشاشة، والـ notch وشريط الحالة بياخدوا مكان. الـ docs: api.flutter.dev/flutter/widgets/SafeArea-class.html (بتحط padding عشان تتفادى حاجات الـ OS)\nالحل: لف الـ body بـ SafeArea.\nبتنسى SafeArea ولا بتحطها دايمًا؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#75_tricky_job\nالمحتوى تحت النوتش؟\nFLUTTER\nالـ Column بتبدأ من حافة الشاشة، والـ notch وشريط الحالة بياخدوا مكان. الـ docs: api.flutter.dev/flutter/widgets/SafeArea-class.html (بتحط padding عشان تتفادى حاجات الـ OS)\nالحل: لف الـ body بـ SafeArea.\nبتنسى SafeArea ولا بتحطها دايمًا؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post76",
@@ -675,7 +675,7 @@ const POSTS = [
     "date": "الخميس 4 فبراير · 12:00 ظهرًا",
     "video": "videos/post76.mp4",
     "poster": "videos/post76.jpg",
-    "caption": "#76_tricky_job\nالـ function ما اتندهتش؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nand وor بيوقفوا بدري (short-circuit): التاني مش بيتقيّم لو النتيجة اتحددت. الـ docs: docs.python.org/3/library/stdtypes.html (\"only evaluates the second argument if the first one is false/true\")\nالحل: لو الـ function لازم تشتغل، نادِها قبل الشرط.\nكنت عارف إن and بتتخطى التاني؟\n#Neo #tricky_job #Python #Programming #CodingTips"
+    "caption": "#76_tricky_job\nالـ function ما اتندهتش؟\nBASIC PROGRAMMING\nand وor بيوقفوا بدري (short-circuit): التاني مش بيتقيّم لو النتيجة اتحددت. الـ docs: docs.python.org/3/library/stdtypes.html (\"only evaluates the second argument if the first one is false/true\")\nالحل: لو الـ function لازم تشتغل، نادِها قبل الشرط.\nكنت عارف إن and بتتخطى التاني؟\n#Neo #tricky_job #Python #Programming #CodingTips"
   },
   {
     "id": "post77",
@@ -684,7 +684,7 @@ const POSTS = [
     "date": "الجمعة 5 فبراير · 12:00 ظهرًا",
     "video": "videos/post77.mp4",
     "poster": "videos/post77.jpg",
-    "caption": "#77_tricky_job\nvar ولا dynamic؟\nDART | مستوى: مبتدئ\nvar بيحدد النوع من أول قيمة ويقفله، وdynamic بيسيبه مفتوح بس بتخسر حماية الـ compiler. الـ docs: dart.dev/language/variables\nالحل: var أو نوع صريح، وdynamic في الحالات النادرة.\nبتستخدم أنهي واحد؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
+    "caption": "#77_tricky_job\nvar ولا dynamic؟\nDART\nvar بيحدد النوع من أول قيمة ويقفله، وdynamic بيسيبه مفتوح بس بتخسر حماية الـ compiler. الـ docs: dart.dev/language/variables\nالحل: var أو نوع صريح، وdynamic في الحالات النادرة.\nبتستخدم أنهي واحد؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
   },
   {
     "id": "post78",
@@ -693,7 +693,7 @@ const POSTS = [
     "date": "السبت 6 فبراير · 12:00 ظهرًا",
     "video": "videos/post78.mp4",
     "poster": "videos/post78.jpg",
-    "caption": "#78_tricky_job\nis ولا المقارنة؟\nPYTHON | مستوى: مبتدئ\n== بتقارن القيمة، وis بتقارن الـ object نفسه، فاتنين list متشابهين: == True بس is False. الـ docs: docs.python.org/3/reference/expressions.html (Literals and object identity)\nالحل: == للقيم، وis مع None بس.\nكنت بتستخدم is للمقارنة؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#78_tricky_job\nis ولا المقارنة؟\nPYTHON\n== بتقارن القيمة، وis بتقارن الـ object نفسه، فاتنين list متشابهين: == True بس is False. الـ docs: docs.python.org/3/reference/expressions.html (Literals and object identity)\nالحل: == للقيم، وis مع None بس.\nكنت بتستخدم is للمقارنة؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post79",
@@ -702,7 +702,7 @@ const POSTS = [
     "date": "الأحد 7 فبراير · 12:00 ظهرًا",
     "video": "videos/post79.mp4",
     "poster": "videos/post79.jpg",
-    "caption": "#79_tricky_job\nListView بتتقل؟\nFLUTTER | مستوى: مبتدئ\nListView بالـ children بتبني كل العناصر، أما ListView.builder فبيبني الظاهر بس وبيكمّل مع الـ scroll. الـ docs: api.flutter.dev/flutter/widgets/ListView-class.html (children بتتبني lazily)\nالحل: ListView.builder مع itemCount وitemBuilder.\nبتستخدم builder مع القوائم الكبيرة؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#79_tricky_job\nListView بتتقل؟\nFLUTTER\nListView بالـ children بتبني كل العناصر، أما ListView.builder فبيبني الظاهر بس وبيكمّل مع الـ scroll. الـ docs: api.flutter.dev/flutter/widgets/ListView-class.html (children بتتبني lazily)\nالحل: ListView.builder مع itemCount وitemBuilder.\nبتستخدم builder مع القوائم الكبيرة؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post80",
@@ -711,7 +711,7 @@ const POSTS = [
     "date": "الاثنين 8 فبراير · 12:00 ظهرًا",
     "video": "videos/post80.mp4",
     "poster": "videos/post80.jpg",
-    "caption": "#80_tricky_job\nالـ SnackBar مش بتظهر وبيطلع error؟\nFLUTTER | مستوى: مبتدئ\nلو ناديت Scaffold.of(context) جوه نفس الـ build اللي بيعمل الـ Scaffold، الـ context ده فوق الـ Scaffold مش جواه. التوثيق بيقول صريح إن الـ context بتاع الـ build ما ينفعش يتستخدم للوصول لـ Scaffold بيتعمل في نفس الـ function (api.flutter.dev/flutter/material/Scaffold/of.html)، والـ SnackBar بقت بتتعرض عن طريق ScaffoldMessenger مش Scaffold (api.flutter.dev/flutter/material/ScaffoldMessenger-class.html).\nالحل: ScaffoldMessenger.of(context).showSnackBar(...)، ولو محتاج الـ Scaffold نفسه لف الـ widget في Builder.\nشفت الـ error ده قبل كده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#80_tricky_job\nالـ SnackBar مش بتظهر وبيطلع error؟\nFLUTTER\nلو ناديت Scaffold.of(context) جوه نفس الـ build اللي بيعمل الـ Scaffold، الـ context ده فوق الـ Scaffold مش جواه. التوثيق بيقول صريح إن الـ context بتاع الـ build ما ينفعش يتستخدم للوصول لـ Scaffold بيتعمل في نفس الـ function (api.flutter.dev/flutter/material/Scaffold/of.html)، والـ SnackBar بقت بتتعرض عن طريق ScaffoldMessenger مش Scaffold (api.flutter.dev/flutter/material/ScaffoldMessenger-class.html).\nالحل: ScaffoldMessenger.of(context).showSnackBar(...)، ولو محتاج الـ Scaffold نفسه لف الـ widget في Builder.\nشفت الـ error ده قبل كده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post81",
@@ -720,7 +720,7 @@ const POSTS = [
     "date": "الثلاثاء 9 فبراير · 12:00 ظهرًا",
     "video": "videos/post81.mp4",
     "poster": "videos/post81.jpg",
-    "caption": "#81_tricky_job\nint.parse بترمي exception على input المستخدم؟\nDART | مستوى: مبتدئ\nint.parse بتفترض إن النص رقم صحيح، وأي حرف زيادة بترمي FormatException. الـ docs بتقول إن int.tryParse بترجع null في نفس الحالة اللي parse بترمي فيها FormatException (api.dart.dev/stable/dart-core/int/tryParse.html).\nالحل: int.tryParse للنص اللي جاي من المستخدم، وافحص null قبل ما تكمّل.\nبتستخدم parse ولا tryParse على الـ input؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
+    "caption": "#81_tricky_job\nint.parse بترمي exception على input المستخدم؟\nDART\nint.parse بتفترض إن النص رقم صحيح، وأي حرف زيادة بترمي FormatException. الـ docs بتقول إن int.tryParse بترجع null في نفس الحالة اللي parse بترمي فيها FormatException (api.dart.dev/stable/dart-core/int/tryParse.html).\nالحل: int.tryParse للنص اللي جاي من المستخدم، وافحص null قبل ما تكمّل.\nبتستخدم parse ولا tryParse على الـ input؟\n#Neo #tricky_job #Dart #Flutter #CodingTips"
   },
   {
     "id": "post82",
@@ -729,7 +729,7 @@ const POSTS = [
     "date": "الأربعاء 10 فبراير · 12:00 ظهرًا",
     "video": "videos/post82.mp4",
     "poster": "videos/post82.jpg",
-    "caption": "#82_tricky_job\nsort() بترجّع None؟\nPYTHON | مستوى: مبتدئ\nlist.sort() بتعدّل الليستة في مكانها وبترجّع None، والـ docs بتقولها صريح: \"It modifies the list in-place (and returns None to avoid confusion)\" (docs.python.org/3/howto/sorting.html). فلو كتبت nums = nums.sort() بتخزّن None بدل الليستة.\nالحل: nums.sort() لوحدها، أو sorted(nums) لو عايز ليستة جديدة.\nعملت nums = nums.sort() قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#82_tricky_job\nsort() بترجّع None؟\nPYTHON\nlist.sort() بتعدّل الليستة في مكانها وبترجّع None، والـ docs بتقولها صريح: \"It modifies the list in-place (and returns None to avoid confusion)\" (docs.python.org/3/howto/sorting.html). فلو كتبت nums = nums.sort() بتخزّن None بدل الليستة.\nالحل: nums.sort() لوحدها، أو sorted(nums) لو عايز ليستة جديدة.\nعملت nums = nums.sort() قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post83",
@@ -738,7 +738,7 @@ const POSTS = [
     "date": "الخميس 11 فبراير · 12:00 ظهرًا",
     "video": "videos/post83.mp4",
     "poster": "videos/post83.jpg",
-    "caption": "#83_tricky_job\nالشرط بيتقري بالترتيب؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ && بتقيّم من الشمال لليمين وبتوقف عند أول قيمة falsy. يعني لو حطيت user.name قبل user != null، الكود بيقرا name من null قبل ما الفحص يتنفّذ أصلاً (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_AND). نفس الفكرة في Python بـ and.\nالحل: الفحص الأول ودايماً على الشمال: user != null && user.name.\nبتحط الفحص قبل الاستخدام ولا بعده؟\n#Neo #tricky_job #Programming #JavaScript #Beginners"
+    "caption": "#83_tricky_job\nالشرط بيتقري بالترتيب؟\nBASIC PROGRAMMING\nالـ && بتقيّم من الشمال لليمين وبتوقف عند أول قيمة falsy. يعني لو حطيت user.name قبل user != null، الكود بيقرا name من null قبل ما الفحص يتنفّذ أصلاً (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_AND). نفس الفكرة في Python بـ and.\nالحل: الفحص الأول ودايماً على الشمال: user != null && user.name.\nبتحط الفحص قبل الاستخدام ولا بعده؟\n#Neo #tricky_job #Programming #JavaScript #Beginners"
   },
   {
     "id": "post84",
@@ -747,7 +747,7 @@ const POSTS = [
     "date": "الجمعة 12 فبراير · 12:00 ظهرًا",
     "video": "videos/post84.mp4",
     "poster": "videos/post84.jpg",
-    "caption": "#84_tricky_job\nزرار الرجوع بيتخطى الحماية؟\nFLUTTER | مستوى: متوسط\nWillPopScope اتشال من Flutter، والبديل PopScope، والـ onPopInvoked نفسه بقى deprecated لصالح onPopInvokedWithResult بعد 3.22 (api.flutter.dev/flutter/widgets/PopScope-class.html). اللي لسه ماسك الكود القديم بيلاقي تحذيرات ومش بياخد الـ callback الجديد.\nالحل: PopScope(canPop: false, onPopInvokedWithResult: ...) بدل WillPopScope.\nلسه بتستخدم WillPopScope؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#84_tricky_job\nزرار الرجوع بيتخطى الحماية؟\nFLUTTER\nWillPopScope اتشال من Flutter، والبديل PopScope، والـ onPopInvoked نفسه بقى deprecated لصالح onPopInvokedWithResult بعد 3.22 (api.flutter.dev/flutter/widgets/PopScope-class.html). اللي لسه ماسك الكود القديم بيلاقي تحذيرات ومش بياخد الـ callback الجديد.\nالحل: PopScope(canPop: false, onPopInvokedWithResult: ...) بدل WillPopScope.\nلسه بتستخدم WillPopScope؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post85",
@@ -756,7 +756,7 @@ const POSTS = [
     "date": "السبت 13 فبراير · 12:00 ظهرًا",
     "video": "videos/post85.mp4",
     "poster": "videos/post85.jpg",
-    "caption": "#85_tricky_job\nthis جوه arrow function بيطلع undefined؟\nJAVASCRIPT | مستوى: متوسط\nالـ arrow functions ملهاش this خاص بيها، بتاخد this من المكان اللي اتكتبت فيه. MDN: \"Arrow functions don't have their own bindings to this\" (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). فلو استخدمتها كـ method جوه object، this مش هتشاور على الـ object.\nالحل: method عادية أو class field لو محتاج this بتاع الـ object.\nبتحط arrow functions كـ methods؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
+    "caption": "#85_tricky_job\nthis جوه arrow function بيطلع undefined؟\nJAVASCRIPT\nالـ arrow functions ملهاش this خاص بيها، بتاخد this من المكان اللي اتكتبت فيه. MDN: \"Arrow functions don't have their own bindings to this\" (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). فلو استخدمتها كـ method جوه object، this مش هتشاور على الـ object.\nالحل: method عادية أو class field لو محتاج this بتاع الـ object.\nبتحط arrow functions كـ methods؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
   },
   {
     "id": "post86",
@@ -765,7 +765,7 @@ const POSTS = [
     "date": "الأحد 14 فبراير · 12:00 ظهرًا",
     "video": "videos/post86.mp4",
     "poster": "videos/post86.jpg",
-    "caption": "#86_tricky_job\ncount(column) بيعدّ ناقص؟\nSQL | مستوى: متوسط\ncount(*) بتعدّ الصفوف كلها، لكن count(column) بتعدّ الصفوف اللي القيمة فيها مش null. توثيق PostgreSQL بيقول بالحرف إن count(\"any\") بترجع عدد الصفوف اللي القيمة فيها not null (postgresql.org/docs/current/functions-aggregate.html). فأي عمود فيه NULLs بيطلع رقم أصغر من الحقيقة.\nالحل: count(*) لعدد الصفوف، وcount(col) بس لما تكون قاصد تعدّ القيم الموجودة.\nالفرق ده وقّعك في تقرير قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#86_tricky_job\ncount(column) بيعدّ ناقص؟\nSQL\ncount(*) بتعدّ الصفوف كلها، لكن count(column) بتعدّ الصفوف اللي القيمة فيها مش null. توثيق PostgreSQL بيقول بالحرف إن count(\"any\") بترجع عدد الصفوف اللي القيمة فيها not null (postgresql.org/docs/current/functions-aggregate.html). فأي عمود فيه NULLs بيطلع رقم أصغر من الحقيقة.\nالحل: count(*) لعدد الصفوف، وcount(col) بس لما تكون قاصد تعدّ القيم الموجودة.\nالفرق ده وقّعك في تقرير قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post87",
@@ -774,7 +774,7 @@ const POSTS = [
     "date": "الاثنين 15 فبراير · 12:00 ظهرًا",
     "video": "videos/post87.mp4",
     "poster": "videos/post87.jpg",
-    "caption": "#87_tricky_job\nالمتغير مش بيتحدث في الـ loop؟\nC | مستوى: متوسط\nفي روبوت، الـ ISR بتغيّر flag والـ loop مستنية تتغير. مع -O2 الـ compiler بيقرا المتغير مرة ويحتفظ بيه في register، فالـ loop مبتخلصش. cppreference: أي قراءة أو كتابة على متغير volatile بتعتبر observable side effect وبتتنفّذ بالترتيب (en.cppreference.com/w/c/language/volatile).\nالحل: volatile على أي متغير بتكتبه ISR أو hardware وبتقراه في كود عادي.\nشفت infinite loop سببها الـ optimization؟\n#Neo #tricky_job #Embedded #C #Robotics"
+    "caption": "#87_tricky_job\nالمتغير مش بيتحدث في الـ loop؟\nC\nفي روبوت، الـ ISR بتغيّر flag والـ loop مستنية تتغير. مع -O2 الـ compiler بيقرا المتغير مرة ويحتفظ بيه في register، فالـ loop مبتخلصش. cppreference: أي قراءة أو كتابة على متغير volatile بتعتبر observable side effect وبتتنفّذ بالترتيب (en.cppreference.com/w/c/language/volatile).\nالحل: volatile على أي متغير بتكتبه ISR أو hardware وبتقراه في كود عادي.\nشفت infinite loop سببها الـ optimization؟\n#Neo #tricky_job #Embedded #C #Robotics"
   },
   {
     "id": "post88",
@@ -783,7 +783,7 @@ const POSTS = [
     "date": "الثلاثاء 16 فبراير · 12:00 ظهرًا",
     "video": "videos/post88.mp4",
     "poster": "videos/post88.jpg",
-    "caption": "#88_tricky_job\nالـ Map مش لاقي الـ key؟\nDART | مستوى: متوسط\nالـ Map والـ Set بيدوّروا على الـ key بالـ hashCode وبعدها ==. لو عملت override للـ == من غير hashCode، الـ docs بتحذّر إن الـ object ممكن ما يتلقاش (api.dart.dev/stable/dart-core/Object/hashCode.html). ومن غير override خالص، == بترجّع true بس لو نفس الـ instance.\nالحل: override للاتنين مع بعض، أو استخدم record زي (id: 1) كـ key.\nوقعت في lookup بيرجع null قبل كده؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+    "caption": "#88_tricky_job\nالـ Map مش لاقي الـ key؟\nDART\nالـ Map والـ Set بيدوّروا على الـ key بالـ hashCode وبعدها ==. لو عملت override للـ == من غير hashCode، الـ docs بتحذّر إن الـ object ممكن ما يتلقاش (api.dart.dev/stable/dart-core/Object/hashCode.html). ومن غير override خالص، == بترجّع true بس لو نفس الـ instance.\nالحل: override للاتنين مع بعض، أو استخدم record زي (id: 1) كـ key.\nوقعت في lookup بيرجع null قبل كده؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   },
   {
     "id": "post89",
@@ -792,7 +792,7 @@ const POSTS = [
     "date": "الأربعاء 17 فبراير · 12:00 ظهرًا",
     "video": "videos/post89.mp4",
     "poster": "videos/post89.jpg",
-    "caption": "#89_tricky_job\nsetState بعد ما الشاشة اتقفلت؟\nFLUTTER | مستوى: متوسط\nلو المستخدم قفل الشاشة والـ request لسه شغالة، الـ setState بتتنادى على State اتشالت. التوثيق: \"It is an error to call this method after the framework calls dispose. You can determine whether it is legal to call this method by checking whether the mounted property is true\" (api.flutter.dev/flutter/widgets/State/setState.html).\nالحل: if (!mounted) return; بعد أي await وقبل setState.\nبتنسى الفحص ده بعد await؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#89_tricky_job\nsetState بعد ما الشاشة اتقفلت؟\nFLUTTER\nلو المستخدم قفل الشاشة والـ request لسه شغالة، الـ setState بتتنادى على State اتشالت. التوثيق: \"It is an error to call this method after the framework calls dispose. You can determine whether it is legal to call this method by checking whether the mounted property is true\" (api.flutter.dev/flutter/widgets/State/setState.html).\nالحل: if (!mounted) return; بعد أي await وقبل setState.\nبتنسى الفحص ده بعد await؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post90",
@@ -801,7 +801,7 @@ const POSTS = [
     "date": "الخميس 18 فبراير · 12:00 ظهرًا",
     "video": "videos/post90.mp4",
     "poster": "videos/post90.jpg",
-    "caption": "#90_tricky_job\nالليستة الفاضية بتعدّي الشرط؟\nPYTHON | مستوى: مبتدئ\nالفحص items != None بيسأل: هل فيه ليستة؟ مش: هل فيها حاجة؟ والليستة الفاضية مش None، فبتعدّي الشرط وبعدها items[0] بيرمي IndexError. Python بتعتبر \"\" و () و [] و {} و set() كلها false في الشرط (docs.python.org/3/library/stdtypes.html: Truth Value Testing).\nالحل: if items: بدل المقارنة بـ None، والاتنين مختلفين.\nبتفحص الوجود ولا المحتوى؟\n#Neo #tricky_job #Python #LearnPython #Beginners"
+    "caption": "#90_tricky_job\nالليستة الفاضية بتعدّي الشرط؟\nPYTHON\nالفحص items != None بيسأل: هل فيه ليستة؟ مش: هل فيها حاجة؟ والليستة الفاضية مش None، فبتعدّي الشرط وبعدها items[0] بيرمي IndexError. Python بتعتبر \"\" و () و [] و {} و set() كلها false في الشرط (docs.python.org/3/library/stdtypes.html: Truth Value Testing).\nالحل: if items: بدل المقارنة بـ None، والاتنين مختلفين.\nبتفحص الوجود ولا المحتوى؟\n#Neo #tricky_job #Python #LearnPython #Beginners"
   },
   {
     "id": "post91",
@@ -810,7 +810,7 @@ const POSTS = [
     "date": "الجمعة 19 فبراير · 12:00 ظهرًا",
     "video": "videos/post91.mp4",
     "poster": "videos/post91.jpg",
-    "caption": "#91_tricky_job\nالشرط بيتنفّذ غلط؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nفي a and b or c الـ and بتتحسب قبل الـ or، فالمعنى (a and b) or c. لو انت قاصد a and (b or c) النتيجة مختلفة تماماً لما a تكون false و c true. Python بتوثّق ترتيب العمليات: or أقل من and، والاتنين أقل من not (docs.python.org/3/reference/expressions.html: Operator precedence).\nالحل: أقواس على أي شرط فيه and و or مع بعض.\nبتكتب أقواس في الشروط المركّبة؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#91_tricky_job\nالشرط بيتنفّذ غلط؟\nBASIC PROGRAMMING\nفي a and b or c الـ and بتتحسب قبل الـ or، فالمعنى (a and b) or c. لو انت قاصد a and (b or c) النتيجة مختلفة تماماً لما a تكون false و c true. Python بتوثّق ترتيب العمليات: or أقل من and، والاتنين أقل من not (docs.python.org/3/reference/expressions.html: Operator precedence).\nالحل: أقواس على أي شرط فيه and و or مع بعض.\nبتكتب أقواس في الشروط المركّبة؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post92",
@@ -819,7 +819,7 @@ const POSTS = [
     "date": "السبت 20 فبراير · 12:00 ظهرًا",
     "video": "videos/post92.mp4",
     "poster": "videos/post92.jpg",
-    "caption": "#92_tricky_job\nfor...in على array؟\nJAVASCRIPT | مستوى: مبتدئ\nfor...in بتلف على أسماء الخصائص كنصوص مش على القيم، وبتشمل الـ inherited enumerable properties كمان. MDN: \"iterates over all enumerable string properties of an object\" و\"Receives a string property name on each iteration\" (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in). فجمع الأرقام بيطلع نص متلزق.\nالحل: for...of للـ arrays، أو forEach و map.\nبتستخدم in ولا of؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#92_tricky_job\nfor...in على array؟\nJAVASCRIPT\nfor...in بتلف على أسماء الخصائص كنصوص مش على القيم، وبتشمل الـ inherited enumerable properties كمان. MDN: \"iterates over all enumerable string properties of an object\" و\"Receives a string property name on each iteration\" (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in). فجمع الأرقام بيطلع نص متلزق.\nالحل: for...of للـ arrays، أو forEach و map.\nبتستخدم in ولا of؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post93",
@@ -828,7 +828,7 @@ const POSTS = [
     "date": "الأحد 21 فبراير · 12:00 ظهرًا",
     "video": "videos/post93.mp4",
     "poster": "videos/post93.jpg",
-    "caption": "#93_tricky_job\nFutureBuilder بيقول مفيش داتا؟\nFLUTTER | مستوى: متوسط\nhasData بتبقى false في الـ frame الأول وأنت لسه بتحمّل، فالشاشة بتقول مفيش داتا قبل ما الداتا توصل. الـ FutureBuilder بيمر بـ ConnectionState.waiting الأول، وممكن يديك AsyncSnapshot.withData(ConnectionState.waiting, null) (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: افحص connectionState == waiting الأول، وبعدها hasData.\nبتفرّق بين loading وفاضي في شاشتك؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#93_tricky_job\nFutureBuilder بيقول مفيش داتا؟\nFLUTTER\nhasData بتبقى false في الـ frame الأول وأنت لسه بتحمّل، فالشاشة بتقول مفيش داتا قبل ما الداتا توصل. الـ FutureBuilder بيمر بـ ConnectionState.waiting الأول، وممكن يديك AsyncSnapshot.withData(ConnectionState.waiting, null) (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: افحص connectionState == waiting الأول، وبعدها hasData.\nبتفرّق بين loading وفاضي في شاشتك؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post94",
@@ -837,7 +837,7 @@ const POSTS = [
     "date": "الاثنين 22 فبراير · 12:00 ظهرًا",
     "video": "videos/post94.mp4",
     "poster": "videos/post94.jpg",
-    "caption": "#94_tricky_job\nالوقت بيرجع غلط؟\nDART | مستوى: متوسط\nDateTime في Dart بتبقى مربوطة إما بـ UTC أو بالتوقيت المحلي للجهاز اللي عملها (api.dart.dev/stable/dart-core/DateTime-class.html). فلو parsed نص فيه Z وطبعت الساعة على طول هتشوف رقم UTC، وعلى جهاز في توقيت تاني رقم مختلف.\nالحل: خزّن UTC، وحوّل بـ toLocal() وقت العرض بس.\nبتخزّن التوقيت إزاي؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+    "caption": "#94_tricky_job\nالوقت بيرجع غلط؟\nDART\nDateTime في Dart بتبقى مربوطة إما بـ UTC أو بالتوقيت المحلي للجهاز اللي عملها (api.dart.dev/stable/dart-core/DateTime-class.html). فلو parsed نص فيه Z وطبعت الساعة على طول هتشوف رقم UTC، وعلى جهاز في توقيت تاني رقم مختلف.\nالحل: خزّن UTC، وحوّل بـ toLocal() وقت العرض بس.\nبتخزّن التوقيت إزاي؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   },
   {
     "id": "post95",
@@ -846,7 +846,7 @@ const POSTS = [
     "date": "الثلاثاء 23 فبراير · 12:00 ظهرًا",
     "video": "videos/post95.mp4",
     "poster": "videos/post95.jpg",
-    "caption": "#95_tricky_job\nالـ commits راحت بعد checkout؟\nGIT | مستوى: متوسط\nلما تعمل checkout لـ commit مش branch، الـ HEAD بيتعلّق على الـ commit نفسه بدل ما يشاور على branch، وGit بيسمي ده detached HEAD (git-scm.com/docs/git-checkout: DETACHED HEAD). أي commit هناك مش تابع لأي branch، ولو مشيت عنه ممكن يتوه.\nالحل: git switch -c اسم-الفرع قبل ما تبدأ تكتب.\nاشتغلت على commit من غير branch قبل كده؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#95_tricky_job\nالـ commits راحت بعد checkout؟\nGIT\nلما تعمل checkout لـ commit مش branch، الـ HEAD بيتعلّق على الـ commit نفسه بدل ما يشاور على branch، وGit بيسمي ده detached HEAD (git-scm.com/docs/git-checkout: DETACHED HEAD). أي commit هناك مش تابع لأي branch، ولو مشيت عنه ممكن يتوه.\nالحل: git switch -c اسم-الفرع قبل ما تبدأ تكتب.\nاشتغلت على commit من غير branch قبل كده؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post96",
@@ -855,7 +855,7 @@ const POSTS = [
     "date": "الأربعاء 24 فبراير · 12:00 ظهرًا",
     "video": "videos/post96.mp4",
     "poster": "videos/post96.jpg",
-    "caption": "#96_tricky_job\nالملف اتقفل ولا لسه مفتوح؟\nPYTHON | مستوى: مبتدئ\nلو فتحت ملف بـ open() ونسيت close()، الملف بيفضل مفتوح لما الـ function تخلص، ولو حصل exception الـ close عمره ما بيتنفّذ. توثيق Python: من الأفضل تستخدم with لأن الملف بيتقفل صح بعد ما البلوك يخلص حتى لو حصل exception (docs.python.org/3/tutorial/inputoutput.html).\nالحل: with open(...) as f: وخلاص.\nبتستخدم with مع الملفات؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#96_tricky_job\nالملف اتقفل ولا لسه مفتوح؟\nPYTHON\nلو فتحت ملف بـ open() ونسيت close()، الملف بيفضل مفتوح لما الـ function تخلص، ولو حصل exception الـ close عمره ما بيتنفّذ. توثيق Python: من الأفضل تستخدم with لأن الملف بيتقفل صح بعد ما البلوك يخلص حتى لو حصل exception (docs.python.org/3/tutorial/inputoutput.html).\nالحل: with open(...) as f: وخلاص.\nبتستخدم with مع الملفات؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post97",
@@ -864,7 +864,7 @@ const POSTS = [
     "date": "الخميس 25 فبراير · 12:00 ظهرًا",
     "video": "videos/post97.mp4",
     "poster": "videos/post97.jpg",
-    "caption": "#97_tricky_job\nالتطبيق بيهنج وانت بتحمّل؟\nFLUTTER | مستوى: متوسط\nكل كود Dart بيشتغل على الـ main isolate افتراضياً، فأي شغل تقيل زي jsonDecode لملف كبير بيوقف الـ UI لحد ما يخلص (docs.flutter.dev/perf/isolates). و async/await لوحدها مش بتنقل الشغل لـ isolate تاني.\nالحل: compute() أو Isolate.run() للـ parsing والتشفير والحسابات التقيلة.\nبتشيل الشغل التقيل من الـ main isolate؟\n#Neo #tricky_job #Flutter #Dart #Performance"
+    "caption": "#97_tricky_job\nالتطبيق بيهنج وانت بتحمّل؟\nFLUTTER\nكل كود Dart بيشتغل على الـ main isolate افتراضياً، فأي شغل تقيل زي jsonDecode لملف كبير بيوقف الـ UI لحد ما يخلص (docs.flutter.dev/perf/isolates). و async/await لوحدها مش بتنقل الشغل لـ isolate تاني.\nالحل: compute() أو Isolate.run() للـ parsing والتشفير والحسابات التقيلة.\nبتشيل الشغل التقيل من الـ main isolate؟\n#Neo #tricky_job #Flutter #Dart #Performance"
   },
   {
     "id": "post98",
@@ -873,7 +873,7 @@ const POSTS = [
     "date": "الجمعة 26 فبراير · 12:00 ظهرًا",
     "video": "videos/post98.mp4",
     "poster": "videos/post98.jpg",
-    "caption": "#98_tricky_job\nposition: fixed بقى جوّه الـ parent؟\nCSS | مستوى: متوسط\nposition: fixed بيتثبت على الشاشة، إلا لو فيه ancestor عليه transform أو perspective أو filter مش none، ساعتها الـ ancestor ده بياخد مكان الـ containing block والـ fixed بيتحبس جواه (developer.mozilla.org/en-US/docs/Web/CSS/position). وأكتر حاجة بتعمل كده animation على الـ card.\nالحل: شيل الـ transform من الـ ancestor، أو حط العنصر بره الشجرة دي.\nشفت الـ fixed بيتحرك مع الـ scroll؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#98_tricky_job\nposition: fixed بقى جوّه الـ parent؟\nCSS\nposition: fixed بيتثبت على الشاشة، إلا لو فيه ancestor عليه transform أو perspective أو filter مش none، ساعتها الـ ancestor ده بياخد مكان الـ containing block والـ fixed بيتحبس جواه (developer.mozilla.org/en-US/docs/Web/CSS/position). وأكتر حاجة بتعمل كده animation على الـ card.\nالحل: شيل الـ transform من الـ ancestor، أو حط العنصر بره الشجرة دي.\nشفت الـ fixed بيتحرك مع الـ scroll؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post99",
@@ -882,7 +882,7 @@ const POSTS = [
     "date": "السبت 27 فبراير · 12:00 ظهرًا",
     "video": "videos/post99.mp4",
     "poster": "videos/post99.jpg",
-    "caption": "#99_tricky_job\nالـ break مش بيخرج من الكل؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ break بتخرج من أقرب loop بس، يعني الداخلية، والـ outer بتكمّل عادي. توثيق Python: break بتخرج من أقرب for أو while حاوية ليها (docs.python.org/3/tutorial/controlflow.html: break and continue). فلو عايز توقف الاتنين، محتاج flag أو ترجع من function.\nالحل: flag بتفحصه في الـ outer، أو لف الكود في function وارجع بـ return.\nوقعت في الـ nested break قبل كده؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#99_tricky_job\nالـ break مش بيخرج من الكل؟\nBASIC PROGRAMMING\nالـ break بتخرج من أقرب loop بس، يعني الداخلية، والـ outer بتكمّل عادي. توثيق Python: break بتخرج من أقرب for أو while حاوية ليها (docs.python.org/3/tutorial/controlflow.html: break and continue). فلو عايز توقف الاتنين، محتاج flag أو ترجع من function.\nالحل: flag بتفحصه في الـ outer، أو لف الكود في function وارجع بـ return.\nوقعت في الـ nested break قبل كده؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post100",
@@ -891,7 +891,7 @@ const POSTS = [
     "date": "الأحد 28 فبراير · 12:00 ظهرًا",
     "video": "videos/post100.mp4",
     "poster": "videos/post100.jpg",
-    "caption": "#100_tricky_job\nTheme.of في initState مش شغالة؟\nFLUTTER | مستوى: متوسط\nالـ initState بتتنفّذ قبل ما الـ widget يتربط بالشجرة، فمينفعش تقرا InheritedWidget زي Theme أو MediaQuery من جواها. التوثيق: \"You should not use BuildContext.dependOnInheritedWidgetOfExactType from this method. However, didChangeDependencies will be called immediately following this method\" (api.flutter.dev/flutter/widgets/State/initState.html).\nالحل: اقرا الـ Theme في didChangeDependencies، أو في build.\nبتحط Theme.of في initState؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#100_tricky_job\nTheme.of في initState مش شغالة؟\nFLUTTER\nالـ initState بتتنفّذ قبل ما الـ widget يتربط بالشجرة، فمينفعش تقرا InheritedWidget زي Theme أو MediaQuery من جواها. التوثيق: \"You should not use BuildContext.dependOnInheritedWidgetOfExactType from this method. However, didChangeDependencies will be called immediately following this method\" (api.flutter.dev/flutter/widgets/State/initState.html).\nالحل: اقرا الـ Theme في didChangeDependencies، أو في build.\nبتحط Theme.of في initState؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post101",
@@ -900,7 +900,7 @@ const POSTS = [
     "date": "الاثنين 1 مارس · 12:00 ظهرًا",
     "video": "videos/post101.mp4",
     "poster": "videos/post101.jpg",
-    "caption": "#101_tricky_job\nعملت reset لـ commit متدفع والفرع اتلخبط؟\nGIT | مستوى: متوسط\nالـ git reset بيمشي الـ HEAD لورا ويمسح الـ commit من تاريخ الفرع، فلو الفرع متدفع لازم force push والناس اللي ساحبة الفرع بتتقفل. توثيق Git بيقول إن revert بيعمل commit جديد بيعكس اللي عمله القديم، فالتاريخ بيفضل زي ما هو للكل (git-scm.com/docs/git-revert).\nالحل: git revert على أي فرع متدفع، وreset للـ commits المحلية بس.\nبتعمل revert ولا force push؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#101_tricky_job\nعملت reset لـ commit متدفع والفرع اتلخبط؟\nGIT\nالـ git reset بيمشي الـ HEAD لورا ويمسح الـ commit من تاريخ الفرع، فلو الفرع متدفع لازم force push والناس اللي ساحبة الفرع بتتقفل. توثيق Git بيقول إن revert بيعمل commit جديد بيعكس اللي عمله القديم، فالتاريخ بيفضل زي ما هو للكل (git-scm.com/docs/git-revert).\nالحل: git revert على أي فرع متدفع، وreset للـ commits المحلية بس.\nبتعمل revert ولا force push؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post102",
@@ -909,7 +909,7 @@ const POSTS = [
     "date": "الثلاثاء 2 مارس · 12:00 ظهرًا",
     "video": "videos/post102.mp4",
     "poster": "videos/post102.jpg",
-    "caption": "#102_tricky_job\nحطيت count في الـ WHERE وطلع error؟\nSQL | مستوى: متوسط\nالـ WHERE بتتقيّم على الصفوف قبل الـ GROUP BY، فمينفعش تستخدم فيها دالة تجميع زي count. توثيق PostgreSQL بيشرح إن HAVING بتتفلتر على المجموعات بعد التجميع، والـ WHERE على الصفوف قبله (postgresql.org/docs/current/sql-select.html).\nالحل: WHERE لفلترة الصفوف، وHAVING لفلترة المجموعات بعد GROUP BY.\nبتفلتر قبل التجميع ولا بعده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#102_tricky_job\nحطيت count في الـ WHERE وطلع error؟\nSQL\nالـ WHERE بتتقيّم على الصفوف قبل الـ GROUP BY، فمينفعش تستخدم فيها دالة تجميع زي count. توثيق PostgreSQL بيشرح إن HAVING بتتفلتر على المجموعات بعد التجميع، والـ WHERE على الصفوف قبله (postgresql.org/docs/current/sql-select.html).\nالحل: WHERE لفلترة الصفوف، وHAVING لفلترة المجموعات بعد GROUP BY.\nبتفلتر قبل التجميع ولا بعده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post103",
@@ -918,7 +918,7 @@ const POSTS = [
     "date": "الأربعاء 3 مارس · 12:00 ظهرًا",
     "video": "videos/post103.mp4",
     "poster": "videos/post103.jpg",
-    "caption": "#103_tricky_job\nشرط بـ == عدّى وهو المفروض يفشل؟\nJAVASCRIPT | مستوى: مبتدئ\nالـ == بتعمل type coercion قبل المقارنة، فـ 0 == \"\" بترجع true وnull == undefined بترجع true. MDN بيوضّح إن الـ === بتقارن بدون تحويل نوع، فبترجع false في الحالات دي كلها (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality).\nالحل: === و !== في كل مكان، إلا لو انت قاصد التحويل وقافل عليه.\nبتستخدم == ولا === في مشروعك؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#103_tricky_job\nشرط بـ == عدّى وهو المفروض يفشل؟\nJAVASCRIPT\nالـ == بتعمل type coercion قبل المقارنة، فـ 0 == \"\" بترجع true وnull == undefined بترجع true. MDN بيوضّح إن الـ === بتقارن بدون تحويل نوع، فبترجع false في الحالات دي كلها (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality).\nالحل: === و !== في كل مكان، إلا لو انت قاصد التحويل وقافل عليه.\nبتستخدم == ولا === في مشروعك؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post104",
@@ -927,7 +927,7 @@ const POSTS = [
     "date": "الخميس 4 مارس · 12:00 ظهرًا",
     "video": "videos/post104.mp4",
     "poster": "videos/post104.jpg",
-    "caption": "#104_tricky_job\nالـ KeyError وقّف الـ request؟\nPYTHON | مستوى: مبتدئ\nالـ dict[key] بترمي KeyError لو الـ key مش موجود، ومفيش قيمة افتراضية. توثيق Python بيقول إن get(key) بترجع None لو الـ key مش موجودة، وبتاخد قيمة افتراضية تانية كباراميتر تاني (docs.python.org/3/library/stdtypes.html: Mapping Types).\nالحل: dict.get للـ keys اللي ممكن تكون مش موجودة، و[] لما تكون متأكد.\nبتستخدم get ولا [] على الـ dict؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#104_tricky_job\nالـ KeyError وقّف الـ request؟\nPYTHON\nالـ dict[key] بترمي KeyError لو الـ key مش موجود، ومفيش قيمة افتراضية. توثيق Python بيقول إن get(key) بترجع None لو الـ key مش موجودة، وبتاخد قيمة افتراضية تانية كباراميتر تاني (docs.python.org/3/library/stdtypes.html: Mapping Types).\nالحل: dict.get للـ keys اللي ممكن تكون مش موجودة، و[] لما تكون متأكد.\nبتستخدم get ولا [] على الـ dict؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post105",
@@ -936,7 +936,7 @@ const POSTS = [
     "date": "الجمعة 5 مارس · 12:00 ظهرًا",
     "video": "videos/post105.mp4",
     "poster": "videos/post105.jpg",
-    "caption": "#105_tricky_job\nالـ AnimationController ليه محتاج dispose؟\nFLUTTER | مستوى: متوسط\nالـ AnimationController بيعمل ticker مربوط بالـ vsync، ولو ما اتقفلش بيفضل شغال بعد ما الشاشة تتقفل. توثيق Flutter بينص إن الـ dispose لازم تتنادى على الـ controller عشان الـ ticker يتوقف (api.flutter.dev/flutter/animation/AnimationController-class.html).\nالحل: override لـ dispose ونده controller.dispose() قبل super.dispose().\nبتعمل dispose للـ controllers؟\n#Neo #tricky_job #Flutter #Dart #Performance"
+    "caption": "#105_tricky_job\nالـ AnimationController ليه محتاج dispose؟\nFLUTTER\nالـ AnimationController بيعمل ticker مربوط بالـ vsync، ولو ما اتقفلش بيفضل شغال بعد ما الشاشة تتقفل. توثيق Flutter بينص إن الـ dispose لازم تتنادى على الـ controller عشان الـ ticker يتوقف (api.flutter.dev/flutter/animation/AnimationController-class.html).\nالحل: override لـ dispose ونده controller.dispose() قبل super.dispose().\nبتعمل dispose للـ controllers؟\n#Neo #tricky_job #Flutter #Dart #Performance"
   },
   {
     "id": "post106",
@@ -945,7 +945,7 @@ const POSTS = [
     "date": "السبت 6 مارس · 12:00 ظهرًا",
     "video": "videos/post106.mp4",
     "poster": "videos/post106.jpg",
-    "caption": "#106_tricky_job\nposition: sticky مش بتشتغل خالص؟\nCSS | مستوى: متوسط\nالـ sticky بتلزق جوه أقرب ancestor بيعمل scroll، ولو أي ancestor عليه overflow: hidden أو auto هي بقت الـ scroller بدل الصفحة. MDN بيوضّح إن السلوك بيتحدد بأقرب scrolling ancestor (developer.mozilla.org/en-US/docs/Web/CSS/position).\nالحل: شيل overflow من الـ ancestors، وخلي الـ scroller هو الـ container اللي فيه العنصر.\nجربت sticky وطلعت مش شغالة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#106_tricky_job\nposition: sticky مش بتشتغل خالص؟\nCSS\nالـ sticky بتلزق جوه أقرب ancestor بيعمل scroll، ولو أي ancestor عليه overflow: hidden أو auto هي بقت الـ scroller بدل الصفحة. MDN بيوضّح إن السلوك بيتحدد بأقرب scrolling ancestor (developer.mozilla.org/en-US/docs/Web/CSS/position).\nالحل: شيل overflow من الـ ancestors، وخلي الـ scroller هو الـ container اللي فيه العنصر.\nجربت sticky وطلعت مش شغالة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post107",
@@ -954,7 +954,7 @@ const POSTS = [
     "date": "الأحد 7 مارس · 12:00 ظهرًا",
     "video": "videos/post107.mp4",
     "poster": "videos/post107.jpg",
-    "caption": "#107_tricky_job\nالـ GlobalKey.currentState بيرجع null؟\nFLUTTER | مستوى: متوسط\nالـ GlobalKey بتتنادى على الـ State بس بعد ما الـ widget يتربط بالشجرة، فلو قريت currentState في initState أو قبل أول build بترجع null. توثيق Flutter بيوضّح إن الـ currentState بتبقى متاحة للـ widget اللي اتعمل في نفس الـ build اللي فيه الـ key (api.flutter.dev/flutter/widgets/GlobalKey-class.html).\nالحل: اقرا currentState بعد أول frame، واستخدم ?. بدل ! عشان ما تقعش.\nوقعت في currentState null قبل كده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#107_tricky_job\nالـ GlobalKey.currentState بيرجع null؟\nFLUTTER\nالـ GlobalKey بتتنادى على الـ State بس بعد ما الـ widget يتربط بالشجرة، فلو قريت currentState في initState أو قبل أول build بترجع null. توثيق Flutter بيوضّح إن الـ currentState بتبقى متاحة للـ widget اللي اتعمل في نفس الـ build اللي فيه الـ key (api.flutter.dev/flutter/widgets/GlobalKey-class.html).\nالحل: اقرا currentState بعد أول frame، واستخدم ?. بدل ! عشان ما تقعش.\nوقعت في currentState null قبل كده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post108",
@@ -963,7 +963,7 @@ const POSTS = [
     "date": "الاثنين 8 مارس · 12:00 ظهرًا",
     "video": "videos/post108.mp4",
     "poster": "videos/post108.jpg",
-    "caption": "#108_tricky_job\nWHERE phone = NULL بيرجع صفر صفوف؟\nSQL | مستوى: مبتدئ\nNULL معناها قيمة غير معروفة، فأي مقارنة بـ = مع NULL بترجع unknown مش true، والصفوف دي مش بتتعدّي. توثيق PostgreSQL بيشرح إن الفحص لازم يكون بـ IS NULL وIS NOT NULL (postgresql.org/docs/current/functions-comparison.html).\nالحل: IS NULL و IS NOT NULL، وممنوع = NULL أو != NULL.\nكتبت = NULL قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#108_tricky_job\nWHERE phone = NULL بيرجع صفر صفوف؟\nSQL\nNULL معناها قيمة غير معروفة، فأي مقارنة بـ = مع NULL بترجع unknown مش true، والصفوف دي مش بتتعدّي. توثيق PostgreSQL بيشرح إن الفحص لازم يكون بـ IS NULL وIS NOT NULL (postgresql.org/docs/current/functions-comparison.html).\nالحل: IS NULL و IS NOT NULL، وممنوع = NULL أو != NULL.\nكتبت = NULL قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post109",
@@ -972,7 +972,7 @@ const POSTS = [
     "date": "الثلاثاء 9 مارس · 12:00 ظهرًا",
     "video": "videos/post109.mp4",
     "poster": "videos/post109.jpg",
-    "caption": "#109_tricky_job\nعملت stash كذا مرة وpop جاب الغلط؟\nGIT | مستوى: مبتدئ\nكل git stash بتحفظ نسخة فوق اللي قبلها، فالـ pop بيرجّع أحدث واحدة بس ويشيلها من المكدّس. توثيق Git بيقول إن stash list بيعرض المكدّس كله والـ pop بياخد stash@{0} افتراضياً (git-scm.com/docs/git-stash).\nالحل: git stash list الأول، وبعدين pop أو apply بالـ index اللي انت عايزه.\nبتستخدم stash ولا branches مؤقتة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#109_tricky_job\nعملت stash كذا مرة وpop جاب الغلط؟\nGIT\nكل git stash بتحفظ نسخة فوق اللي قبلها، فالـ pop بيرجّع أحدث واحدة بس ويشيلها من المكدّس. توثيق Git بيقول إن stash list بيعرض المكدّس كله والـ pop بياخد stash@{0} افتراضياً (git-scm.com/docs/git-stash).\nالحل: git stash list الأول، وبعدين pop أو apply بالـ index اللي انت عايزه.\nبتستخدم stash ولا branches مؤقتة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post110",
@@ -981,7 +981,7 @@ const POSTS = [
     "date": "الأربعاء 10 مارس · 12:00 ظهرًا",
     "video": "videos/post110.mp4",
     "poster": "videos/post110.jpg",
-    "caption": "#110_tricky_job\nالكود بيعدّي غلط من غير ما تعرف؟\nPYTHON | مستوى: مبتدئ\nالـ except من غير نوع بيمسك كل استثناء، حتى SystemExit وKeyboardInterrupt، فالـ bug بيمرّ من غير أثر. توثيق Python بينصح بذكر نوع الاستثناء اللي متوقعته وتجنّب الـ bare except (docs.python.org/3/tutorial/errors.html).\nالحل: except النوع المتوقع، ولو محتاج تسجّل الخطأ سجّله مش تبلعه.\nعندك except من غير نوع؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#110_tricky_job\nالكود بيعدّي غلط من غير ما تعرف؟\nPYTHON\nالـ except من غير نوع بيمسك كل استثناء، حتى SystemExit وKeyboardInterrupt، فالـ bug بيمرّ من غير أثر. توثيق Python بينصح بذكر نوع الاستثناء اللي متوقعته وتجنّب الـ bare except (docs.python.org/3/tutorial/errors.html).\nالحل: except النوع المتوقع، ولو محتاج تسجّل الخطأ سجّله مش تبلعه.\nعندك except من غير نوع؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post111",
@@ -990,7 +990,7 @@ const POSTS = [
     "date": "الخميس 11 مارس · 12:00 ظهرًا",
     "video": "videos/post111.mp4",
     "poster": "videos/post111.jpg",
-    "caption": "#111_tricky_job\nالدالة بترجع None وانت حسبت فيها؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nأي دالة في Python من غير return بترجع None، حتى لو جواها حسابات. توثيق Python بيقول إن الـ return من غير تعبير بترجع None، والدالة اللي بتخلص من غير return بترجع None برضه (docs.python.org/3/tutorial/controlflow.html: Defining Functions).\nالحل: return على القيمة اللي حسبتها، وافحص الـ None في اللي بيستدعي.\nرجّعت القيمة ولا نسيت الـ return؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#111_tricky_job\nالدالة بترجع None وانت حسبت فيها؟\nBASIC PROGRAMMING\nأي دالة في Python من غير return بترجع None، حتى لو جواها حسابات. توثيق Python بيقول إن الـ return من غير تعبير بترجع None، والدالة اللي بتخلص من غير return بترجع None برضه (docs.python.org/3/tutorial/controlflow.html: Defining Functions).\nالحل: return على القيمة اللي حسبتها، وافحص الـ None في اللي بيستدعي.\nرجّعت القيمة ولا نسيت الـ return؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post112",
@@ -999,7 +999,7 @@ const POSTS = [
     "date": "الجمعة 12 مارس · 12:00 ظهرًا",
     "video": "videos/post112.mp4",
     "poster": "videos/post112.jpg",
-    "caption": "#112_tricky_job\nحطيت margin على الاتنين والمسافة ما اتضاعفتش؟\nCSS | مستوى: متوسط\nالـ margins الرأسية بين عنصرين متجاورين بتندمج في مسافة واحدة بتبقى أكبر الاتنين، مش مجموعهم. MDN بيشرح إن ده اسمه margin collapsing وبيحصل في الـ normal flow، والـ display: flow-root بيمنعه (developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Mastering_margin_collapsing).\nالحل: flow-root أو flex/grid container لو عايز المسافات تتحسب زي ما كتبتها.\nحسبت المسافات وطلعت غلط؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#112_tricky_job\nحطيت margin على الاتنين والمسافة ما اتضاعفتش؟\nCSS\nالـ margins الرأسية بين عنصرين متجاورين بتندمج في مسافة واحدة بتبقى أكبر الاتنين، مش مجموعهم. MDN بيشرح إن ده اسمه margin collapsing وبيحصل في الـ normal flow، والـ display: flow-root بيمنعه (developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/Mastering_margin_collapsing).\nالحل: flow-root أو flex/grid container لو عايز المسافات تتحسب زي ما كتبتها.\nحسبت المسافات وطلعت غلط؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post113",
@@ -1008,7 +1008,7 @@ const POSTS = [
     "date": "السبت 13 مارس · 12:00 ظهرًا",
     "video": "videos/post113.mp4",
     "poster": "videos/post113.jpg",
-    "caption": "#113_tricky_job\nجمعت رقم من input وطلع نص متلزق؟\nJAVASCRIPT | مستوى: مبتدئ\nقيم الـ input بترجع نصوص، والـ + مع نص بيعمل concatenation مش جمع، فـ \"2\" + 1 بتطلع \"21\". MDN بيوضّح إن الـ addition بتحوّل لب نص لو أي طرف نص (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition).\nالحل: Number(value) أو parseInt قبل أي جمع، وافحص NaN.\nبتعمل Number قبل الجمع؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#113_tricky_job\nجمعت رقم من input وطلع نص متلزق؟\nJAVASCRIPT\nقيم الـ input بترجع نصوص، والـ + مع نص بيعمل concatenation مش جمع، فـ \"2\" + 1 بتطلع \"21\". MDN بيوضّح إن الـ addition بتحوّل لب نص لو أي طرف نص (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition).\nالحل: Number(value) أو parseInt قبل أي جمع، وافحص NaN.\nبتعمل Number قبل الجمع؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post114",
@@ -1017,7 +1017,7 @@ const POSTS = [
     "date": "الأحد 14 مارس · 12:00 ظهرًا",
     "video": "videos/post114.mp4",
     "poster": "videos/post114.jpg",
-    "caption": "#114_tricky_job\nبتشيل التكرار من ليستة بإيدك؟\nDART | مستوى: مبتدئ\nالـ Set في Dart مجموعة قيم من غير تكرار، وإضافة قيمة موجودة مش بتغيّر حاجة، و contains أسرع من الـ List. توثيق Dart بيقول إن الـ Set بيمنع القيم المتكررة وبيعتمد على == وhashCode في المقارنة (api.dart.dev/stable/dart-core/Set-class.html).\nالحل: Set<int>.from(list) أو list.toSet() لما تكون محتاج قيم فريدة.\nبتستخدم Set ولا بتفلتر بإيدك؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+    "caption": "#114_tricky_job\nبتشيل التكرار من ليستة بإيدك؟\nDART\nالـ Set في Dart مجموعة قيم من غير تكرار، وإضافة قيمة موجودة مش بتغيّر حاجة، و contains أسرع من الـ List. توثيق Dart بيقول إن الـ Set بيمنع القيم المتكررة وبيعتمد على == وhashCode في المقارنة (api.dart.dev/stable/dart-core/Set-class.html).\nالحل: Set<int>.from(list) أو list.toSet() لما تكون محتاج قيم فريدة.\nبتستخدم Set ولا بتفلتر بإيدك؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   },
   {
     "id": "post115",
@@ -1026,7 +1026,7 @@ const POSTS = [
     "date": "الاثنين 15 مارس · 12:00 ظهرًا",
     "video": "videos/post115.mp4",
     "poster": "videos/post115.jpg",
-    "caption": "#115_tricky_job\nالنص الطويل كسر التصميم؟\nFLUTTER | مستوى: مبتدئ\nالـ Text من غير maxLines بيمدّد السطر ويطلع بره حدود الأب. توثيق Flutter بيقول إن overflow بتحدد شكل النص الزيادة، وTextOverflow.ellipsis بتحط نقط بدال الجزء الزيادة (api.flutter.dev/flutter/widgets/Text/overflow.html).\nالحل: maxLines مع TextOverflow.ellipsis لأي نص جاي من المستخدم.\nبتحط maxLines على النصوص الجاية من الـ API؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#115_tricky_job\nالنص الطويل كسر التصميم؟\nFLUTTER\nالـ Text من غير maxLines بيمدّد السطر ويطلع بره حدود الأب. توثيق Flutter بيقول إن overflow بتحدد شكل النص الزيادة، وTextOverflow.ellipsis بتحط نقط بدال الجزء الزيادة (api.flutter.dev/flutter/widgets/Text/overflow.html).\nالحل: maxLines مع TextOverflow.ellipsis لأي نص جاي من المستخدم.\nبتحط maxLines على النصوص الجاية من الـ API؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post116",
@@ -1035,7 +1035,7 @@ const POSTS = [
     "date": "الثلاثاء 16 مارس · 12:00 ظهرًا",
     "video": "videos/post116.mp4",
     "poster": "videos/post116.jpg",
-    "caption": "#116_tricky_job\nبتكرر نفس الدالة في كل كلاس؟\nDART | مستوى: متوسط\nالـ mixin في Dart بيسمح لكلاس يستخدم كود من غير ما يورث منه، فبتشارك السلوك بين كلاسات مش بينها علاقة وراثة. توثيق Dart بيقول إن الـ mixin بيتستخدم بـ with وبيتعامل معاه كأنه جزء من الكلاس (dart.dev/language/mixins).\nالحل: mixin للسلوك المشترك، وextends لما تكون فيه علاقة is-a حقيقية.\nبتستخدم mixin ولا بتكرر الكود؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+    "caption": "#116_tricky_job\nبتكرر نفس الدالة في كل كلاس؟\nDART\nالـ mixin في Dart بيسمح لكلاس يستخدم كود من غير ما يورث منه، فبتشارك السلوك بين كلاسات مش بينها علاقة وراثة. توثيق Dart بيقول إن الـ mixin بيتستخدم بـ with وبيتعامل معاه كأنه جزء من الكلاس (dart.dev/language/mixins).\nالحل: mixin للسلوك المشترك، وextends لما تكون فيه علاقة is-a حقيقية.\nبتستخدم mixin ولا بتكرر الكود؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   },
   {
     "id": "post117",
@@ -1044,7 +1044,7 @@ const POSTS = [
     "date": "الأربعاء 17 مارس · 12:00 ظهرًا",
     "video": "videos/post117.mp4",
     "poster": "videos/post117.jpg",
-    "caption": "#117_tricky_job\nبتكتب range(len(list)) كل مرة؟\nPYTHON | مستوى: مبتدئ\nenumerate بترجع الـ index والعنصر مع بعض في كل دورة، فمش محتاج تحسب index بنفسك. توثيق Python بيوصف enumerate كدالة بترجع أزواج (index, value) وبتاخد start لو عايز تبدأ من رقم تاني (docs.python.org/3/library/functions.html#enumerate).\nالحل: for i, x in enumerate(xs) و start=1 لو الترقيم من واحد.\nبتستخدم enumerate ولا range(len())؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#117_tricky_job\nبتكتب range(len(list)) كل مرة؟\nPYTHON\nenumerate بترجع الـ index والعنصر مع بعض في كل دورة، فمش محتاج تحسب index بنفسك. توثيق Python بيوصف enumerate كدالة بترجع أزواج (index, value) وبتاخد start لو عايز تبدأ من رقم تاني (docs.python.org/3/library/functions.html#enumerate).\nالحل: for i, x in enumerate(xs) و start=1 لو الترقيم من واحد.\nبتستخدم enumerate ولا range(len())؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post118",
@@ -1053,7 +1053,7 @@ const POSTS = [
     "date": "الخميس 18 مارس · 12:00 ظهرًا",
     "video": "videos/post118.mp4",
     "poster": "videos/post118.jpg",
-    "caption": "#118_tricky_job\nالتقرير ناقص ناس مشترتش؟\nSQL | مستوى: متوسط\nالـ JOIN من غير كلمة قبلها معناها INNER JOIN، ودي بترجّع الصفوف اللي ليها match في الجدولين بس. توثيق PostgreSQL بيشرح إن LEFT JOIN بيحتفظ بكل صفوف الجدول الشمال حتى لو مفيش match، وبيحط NULL في الأعمدة التانية (postgresql.org/docs/current/queries-table-expressions.html).\nالحل: LEFT JOIN لما تحتاج كل صفوف الجدول الأساسي، وافحص NULL في الأعمدة الجاية.\nبتكتب JOIN ولا LEFT JOIN في التقارير؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#118_tricky_job\nالتقرير ناقص ناس مشترتش؟\nSQL\nالـ JOIN من غير كلمة قبلها معناها INNER JOIN، ودي بترجّع الصفوف اللي ليها match في الجدولين بس. توثيق PostgreSQL بيشرح إن LEFT JOIN بيحتفظ بكل صفوف الجدول الشمال حتى لو مفيش match، وبيحط NULL في الأعمدة التانية (postgresql.org/docs/current/queries-table-expressions.html).\nالحل: LEFT JOIN لما تحتاج كل صفوف الجدول الأساسي، وافحص NULL في الأعمدة الجاية.\nبتكتب JOIN ولا LEFT JOIN في التقارير؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post119",
@@ -1062,7 +1062,7 @@ const POSTS = [
     "date": "الجمعة 19 مارس · 12:00 ظهرًا",
     "video": "videos/post119.mp4",
     "poster": "videos/post119.jpg",
-    "caption": "#119_tricky_job\nعملت amend والـ push اترفض؟\nGIT | مستوى: متوسط\ngit commit --amend بيستبدل الـ commit الأخير بواحد جديد، فالـ hash بيتغيّر والفرع البعيد مش هيقبل push عادي. توثيق Git بيوضّح إن amend بيعيد كتابة الـ commit، والـ force-with-lease بترفض لو حد تاني دفع قبلك (git-scm.com/docs/git-commit).\nالحل: amend قبل ما تدفع، ولو لازم بعد الدفع استخدم --force-with-lease على فرعك انت.\nبتعمل amend على فرع مشترك؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#119_tricky_job\nعملت amend والـ push اترفض؟\nGIT\ngit commit --amend بيستبدل الـ commit الأخير بواحد جديد، فالـ hash بيتغيّر والفرع البعيد مش هيقبل push عادي. توثيق Git بيوضّح إن amend بيعيد كتابة الـ commit، والـ force-with-lease بترفض لو حد تاني دفع قبلك (git-scm.com/docs/git-commit).\nالحل: amend قبل ما تدفع، ولو لازم بعد الدفع استخدم --force-with-lease على فرعك انت.\nبتعمل amend على فرع مشترك؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post120",
@@ -1071,7 +1071,7 @@ const POSTS = [
     "date": "السبت 20 مارس · 12:00 ظهرًا",
     "video": "videos/post120.mp4",
     "poster": "videos/post120.jpg",
-    "caption": "#120_tricky_job\nالعنصر طلع أعرض من الـ 100%؟\nCSS | مستوى: مبتدئ\nالافتراضي في CSS هو content-box، يعني width بتحسب المحتوى بس والـ padding بيتزاد عليها. MDN بيشرح إن border-box بتخلي العرض شامل الـ padding والـ border (developer.mozilla.org/en-US/docs/Web/CSS/box-sizing).\nالحل: box-sizing: border-box على كل العناصر، وده اللي بيعمله معظم الـ resets.\nعندك border-box في الـ reset؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#120_tricky_job\nالعنصر طلع أعرض من الـ 100%؟\nCSS\nالافتراضي في CSS هو content-box، يعني width بتحسب المحتوى بس والـ padding بيتزاد عليها. MDN بيشرح إن border-box بتخلي العرض شامل الـ padding والـ border (developer.mozilla.org/en-US/docs/Web/CSS/box-sizing).\nالحل: box-sizing: border-box على كل العناصر، وده اللي بيعمله معظم الـ resets.\nعندك border-box في الـ reset؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post121",
@@ -1080,7 +1080,7 @@ const POSTS = [
     "date": "الأحد 21 مارس · 12:00 ظهرًا",
     "video": "videos/post121.mp4",
     "poster": "videos/post121.jpg",
-    "caption": "#121_tricky_job\nكل الـ callbacks طبعت نفس الرقم؟\nJAVASCRIPT | مستوى: متوسط\nالـ var بتتعمل مرة واحدة على مستوى الـ function، فكل الـ closures بتشاور على نفس المتغير وقيمته النهائية. MDN بيوضّح إن let وconst بيعملوا binding جديد لكل دورة في الـ for (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var).\nالحل: let في أي loop فيه callback، وبلاش var في الكود الجديد.\nلسه بتستخدم var في الـ loops؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
+    "caption": "#121_tricky_job\nكل الـ callbacks طبعت نفس الرقم؟\nJAVASCRIPT\nالـ var بتتعمل مرة واحدة على مستوى الـ function، فكل الـ closures بتشاور على نفس المتغير وقيمته النهائية. MDN بيوضّح إن let وconst بيعملوا binding جديد لكل دورة في الـ for (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var).\nالحل: let في أي loop فيه callback، وبلاش var في الكود الجديد.\nلسه بتستخدم var في الـ loops؟\n#Neo #tricky_job #JavaScript #WebDev #Programming"
   },
   {
     "id": "post122",
@@ -1089,7 +1089,7 @@ const POSTS = [
     "date": "الاثنين 22 مارس · 12:00 ظهرًا",
     "video": "videos/post122.mp4",
     "poster": "videos/post122.jpg",
-    "caption": "#122_tricky_job\nالكيبورد بيفضل مفتوح بعد ما تقفل الشاشة؟\nFLUTTER | مستوى: متوسط\nالحقل بيفضل ماسك الـ focus لو الشاشة اتقفلت من غير unfocus، فالكيبورد بيرجع يفتح مع أول لمسة. توثيق Flutter بيوضّح إن FocusNode بتمسك حالة الـ focus وبتنادي unfocus عشان تسيبها (api.flutter.dev/flutter/widgets/FocusNode-class.html).\nالحل: FocusScope.of(context).unfocus() أو node.unfocus() قبل pop، واعمل dispose للـ node.\nبتعمل unfocus قبل ما تقفل الشاشة؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#122_tricky_job\nالكيبورد بيفضل مفتوح بعد ما تقفل الشاشة؟\nFLUTTER\nالحقل بيفضل ماسك الـ focus لو الشاشة اتقفلت من غير unfocus، فالكيبورد بيرجع يفتح مع أول لمسة. توثيق Flutter بيوضّح إن FocusNode بتمسك حالة الـ focus وبتنادي unfocus عشان تسيبها (api.flutter.dev/flutter/widgets/FocusNode-class.html).\nالحل: FocusScope.of(context).unfocus() أو node.unfocus() قبل pop، واعمل dispose للـ node.\nبتعمل unfocus قبل ما تقفل الشاشة؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post123",
@@ -1098,7 +1098,7 @@ const POSTS = [
     "date": "الثلاثاء 23 مارس · 12:00 ظهرًا",
     "video": "videos/post123.mp4",
     "poster": "videos/post123.jpg",
-    "caption": "#123_tricky_job\nبتكتب helper functions لنصوص كل مرة؟\nDART | مستوى: متوسط\nالـ extension في Dart بتضيف دوال وgetters على نوع موجود من غير ما تورث منه ولا تعدّله. توثيق Dart بيقول إن الـ extension بيتنادى عليه كأنه member عادي على النوع (dart.dev/language/extension-methods).\nالحل: extension على النوع اللي بتكرر عليه helpers، وسمّيها باسم واضح.\nعندك extensions في مشروعك؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+    "caption": "#123_tricky_job\nبتكتب helper functions لنصوص كل مرة؟\nDART\nالـ extension في Dart بتضيف دوال وgetters على نوع موجود من غير ما تورث منه ولا تعدّله. توثيق Dart بيقول إن الـ extension بيتنادى عليه كأنه member عادي على النوع (dart.dev/language/extension-methods).\nالحل: extension على النوع اللي بتكرر عليه helpers، وسمّيها باسم واضح.\nعندك extensions في مشروعك؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   },
   {
     "id": "post124",
@@ -1107,7 +1107,7 @@ const POSTS = [
     "date": "الأربعاء 24 مارس · 12:00 ظهرًا",
     "video": "videos/post124.mp4",
     "poster": "videos/post124.jpg",
-    "caption": "#124_tricky_job\nبتلف على ليستتين بنفس الـ index؟\nPYTHON | مستوى: مبتدئ\nzip بتجيب عنصر من كل iterable في نفس الدورة وبتوقف عند أقصر واحدة، فمفيش IndexError. توثيق Python بيوصف zip كدالة بترجع tuples لحد ما أقصر input يخلص (docs.python.org/3/library/functions.html#zip).\nالحل: for x, y in zip(a, b)، ولو الطولين مختلفين راجع انت عايز إيه.\nبتستخدم zip ولا range(len())؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#124_tricky_job\nبتلف على ليستتين بنفس الـ index؟\nPYTHON\nzip بتجيب عنصر من كل iterable في نفس الدورة وبتوقف عند أقصر واحدة، فمفيش IndexError. توثيق Python بيوصف zip كدالة بترجع tuples لحد ما أقصر input يخلص (docs.python.org/3/library/functions.html#zip).\nالحل: for x, y in zip(a, b)، ولو الطولين مختلفين راجع انت عايز إيه.\nبتستخدم zip ولا range(len())؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post125",
@@ -1116,7 +1116,7 @@ const POSTS = [
     "date": "الخميس 25 مارس · 12:00 ظهرًا",
     "video": "videos/post125.mp4",
     "poster": "videos/post125.jpg",
-    "caption": "#125_tricky_job\nعمود فاضي في التقرير وانت مش عارف ليه؟\nSQL | مستوى: متوسط\nالـ NULL معناها قيمة غير موجودة، وأي عملية عليها بترجع NULL، فبتوصل للعرض فاضية. توثيق PostgreSQL بيشرح إن COALESCE بترجع أول وسيط مش NULL، وبتستخدم كقيمة بديلة (postgresql.org/docs/current/functions-conditional.html).\nالحل: COALESCE(col, بديل) في الـ query، أو تعامل مع الـ null في الكود.\nبتستخدم COALESCE في التقارير؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#125_tricky_job\nعمود فاضي في التقرير وانت مش عارف ليه؟\nSQL\nالـ NULL معناها قيمة غير موجودة، وأي عملية عليها بترجع NULL، فبتوصل للعرض فاضية. توثيق PostgreSQL بيشرح إن COALESCE بترجع أول وسيط مش NULL، وبتستخدم كقيمة بديلة (postgresql.org/docs/current/functions-conditional.html).\nالحل: COALESCE(col, بديل) في الـ query، أو تعامل مع الـ null في الكود.\nبتستخدم COALESCE في التقارير؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post126",
@@ -1125,7 +1125,7 @@ const POSTS = [
     "date": "الجمعة 26 مارس · 12:00 ظهرًا",
     "video": "videos/post126.mp4",
     "poster": "videos/post126.jpg",
-    "caption": "#126_tricky_job\nالـ merge وقف والملف فيه علامات غريبة؟\nGIT | مستوى: مبتدئ\nلما Git يقف عند conflict بيسيب الملف فيه علامات بتفصل النسختين، والملف بيفضل غير صالح لحد ما تحله. توثيق Git بيقول إن الحل إنك تعدّل الملف، تعمل git add، وبعدين git commit لإكمال الـ merge (git-scm.com/docs/git-merge).\nالحل: افتح الملف، اختار النسخة الصح، امسح العلامات، git add، git commit.\nبتحل الـ conflicts بإيدك ولا بأداة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#126_tricky_job\nالـ merge وقف والملف فيه علامات غريبة؟\nGIT\nلما Git يقف عند conflict بيسيب الملف فيه علامات بتفصل النسختين، والملف بيفضل غير صالح لحد ما تحله. توثيق Git بيقول إن الحل إنك تعدّل الملف، تعمل git add، وبعدين git commit لإكمال الـ merge (git-scm.com/docs/git-merge).\nالحل: افتح الملف، اختار النسخة الصح، امسح العلامات، git add، git commit.\nبتحل الـ conflicts بإيدك ولا بأداة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post127",
@@ -1134,7 +1134,7 @@ const POSTS = [
     "date": "السبت 27 مارس · 12:00 ظهرًا",
     "video": "videos/post127.mp4",
     "poster": "videos/post127.jpg",
-    "caption": "#127_tricky_job\nالعناصر اتزنقت في سطر واحد؟\nCSS | مستوى: مبتدئ\nالـ flex-wrap قيمته الافتراضية nowrap، فالعناصر بتفضل في سطر واحد وبتتضغط بدل ما تنزل. MDN بيشرح إن wrap بتسمح للعناصر تنزل لسطر جديد لما مفيش مساحة (developer.mozilla.org/en-US/docs/Web/CSS/flex-wrap).\nالحل: flex-wrap: wrap مع gap، أو grid لو الصفوف منتظمة.\nبتنسى flex-wrap في الكروت؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#127_tricky_job\nالعناصر اتزنقت في سطر واحد؟\nCSS\nالـ flex-wrap قيمته الافتراضية nowrap، فالعناصر بتفضل في سطر واحد وبتتضغط بدل ما تنزل. MDN بيشرح إن wrap بتسمح للعناصر تنزل لسطر جديد لما مفيش مساحة (developer.mozilla.org/en-US/docs/Web/CSS/flex-wrap).\nالحل: flex-wrap: wrap مع gap، أو grid لو الصفوف منتظمة.\nبتنسى flex-wrap في الكروت؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post128",
@@ -1143,7 +1143,7 @@ const POSTS = [
     "date": "الأحد 28 مارس · 12:00 ظهرًا",
     "video": "videos/post128.mp4",
     "poster": "videos/post128.jpg",
-    "caption": "#128_tricky_job\nفحص الزوجي طلع غلط لكل الأرقام؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nعلامة % بترجّع باقي القسمة، فـ n % 2 بتساوي 0 للأرقام الزوجية و1 للفردية، أما n / 2 فبترجع الناتج نفسه. توثيق Python بيوصف % كعامل باقي القسمة في العمليات الحسابية (docs.python.org/3/reference/expressions.html).\nالحل: n % 2 == 0 للزوجي، و n % 2 != 0 للفردي.\nبتستخدم % ولا / في الفحص؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#128_tricky_job\nفحص الزوجي طلع غلط لكل الأرقام؟\nBASIC PROGRAMMING\nعلامة % بترجّع باقي القسمة، فـ n % 2 بتساوي 0 للأرقام الزوجية و1 للفردية، أما n / 2 فبترجع الناتج نفسه. توثيق Python بيوصف % كعامل باقي القسمة في العمليات الحسابية (docs.python.org/3/reference/expressions.html).\nالحل: n % 2 == 0 للزوجي، و n % 2 != 0 للفردي.\nبتستخدم % ولا / في الفحص؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post129",
@@ -1152,7 +1152,7 @@ const POSTS = [
     "date": "الاثنين 29 مارس · 12:00 ظهرًا",
     "video": "videos/post129.mp4",
     "poster": "videos/post129.jpg",
-    "caption": "#129_tricky_job\nالسحب من فوق مش بيعمل refresh؟\nFLUTTER | مستوى: متوسط\nالـ RefreshIndicator بيسمع لسحب الـ scrollable اللي جواه، فلو الطفل Column مش بتعمل scroll مفيش سحب يتسمع. توثيق Flutter بيقول إنه لازم يكون جواه widget بتعمل scroll زي ListView (api.flutter.dev/flutter/material/RefreshIndicator-class.html).\nالحل: حط ListView أو SingleChildScrollView جوه الـ RefreshIndicator.\nبتحط RefreshIndicator على Column؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#129_tricky_job\nالسحب من فوق مش بيعمل refresh؟\nFLUTTER\nالـ RefreshIndicator بيسمع لسحب الـ scrollable اللي جواه، فلو الطفل Column مش بتعمل scroll مفيش سحب يتسمع. توثيق Flutter بيقول إنه لازم يكون جواه widget بتعمل scroll زي ListView (api.flutter.dev/flutter/material/RefreshIndicator-class.html).\nالحل: حط ListView أو SingleChildScrollView جوه الـ RefreshIndicator.\nبتحط RefreshIndicator على Column؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post130",
@@ -1161,7 +1161,7 @@ const POSTS = [
     "date": "الثلاثاء 30 مارس · 12:00 ظهرًا",
     "video": "videos/post130.mp4",
     "poster": "videos/post130.jpg",
-    "caption": "#130_tricky_job\nبتكتب str() في كل print؟\nPYTHON | مستوى: مبتدئ\nالـ f-string بتحسب أي تعبير جوه الأقواس وتحطه في النص، فمش محتاج تجمع بـ + ولا تحوّل بـ str. توثيق Python بيوصف الـ formatted string literals كطريقة الكتابة بـ f قبل النص (docs.python.org/3/reference/lexical_analysis.html#f-strings).\nالحل: f\"...{var}...\" بدل الجمع بـ +، و :.2f لو محتاج تنسيق رقم.\nبتستخدم f-string ولا + في الطباعة؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#130_tricky_job\nبتكتب str() في كل print؟\nPYTHON\nالـ f-string بتحسب أي تعبير جوه الأقواس وتحطه في النص، فمش محتاج تجمع بـ + ولا تحوّل بـ str. توثيق Python بيوصف الـ formatted string literals كطريقة الكتابة بـ f قبل النص (docs.python.org/3/reference/lexical_analysis.html#f-strings).\nالحل: f\"...{var}...\" بدل الجمع بـ +، و :.2f لو محتاج تنسيق رقم.\nبتستخدم f-string ولا + في الطباعة؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post131",
@@ -1170,7 +1170,7 @@ const POSTS = [
     "date": "الأربعاء 31 مارس · 12:00 ظهرًا",
     "video": "videos/post131.mp4",
     "poster": "videos/post131.jpg",
-    "caption": "#131_tricky_job\nالصفحة التانية فيها صفوف من الأولى؟\nSQL | مستوى: متوسط\nالـ LIMIT و OFFSET بياخدوا من نتيجة الاستعلام زي ما هي، ومن غير ORDER BY مفيش ترتيب مضمون بين التنفيذين. توثيق PostgreSQL بيشرح إن الصفحات لازم يكون ليها ترتيب واضح عشان النتيجة تكون ثابتة (postgresql.org/docs/current/queries-limit.html).\nالحل: ORDER BY على عمود فريد أو زوّد id كـ tie-breaker مع الـ LIMIT.\nبتعمل ORDER BY قبل الـ paging؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#131_tricky_job\nالصفحة التانية فيها صفوف من الأولى؟\nSQL\nالـ LIMIT و OFFSET بياخدوا من نتيجة الاستعلام زي ما هي، ومن غير ORDER BY مفيش ترتيب مضمون بين التنفيذين. توثيق PostgreSQL بيشرح إن الصفحات لازم يكون ليها ترتيب واضح عشان النتيجة تكون ثابتة (postgresql.org/docs/current/queries-limit.html).\nالحل: ORDER BY على عمود فريد أو زوّد id كـ tie-breaker مع الـ LIMIT.\nبتعمل ORDER BY قبل الـ paging؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post132",
@@ -1179,7 +1179,7 @@ const POSTS = [
     "date": "الخميس 1 أبريل · 12:00 ظهرًا",
     "video": "videos/post132.mp4",
     "poster": "videos/post132.jpg",
-    "caption": "#132_tricky_job\ngit branch -d بيرفض يحذف الفرع؟\nGIT | مستوى: مبتدئ\nالـ -d بتحذف الفرع بس لو الـ commits بتاعته موجودة في فرع تاني، وده حماية من ضياع شغل. توثيق Git بيقول إن -D بتحذف بالقوة، والـ -d بترفض لو الفرع مش مدموج (git-scm.com/docs/git-branch).\nالحل: شوف git branch --merged، ولو الشغل مدموج فعلاً استخدم -D عن قصد.\nبتحذف الفروع القديمة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#132_tricky_job\ngit branch -d بيرفض يحذف الفرع؟\nGIT\nالـ -d بتحذف الفرع بس لو الـ commits بتاعته موجودة في فرع تاني، وده حماية من ضياع شغل. توثيق Git بيقول إن -D بتحذف بالقوة، والـ -d بترفض لو الفرع مش مدموج (git-scm.com/docs/git-branch).\nالحل: شوف git branch --merged، ولو الشغل مدموج فعلاً استخدم -D عن قصد.\nبتحذف الفروع القديمة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post133",
@@ -1188,7 +1188,7 @@ const POSTS = [
     "date": "الجمعة 2 أبريل · 12:00 ظهرًا",
     "video": "videos/post133.mp4",
     "poster": "videos/post133.jpg",
-    "caption": "#133_tricky_job\nالأعمدة طلعت مش متساوية؟\nCSS | مستوى: مبتدئ\nالـ fr وحدة بتقسّم المساحة المتاحة بعد الـ gaps، فـ repeat(3, 1fr) بيدّي 3 أعمدة متساوية مهما كان المحتوى. MDN بيشرح إن fr بيتوزّع على المساحة الحرة في الـ grid container (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns).\nالحل: display: grid مع grid-template-columns: repeat(3, 1fr) و gap.\nبتعمل الأعمدة بـ flex ولا grid؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#133_tricky_job\nالأعمدة طلعت مش متساوية؟\nCSS\nالـ fr وحدة بتقسّم المساحة المتاحة بعد الـ gaps، فـ repeat(3, 1fr) بيدّي 3 أعمدة متساوية مهما كان المحتوى. MDN بيشرح إن fr بيتوزّع على المساحة الحرة في الـ grid container (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns).\nالحل: display: grid مع grid-template-columns: repeat(3, 1fr) و gap.\nبتعمل الأعمدة بـ flex ولا grid؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post134",
@@ -1197,7 +1197,7 @@ const POSTS = [
     "date": "السبت 3 أبريل · 12:00 ظهرًا",
     "video": "videos/post134.mp4",
     "poster": "videos/post134.jpg",
-    "caption": "#134_tricky_job\nرد الـ API كسر الصفحة؟\nJAVASCRIPT | مستوى: مبتدئ\nJSON.parse بترمي SyntaxError لو النص مش JSON صحيح، زي رد فاضي أو HTML من صفحة error. MDN بيوضّح إن الدالة بترمي استثناء عند الفشل ومش بترجع قيمة بديلة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse).\nالحل: try/catch حوالين الـ parse، وافحص النص قبلها لو جاي من الشبكة.\nبتعمل try/catch حوالين JSON.parse؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#134_tricky_job\nرد الـ API كسر الصفحة؟\nJAVASCRIPT\nJSON.parse بترمي SyntaxError لو النص مش JSON صحيح، زي رد فاضي أو HTML من صفحة error. MDN بيوضّح إن الدالة بترمي استثناء عند الفشل ومش بترجع قيمة بديلة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse).\nالحل: try/catch حوالين الـ parse، وافحص النص قبلها لو جاي من الشبكة.\nبتعمل try/catch حوالين JSON.parse؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post135",
@@ -1206,7 +1206,7 @@ const POSTS = [
     "date": "الأحد 4 أبريل · 12:00 ظهرًا",
     "video": "videos/post135.mp4",
     "poster": "videos/post135.jpg",
-    "caption": "#135_tricky_job\nبتكتب if/else عشان تختار قيمة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالتعبير الشرطي في Python بترجع قيمة واحدة من اتنين حسب الشرط، فبيستبدل if/else اللي بياخد قيمة بس. توثيق Python بيوصف الـ conditional expression بالشكل a if cond else b (docs.python.org/3/reference/expressions.html#conditional-expressions).\nالحل: استخدمه لما تختار قيمة، وسبه بعيد لو فيه منطق أكتر من سطر.\nبتستخدم التعبير الشرطي؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#135_tricky_job\nبتكتب if/else عشان تختار قيمة؟\nBASIC PROGRAMMING\nالتعبير الشرطي في Python بترجع قيمة واحدة من اتنين حسب الشرط، فبيستبدل if/else اللي بياخد قيمة بس. توثيق Python بيوصف الـ conditional expression بالشكل a if cond else b (docs.python.org/3/reference/expressions.html#conditional-expressions).\nالحل: استخدمه لما تختار قيمة، وسبه بعيد لو فيه منطق أكتر من سطر.\nبتستخدم التعبير الشرطي؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post136",
@@ -1215,7 +1215,7 @@ const POSTS = [
     "date": "الاثنين 5 أبريل · 12:00 ظهرًا",
     "video": "videos/post136.mp4",
     "poster": "videos/post136.jpg",
-    "caption": "#136_tricky_job\nالكيبورد بيغطي الـ TextField؟\nFLUTTER | مستوى: متوسط\nالـ Scaffold بيصغّر الـ body بمقدار لوحة المفاتيح عن طريق resizeToAvoidBottomInset، ولو قفلتها أو المحتوى مش بيعمل scroll الحقل بيتغطى. توثيق Flutter بيشرح إن الخاصية دي بتحدد إذا كان الـ body بيتصغّر مع الـ keyboard (api.flutter.dev/flutter/material/Scaffold/resizeToAvoidBottomInset.html).\nالحل: سيب resizeToAvoidBottomInset زي ما هي، وحط المحتوى في SingleChildScrollView.\nبتحط Form جوه SingleChildScrollView؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#136_tricky_job\nالكيبورد بيغطي الـ TextField؟\nFLUTTER\nالـ Scaffold بيصغّر الـ body بمقدار لوحة المفاتيح عن طريق resizeToAvoidBottomInset، ولو قفلتها أو المحتوى مش بيعمل scroll الحقل بيتغطى. توثيق Flutter بيشرح إن الخاصية دي بتحدد إذا كان الـ body بيتصغّر مع الـ keyboard (api.flutter.dev/flutter/material/Scaffold/resizeToAvoidBottomInset.html).\nالحل: سيب resizeToAvoidBottomInset زي ما هي، وحط المحتوى في SingleChildScrollView.\nبتحط Form جوه SingleChildScrollView؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post137",
@@ -1224,7 +1224,7 @@ const POSTS = [
     "date": "الثلاثاء 6 أبريل · 12:00 ظهرًا",
     "video": "videos/post137.mp4",
     "poster": "videos/post137.jpg",
-    "caption": "#137_tricky_job\nالشاشة بتاخد وقت طويل في التحميل؟\nDART | مستوى: متوسط\nالـ await جوه loop بيستنى كل Future قبل ما يبدأ اللي بعده، فالمجموع بيبقى مجموع الأوقات. توثيق Dart بيقول إن Future.wait بتستنى مجموعة Futures كلها مع بعض وبترجع نتايجهم بالترتيب (api.dart.dev/stable/dart-core/Future/wait.html).\nالحل: Future.wait على الطلبات المستقلة، وسبه loop لو كل واحدة محتاجة نتيجة اللي قبلها.\nعندك await جوه loop؟\n#Neo #tricky_job #Dart #Flutter #Performance"
+    "caption": "#137_tricky_job\nالشاشة بتاخد وقت طويل في التحميل؟\nDART\nالـ await جوه loop بيستنى كل Future قبل ما يبدأ اللي بعده، فالمجموع بيبقى مجموع الأوقات. توثيق Dart بيقول إن Future.wait بتستنى مجموعة Futures كلها مع بعض وبترجع نتايجهم بالترتيب (api.dart.dev/stable/dart-core/Future/wait.html).\nالحل: Future.wait على الطلبات المستقلة، وسبه loop لو كل واحدة محتاجة نتيجة اللي قبلها.\nعندك await جوه loop؟\n#Neo #tricky_job #Dart #Flutter #Performance"
   },
   {
     "id": "post138",
@@ -1233,7 +1233,7 @@ const POSTS = [
     "date": "الأربعاء 7 أبريل · 12:00 ظهرًا",
     "video": "videos/post138.mp4",
     "poster": "videos/post138.jpg",
-    "caption": "#138_tricky_job\nعمود فيه نفس القيمة متكررة كل صف؟\nSQL | مستوى: مبتدئ\nDISTINCT بتشيل الصفوف المتكررة من النتيجة، فبترجع قيمة واحدة لكل تركيبة مختلفة. توثيق PostgreSQL بيوضح إن DISTINCT ON و DISTINCT بيشتغلوا على الصفوف الناتجة بعد الـ SELECT (postgresql.org/docs/current/sql-select.html).\nالحل: DISTINCT لما تحتاج قيم فريدة، و GROUP BY لو محتاج تجميع معاه.\nبتستخدم DISTINCT ولا GROUP BY؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#138_tricky_job\nعمود فيه نفس القيمة متكررة كل صف؟\nSQL\nDISTINCT بتشيل الصفوف المتكررة من النتيجة، فبترجع قيمة واحدة لكل تركيبة مختلفة. توثيق PostgreSQL بيوضح إن DISTINCT ON و DISTINCT بيشتغلوا على الصفوف الناتجة بعد الـ SELECT (postgresql.org/docs/current/sql-select.html).\nالحل: DISTINCT لما تحتاج قيم فريدة، و GROUP BY لو محتاج تجميع معاه.\nبتستخدم DISTINCT ولا GROUP BY؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post139",
@@ -1242,7 +1242,7 @@ const POSTS = [
     "date": "الخميس 8 أبريل · 12:00 ظهرًا",
     "video": "videos/post139.mp4",
     "poster": "videos/post139.jpg",
-    "caption": "#139_tricky_job\ngit push بيرفض ويطلب upstream؟\nGIT | مستوى: مبتدئ\nالفرع المحلي مش مربوط بفرع على الريموت، فـ git push مش عارف يدفع فين. توثيق Git بيقول إن -u أو --set-upstream بتربط الفرع المحلي بالبعيد مرة واحدة وبتخلي push و pull يعرفوا المسار (git-scm.com/docs/git-push).\nالحل: git push -u origin اسم-الفرع أول مرة، وبعدها git push لوحده.\nبتعمل -u أول مرة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#139_tricky_job\ngit push بيرفض ويطلب upstream؟\nGIT\nالفرع المحلي مش مربوط بفرع على الريموت، فـ git push مش عارف يدفع فين. توثيق Git بيقول إن -u أو --set-upstream بتربط الفرع المحلي بالبعيد مرة واحدة وبتخلي push و pull يعرفوا المسار (git-scm.com/docs/git-push).\nالحل: git push -u origin اسم-الفرع أول مرة، وبعدها git push لوحده.\nبتعمل -u أول مرة؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post140",
@@ -1251,7 +1251,7 @@ const POSTS = [
     "date": "الجمعة 9 أبريل · 12:00 ظهرًا",
     "video": "videos/post140.mp4",
     "poster": "videos/post140.jpg",
-    "caption": "#140_tricky_job\nالعنصر طار لآخر الصفحة؟\nCSS | مستوى: متوسط\nالـ absolute بيتحسب بالنسبة لأقرب أب عنده position مش static، ولو مفيش أب كده بيرجع للصفحة كلها. MDN بيشرح إن العنصر المطلق بيتشال من الـ flow وبيتمركز على أقرب containing block متحدد (developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning).\nالحل: position: relative على الأب، وبعدها top و left على العنصر.\nبتحط relative على الأب؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#140_tricky_job\nالعنصر طار لآخر الصفحة؟\nCSS\nالـ absolute بيتحسب بالنسبة لأقرب أب عنده position مش static، ولو مفيش أب كده بيرجع للصفحة كلها. MDN بيشرح إن العنصر المطلق بيتشال من الـ flow وبيتمركز على أقرب containing block متحدد (developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning).\nالحل: position: relative على الأب، وبعدها top و left على العنصر.\nبتحط relative على الأب؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post141",
@@ -1260,7 +1260,7 @@ const POSTS = [
     "date": "السبت 10 أبريل · 12:00 ظهرًا",
     "video": "videos/post141.mp4",
     "poster": "videos/post141.jpg",
-    "caption": "#141_tricky_job\nقراءة حقل جوه object بيكسر الصفحة؟\nJAVASCRIPT | مستوى: متوسط\nلو أي جزء في السلسلة null أو undefined، القراءة العادية بترمي TypeError. MDN بيوضّح إن ?. بترجع undefined بدل ما ترمي لما الجزء اللي قبلها يكون null أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining).\nالحل: ?. على كل مستوى ممكن يكون null، و ?? للقيمة البديلة.\nبتستخدم ?. في القراءات المتداخلة؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#141_tricky_job\nقراءة حقل جوه object بيكسر الصفحة؟\nJAVASCRIPT\nلو أي جزء في السلسلة null أو undefined، القراءة العادية بترمي TypeError. MDN بيوضّح إن ?. بترجع undefined بدل ما ترمي لما الجزء اللي قبلها يكون null أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining).\nالحل: ?. على كل مستوى ممكن يكون null، و ?? للقيمة البديلة.\nبتستخدم ?. في القراءات المتداخلة؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post142",
@@ -1269,7 +1269,7 @@ const POSTS = [
     "date": "الأحد 11 أبريل · 12:00 ظهرًا",
     "video": "videos/post142.mp4",
     "poster": "videos/post142.jpg",
-    "caption": "#142_tricky_job\nالصورة طلعت مضغوطة؟\nFLUTTER | مستوى: مبتدئ\nلما تحدد عرض وارتفاع مش على نسبة الصورة الأصلية، الصورة بتتمدد. توثيق Flutter بيقول إن AspectRatio بتحاول تحافظ على نسبة معينة للطفل، و BoxFit.cover بيغطي المساحة من غير تشويه (api.flutter.dev/flutter/widgets/AspectRatio-class.html).\nالحل: AspectRatio مع BoxFit.cover، أو Image مع fit لو الأب متحدد.\nبتحدد نسبة الصورة إزاي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#142_tricky_job\nالصورة طلعت مضغوطة؟\nFLUTTER\nلما تحدد عرض وارتفاع مش على نسبة الصورة الأصلية، الصورة بتتمدد. توثيق Flutter بيقول إن AspectRatio بتحاول تحافظ على نسبة معينة للطفل، و BoxFit.cover بيغطي المساحة من غير تشويه (api.flutter.dev/flutter/widgets/AspectRatio-class.html).\nالحل: AspectRatio مع BoxFit.cover، أو Image مع fit لو الأب متحدد.\nبتحدد نسبة الصورة إزاي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post143",
@@ -1278,7 +1278,7 @@ const POSTS = [
     "date": "الاثنين 12 أبريل · 12:00 ظهرًا",
     "video": "videos/post143.mp4",
     "poster": "videos/post143.jpg",
-    "caption": "#143_tricky_job\nبتلف على ليستة عشان تعمل dict؟\nPYTHON | مستوى: مبتدئ\nالـ dict comprehension بتبني قاموس من iterable في تعبير واحد، والمفاتيح والقيم بتتحدد جوه الأقواس. توثيق Python بيشرح صيغة الـ comprehensions للقواميس والمجموعات (docs.python.org/3/tutorial/datastructures.html#dictionaries).\nالحل: {k: v for ...} بدل الـ loop، وخليها سطر واحد مقروء.\nبتستخدم dict comprehension؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#143_tricky_job\nبتلف على ليستة عشان تعمل dict؟\nPYTHON\nالـ dict comprehension بتبني قاموس من iterable في تعبير واحد، والمفاتيح والقيم بتتحدد جوه الأقواس. توثيق Python بيشرح صيغة الـ comprehensions للقواميس والمجموعات (docs.python.org/3/tutorial/datastructures.html#dictionaries).\nالحل: {k: v for ...} بدل الـ loop، وخليها سطر واحد مقروء.\nبتستخدم dict comprehension؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post144",
@@ -1287,7 +1287,7 @@ const POSTS = [
     "date": "الثلاثاء 13 أبريل · 12:00 ظهرًا",
     "video": "videos/post144.mp4",
     "poster": "videos/post144.jpg",
-    "caption": "#144_tricky_job\nبتقارن بـ -1 في كل مكان؟\nJAVASCRIPT | مستوى: مبتدئ\nincludes بترجع true أو false لو القيمة موجودة، بدل ما تقارن ناتج indexOf بـ -1. MDN بيوصف Array.prototype.includes كفحص وجود بيرجع قيمة منطقية (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes).\nالحل: includes للفحص، و indexOf لما تحتاج المكان نفسه.\nبتستخدم includes ولا indexOf؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#144_tricky_job\nبتقارن بـ -1 في كل مكان؟\nJAVASCRIPT\nincludes بترجع true أو false لو القيمة موجودة، بدل ما تقارن ناتج indexOf بـ -1. MDN بيوصف Array.prototype.includes كفحص وجود بيرجع قيمة منطقية (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes).\nالحل: includes للفحص، و indexOf لما تحتاج المكان نفسه.\nبتستخدم includes ولا indexOf؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post145",
@@ -1296,7 +1296,7 @@ const POSTS = [
     "date": "الأربعاء 14 أبريل · 12:00 ظهرًا",
     "video": "videos/post145.mp4",
     "poster": "videos/post145.jpg",
-    "caption": "#145_tricky_job\nالـ INSERT بيرمي duplicate key؟\nSQL | مستوى: متوسط\nلو العمود عليه unique أو primary key، الإدخال التاني بيفشل. توثيق PostgreSQL بيشرح إن ON CONFLICT بتحدد إيه يحصل لما الصف موجود، وEXCLUDED بتشاور على القيم اللي كنت بتحاول تدخلها (postgresql.org/docs/current/sql-insert.html).\nالحل: ON CONFLICT (المفتاح) DO UPDATE SET ... بدل ما تعمل select بعدين insert.\nبتعمل upsert إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#145_tricky_job\nالـ INSERT بيرمي duplicate key؟\nSQL\nلو العمود عليه unique أو primary key، الإدخال التاني بيفشل. توثيق PostgreSQL بيشرح إن ON CONFLICT بتحدد إيه يحصل لما الصف موجود، وEXCLUDED بتشاور على القيم اللي كنت بتحاول تدخلها (postgresql.org/docs/current/sql-insert.html).\nالحل: ON CONFLICT (المفتاح) DO UPDATE SET ... بدل ما تعمل select بعدين insert.\nبتعمل upsert إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post146",
@@ -1305,7 +1305,7 @@ const POSTS = [
     "date": "الخميس 15 أبريل · 12:00 ظهرًا",
     "video": "videos/post146.mp4",
     "poster": "videos/post146.jpg",
-    "caption": "#146_tricky_job\nمش لاقي الـ commit اللي غيّر حاجة؟\nGIT | مستوى: متوسط\ngit log --grep بيدوّر في رسايل الـ commits، و -S بتدوّر في التغييرات نفسها لما نص معين اتضاف أو اتشال. توثيق Git بيوصف خيارات البحث دي في git log (git-scm.com/docs/git-log).\nالحل: --grep للرسالة، و -S للنص في الكود، وزوّد --oneline للقراءة.\nبتدور في الـ history إزاي؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#146_tricky_job\nمش لاقي الـ commit اللي غيّر حاجة؟\nGIT\ngit log --grep بيدوّر في رسايل الـ commits، و -S بتدوّر في التغييرات نفسها لما نص معين اتضاف أو اتشال. توثيق Git بيوصف خيارات البحث دي في git log (git-scm.com/docs/git-log).\nالحل: --grep للرسالة، و -S للنص في الكود، وزوّد --oneline للقراءة.\nبتدور في الـ history إزاي؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post147",
@@ -1314,7 +1314,7 @@ const POSTS = [
     "date": "الجمعة 16 أبريل · 12:00 ظهرًا",
     "video": "videos/post147.mp4",
     "poster": "videos/post147.jpg",
-    "caption": "#147_tricky_job\nالتأثير فضل ثابت بعد اللمس؟\nCSS | مستوى: مبتدئ\nشاشات اللمس مفيش فيها hover حقيقي، فالمتصفح بيفضل حاطط الحالة بعد اللمس. MDN بيشرح إن @media (hover: hover) بتتفعل على الأجهزة اللي عندها مؤشر حقيقي (developer.mozilla.org/en-US/docs/Web/CSS/@media/hover).\nالحل: لف أي hover في @media (hover: hover) و pointer: fine.\nبتلف الـ hover في media query؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#147_tricky_job\nالتأثير فضل ثابت بعد اللمس؟\nCSS\nشاشات اللمس مفيش فيها hover حقيقي، فالمتصفح بيفضل حاطط الحالة بعد اللمس. MDN بيشرح إن @media (hover: hover) بتتفعل على الأجهزة اللي عندها مؤشر حقيقي (developer.mozilla.org/en-US/docs/Web/CSS/@media/hover).\nالحل: لف أي hover في @media (hover: hover) و pointer: fine.\nبتلف الـ hover في media query؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post148",
@@ -1323,7 +1323,7 @@ const POSTS = [
     "date": "السبت 17 أبريل · 12:00 ظهرًا",
     "video": "videos/post148.mp4",
     "poster": "videos/post148.jpg",
-    "caption": "#148_tricky_job\nالصورة بتطلع مكسورة عند المستخدم؟\nFLUTTER | مستوى: متوسط\nImage.network من غير errorBuilder بيرسم أيقونة مكسورة لو التحميل فشل، ومفيش طريقة للمستخدم يعيد المحاولة. توثيق Flutter بيقول إن errorBuilder بتتنادى لما الصورة تفشل وبتاخد الـ context والخطأ (api.flutter.dev/flutter/widgets/Image/errorBuilder.html).\nالحل: errorBuilder مع زرار إعادة محاولة، و loadingBuilder للانتظار.\nبتحدد errorBuilder لكل صورة من النت؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#148_tricky_job\nالصورة بتطلع مكسورة عند المستخدم؟\nFLUTTER\nImage.network من غير errorBuilder بيرسم أيقونة مكسورة لو التحميل فشل، ومفيش طريقة للمستخدم يعيد المحاولة. توثيق Flutter بيقول إن errorBuilder بتتنادى لما الصورة تفشل وبتاخد الـ context والخطأ (api.flutter.dev/flutter/widgets/Image/errorBuilder.html).\nالحل: errorBuilder مع زرار إعادة محاولة، و loadingBuilder للانتظار.\nبتحدد errorBuilder لكل صورة من النت؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post149",
@@ -1332,7 +1332,7 @@ const POSTS = [
     "date": "الأحد 18 أبريل · 12:00 ظهرًا",
     "video": "videos/post149.mp4",
     "poster": "videos/post149.jpg",
-    "caption": "#149_tricky_job\nالملف بيفضل مفتوح لما يحصل exception؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالكود اللي بعد الـ exception مش بيتنفّذ، فالتنضيف بيضيع. توثيق Python بيقول إن الـ finally بتتنفّذ دايمًا، سواء حصل استثناء أو لأ (docs.python.org/3/tutorial/errors.html#defining-clean-up-actions).\nالحل: حط التنضيف في finally، أو استخدم with اللي بيعملها لوحده.\nبتستخدم finally للتنضيف؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#149_tricky_job\nالملف بيفضل مفتوح لما يحصل exception؟\nBASIC PROGRAMMING\nالكود اللي بعد الـ exception مش بيتنفّذ، فالتنضيف بيضيع. توثيق Python بيقول إن الـ finally بتتنفّذ دايمًا، سواء حصل استثناء أو لأ (docs.python.org/3/tutorial/errors.html#defining-clean-up-actions).\nالحل: حط التنضيف في finally، أو استخدم with اللي بيعملها لوحده.\nبتستخدم finally للتنضيف؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post150",
@@ -1341,7 +1341,7 @@ const POSTS = [
     "date": "الاثنين 19 أبريل · 12:00 ظهرًا",
     "video": "videos/post150.mp4",
     "poster": "videos/post150.jpg",
-    "caption": "#150_tricky_job\nالأرقام الكبيرة كسرت التصميم؟\nFLUTTER | مستوى: مبتدئ\nالنص بحجم خط ثابت مش بيتصغّر لو المساحة ضاقت، فبيطلع بره الأب. توثيق Flutter بيقول إن FittedBox بتغيّر حجم الطفل وتعمله scale عشان يملا المساحة المتاحة (api.flutter.dev/flutter/widgets/FittedBox-class.html).\nالحل: FittedBox مع BoxFit.scaleDown حوالين أي رقم أو نص متغير الطول.\nبتلف الأرقام في FittedBox؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#150_tricky_job\nالأرقام الكبيرة كسرت التصميم؟\nFLUTTER\nالنص بحجم خط ثابت مش بيتصغّر لو المساحة ضاقت، فبيطلع بره الأب. توثيق Flutter بيقول إن FittedBox بتغيّر حجم الطفل وتعمله scale عشان يملا المساحة المتاحة (api.flutter.dev/flutter/widgets/FittedBox-class.html).\nالحل: FittedBox مع BoxFit.scaleDown حوالين أي رقم أو نص متغير الطول.\nبتلف الأرقام في FittedBox؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post151",
@@ -1350,7 +1350,7 @@ const POSTS = [
     "date": "الثلاثاء 20 أبريل · 12:00 ظهرًا",
     "video": "videos/post151.mp4",
     "poster": "videos/post151.jpg",
-    "caption": "#151_tricky_job\nDELETE FROM بيروح في وقت طويل؟\nSQL | مستوى: متوسط\nDELETE بيمشي على الصفوف ويسجلها واحدة واحدة، فبيبقى بطيء على الجداول الكبيرة. توثيق PostgreSQL بيشرح إن TRUNCATE بتشيل كل صفوف الجدول بسرعة أكبر وبتاخد مساحة أقل في الـ log (postgresql.org/docs/current/sql-truncate.html).\nالحل: TRUNCATE للتفريغ الكامل، و DELETE لما تحتاج شرط أو rollback جزئي.\nبتفرّغ الجداول بـ إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#151_tricky_job\nDELETE FROM بيروح في وقت طويل؟\nSQL\nDELETE بيمشي على الصفوف ويسجلها واحدة واحدة، فبيبقى بطيء على الجداول الكبيرة. توثيق PostgreSQL بيشرح إن TRUNCATE بتشيل كل صفوف الجدول بسرعة أكبر وبتاخد مساحة أقل في الـ log (postgresql.org/docs/current/sql-truncate.html).\nالحل: TRUNCATE للتفريغ الكامل، و DELETE لما تحتاج شرط أو rollback جزئي.\nبتفرّغ الجداول بـ إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post152",
@@ -1359,7 +1359,7 @@ const POSTS = [
     "date": "الأربعاء 21 أبريل · 12:00 ظهرًا",
     "video": "videos/post152.mp4",
     "poster": "videos/post152.jpg",
-    "caption": "#152_tricky_job\nالحذف جوه الـ loop ساب عناصر؟\nPYTHON | مستوى: متوسط\nلما تحذف عنصر وانت بتلف على نفس الليستة، العناصر اللي بعده بتتزح مكانه والـ loop بتعدّيه. توثيق Python بيوصي باللف على نسخة لما تحتاج تعدّل الليستة (docs.python.org/3/tutorial/controlflow.html).\nالحل: لف على list(items) أو اعمل ليستة جديدة بالعناصر اللي عايزها.\nبتحذف عناصر جوه loop؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#152_tricky_job\nالحذف جوه الـ loop ساب عناصر؟\nPYTHON\nلما تحذف عنصر وانت بتلف على نفس الليستة، العناصر اللي بعده بتتزح مكانه والـ loop بتعدّيه. توثيق Python بيوصي باللف على نسخة لما تحتاج تعدّل الليستة (docs.python.org/3/tutorial/controlflow.html).\nالحل: لف على list(items) أو اعمل ليستة جديدة بالعناصر اللي عايزها.\nبتحذف عناصر جوه loop؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post153",
@@ -1368,7 +1368,7 @@ const POSTS = [
     "date": "الخميس 22 أبريل · 12:00 ظهرًا",
     "video": "videos/post153.mp4",
     "poster": "videos/post153.jpg",
-    "caption": "#153_tricky_job\nبتنقل بين الفروع عشان تشوف الفرق؟\nGIT | مستوى: متوسط\ngit diff بين فرعين بيوريك التغييرات من غير ما تعمل checkout، و --stat بيدّي ملخص أسماء الملفات وعدد السطور. توثيق Git بيشرح صيغة A..B لمقارنة فرعين أو commitين (git-scm.com/docs/git-diff).\nالحل: git diff --stat main..feature الأول، وبعدها diff عادي للملف اللي يهمك.\nبتقارن الفروع بـ diff؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#153_tricky_job\nبتنقل بين الفروع عشان تشوف الفرق؟\nGIT\ngit diff بين فرعين بيوريك التغييرات من غير ما تعمل checkout، و --stat بيدّي ملخص أسماء الملفات وعدد السطور. توثيق Git بيشرح صيغة A..B لمقارنة فرعين أو commitين (git-scm.com/docs/git-diff).\nالحل: git diff --stat main..feature الأول، وبعدها diff عادي للملف اللي يهمك.\nبتقارن الفروع بـ diff؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post154",
@@ -1377,7 +1377,7 @@ const POSTS = [
     "date": "الجمعة 23 أبريل · 12:00 ظهرًا",
     "video": "videos/post154.mp4",
     "poster": "videos/post154.jpg",
-    "caption": "#154_tricky_job\ntext-overflow: ellipsis مش بتعمل حاجة؟\nCSS | مستوى: مبتدئ\ntext-overflow لوحدها مش بتقطع حاجة، لأن النص بيلف لسطر جديد. MDN بيشرح إنها بتحتاج white-space: nowrap و overflow: hidden عشان تشتغل (developer.mozilla.org/en-US/docs/Web/CSS/text-overflow).\nالحل: white-space: nowrap مع overflow: hidden و text-overflow: ellipsis.\nجربت ellipsis وطلعت مش شغالة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#154_tricky_job\ntext-overflow: ellipsis مش بتعمل حاجة؟\nCSS\ntext-overflow لوحدها مش بتقطع حاجة، لأن النص بيلف لسطر جديد. MDN بيشرح إنها بتحتاج white-space: nowrap و overflow: hidden عشان تشتغل (developer.mozilla.org/en-US/docs/Web/CSS/text-overflow).\nالحل: white-space: nowrap مع overflow: hidden و text-overflow: ellipsis.\nجربت ellipsis وطلعت مش شغالة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post155",
@@ -1386,7 +1386,7 @@ const POSTS = [
     "date": "السبت 24 أبريل · 12:00 ظهرًا",
     "video": "videos/post155.mp4",
     "poster": "videos/post155.jpg",
-    "caption": "#155_tricky_job\nmap على نتيجة querySelectorAll بيرمي؟\nJAVASCRIPT | مستوى: مبتدئ\nquerySelectorAll بترجع NodeList، ودي فيها forEach بس مش كل دوال الـ Array زي map و filter. MDN بيشرح إن Array.from بتحوّل أي iterable لـ array حقيقي (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from).\nالحل: Array.from(els) أو [...els] قبل ما تستخدم map أو filter.\nبتعمل Array.from على الـ NodeList؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#155_tricky_job\nmap على نتيجة querySelectorAll بيرمي؟\nJAVASCRIPT\nquerySelectorAll بترجع NodeList، ودي فيها forEach بس مش كل دوال الـ Array زي map و filter. MDN بيشرح إن Array.from بتحوّل أي iterable لـ array حقيقي (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from).\nالحل: Array.from(els) أو [...els] قبل ما تستخدم map أو filter.\nبتعمل Array.from على الـ NodeList؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post156",
@@ -1395,7 +1395,7 @@ const POSTS = [
     "date": "الأحد 25 أبريل · 12:00 ظهرًا",
     "video": "videos/post156.mp4",
     "poster": "videos/post156.jpg",
-    "caption": "#156_tricky_job\nالمستخدم كتب Admin والشرط رفض؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nمقارنة النصوص في Python حساسة لحالة الحروف، فـ Admin و admin قيمتين مختلفتين. توثيق Python بيوصف lower() كدالة بترجع نسخة كل حروفها صغيرة، وده اللي بيستخدم قبل المقارنة (docs.python.org/3/library/stdtypes.html).\nالحل: name.strip().lower() قبل أي مقارنة نص جاي من المستخدم.\nبتعمل lower قبل المقارنة؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#156_tricky_job\nالمستخدم كتب Admin والشرط رفض؟\nBASIC PROGRAMMING\nمقارنة النصوص في Python حساسة لحالة الحروف، فـ Admin و admin قيمتين مختلفتين. توثيق Python بيوصف lower() كدالة بترجع نسخة كل حروفها صغيرة، وده اللي بيستخدم قبل المقارنة (docs.python.org/3/library/stdtypes.html).\nالحل: name.strip().lower() قبل أي مقارنة نص جاي من المستخدم.\nبتعمل lower قبل المقارنة؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post157",
@@ -1404,7 +1404,7 @@ const POSTS = [
     "date": "الاثنين 26 أبريل · 12:00 ظهرًا",
     "video": "videos/post157.mp4",
     "poster": "videos/post157.jpg",
-    "caption": "#157_tricky_job\nبتعمل متغير عشان تعرف المستخدم اختار إيه؟\nFLUTTER | مستوى: متوسط\nshowDialog بترجع Future بقيمة اللي اتبعتت في Navigator.pop، فتقدر تستقبلها بـ await بدل متغير مشترك. توثيق Flutter بيقول إن الدالة بترجع Future بقيمة نوعها زي ما تحدد (api.flutter.dev/flutter/material/showDialog.html).\nالحل: await showDialog<bool>(...) واستخدم النتيجة، وبعت القيمة من pop.\nبترجّع قيمة من الـ dialogs؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#157_tricky_job\nبتعمل متغير عشان تعرف المستخدم اختار إيه؟\nFLUTTER\nshowDialog بترجع Future بقيمة اللي اتبعتت في Navigator.pop، فتقدر تستقبلها بـ await بدل متغير مشترك. توثيق Flutter بيقول إن الدالة بترجع Future بقيمة نوعها زي ما تحدد (api.flutter.dev/flutter/material/showDialog.html).\nالحل: await showDialog<bool>(...) واستخدم النتيجة، وبعت القيمة من pop.\nبترجّع قيمة من الـ dialogs؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post158",
@@ -1413,7 +1413,7 @@ const POSTS = [
     "date": "الثلاثاء 27 أبريل · 12:00 ظهرًا",
     "video": "videos/post158.mp4",
     "poster": "videos/post158.jpg",
-    "caption": "#158_tricky_job\nالـ ! وقّع التطبيق عند المستخدم؟\nDART | مستوى: متوسط\nالـ ! بتقول للـ compiler إن القيمة مش null، ولو طلعت null التطبيق بيرمي error وقت التشغيل. توثيق Dart بيشرح إن الـ null check operator بيستخدم لما تكون متأكد، وإن ?. و ?? بدايل آمنة (dart.dev/null-safety/understanding-null-safety).\nالحل: استخدم ?. مع ?? بدل !، وخلي ! للحالات اللي مستحيل تكون null.\nبتستخدم ! كتير في الكود؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+    "caption": "#158_tricky_job\nالـ ! وقّع التطبيق عند المستخدم؟\nDART\nالـ ! بتقول للـ compiler إن القيمة مش null، ولو طلعت null التطبيق بيرمي error وقت التشغيل. توثيق Dart بيشرح إن الـ null check operator بيستخدم لما تكون متأكد، وإن ?. و ?? بدايل آمنة (dart.dev/null-safety/understanding-null-safety).\nالحل: استخدم ?. مع ?? بدل !، وخلي ! للحالات اللي مستحيل تكون null.\nبتستخدم ! كتير في الكود؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   },
   {
     "id": "post159",
@@ -1422,7 +1422,7 @@ const POSTS = [
     "date": "الأربعاء 28 أبريل · 12:00 ظهرًا",
     "video": "videos/post159.mp4",
     "poster": "videos/post159.jpg",
-    "caption": "#159_tricky_job\nالتقريب طلع مش اللي متوقع؟\nPYTHON | مستوى: متوسط\nround بتحوّل للزوجي عند التعادل بالظبط، فـ 2.5 بتبقى 2 و3.5 بتبقى 4، وده تقريب البنوك مش التقريب لأعلى. توثيق Python بيشرح إن round بترجع أقرب عدد صحيح وبتختار الزوجي في حالة التعادل (docs.python.org/3/library/functions.html#round).\nالحل: لو محتاج تقريب مالي استخدم Decimal و quantize بـ ROUND_HALF_UP.\nاعتمدت على round في حسابات؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#159_tricky_job\nالتقريب طلع مش اللي متوقع؟\nPYTHON\nround بتحوّل للزوجي عند التعادل بالظبط، فـ 2.5 بتبقى 2 و3.5 بتبقى 4، وده تقريب البنوك مش التقريب لأعلى. توثيق Python بيشرح إن round بترجع أقرب عدد صحيح وبتختار الزوجي في حالة التعادل (docs.python.org/3/library/functions.html#round).\nالحل: لو محتاج تقريب مالي استخدم Decimal و quantize بـ ROUND_HALF_UP.\nاعتمدت على round في حسابات؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post160",
@@ -1431,7 +1431,7 @@ const POSTS = [
     "date": "الخميس 29 أبريل · 12:00 ظهرًا",
     "video": "videos/post160.mp4",
     "poster": "videos/post160.jpg",
-    "caption": "#160_tricky_job\nالمتوسط طالع مش منطقي؟\nSQL | مستوى: متوسط\navg و sum و count(col) بتتجاهل الصفوف اللي القيمة فيها NULL، فالمقام بيبقى أصغر من عدد الصفوف. توثيق PostgreSQL بيقول إن دوال التجميع دي بتتخطى الـ NULL إلا لو حددت غير كده (postgresql.org/docs/current/functions-aggregate.html).\nالحل: حدد انت عايز الـ NULL تتحسب إزاي، واستخدم COALESCE أو count(*) للمقام.\nبتحسب المتوسط على عمود فيه NULL؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#160_tricky_job\nالمتوسط طالع مش منطقي؟\nSQL\navg و sum و count(col) بتتجاهل الصفوف اللي القيمة فيها NULL، فالمقام بيبقى أصغر من عدد الصفوف. توثيق PostgreSQL بيقول إن دوال التجميع دي بتتخطى الـ NULL إلا لو حددت غير كده (postgresql.org/docs/current/functions-aggregate.html).\nالحل: حدد انت عايز الـ NULL تتحسب إزاي، واستخدم COALESCE أو count(*) للمقام.\nبتحسب المتوسط على عمود فيه NULL؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post161",
@@ -1440,7 +1440,7 @@ const POSTS = [
     "date": "الجمعة 30 أبريل · 12:00 ظهرًا",
     "video": "videos/post161.mp4",
     "poster": "videos/post161.jpg",
-    "caption": "#161_tricky_job\nنقلت تعديل من فرع لفرع بإيدك؟\nGIT | مستوى: متوسط\ncherry-pick بياخد التغييرات اللي في commit معين ويعملها commit جديد على الفرع الحالي. توثيق Git بيقول إن الأمر بيطبق التغييرات اللي عملها الـ commit المحدد على الفرع الحالي (git-scm.com/docs/git-cherry-pick).\nالحل: git cherry-pick <hash> بدل النسخ اليدوي، ولو فيه conflicts حلها زي الـ merge.\nبتستخدم cherry-pick؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#161_tricky_job\nنقلت تعديل من فرع لفرع بإيدك؟\nGIT\ncherry-pick بياخد التغييرات اللي في commit معين ويعملها commit جديد على الفرع الحالي. توثيق Git بيقول إن الأمر بيطبق التغييرات اللي عملها الـ commit المحدد على الفرع الحالي (git-scm.com/docs/git-cherry-pick).\nالحل: git cherry-pick <hash> بدل النسخ اليدوي، ولو فيه conflicts حلها زي الـ merge.\nبتستخدم cherry-pick؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post162",
@@ -1449,7 +1449,7 @@ const POSTS = [
     "date": "السبت 1 مايو · 12:00 ظهرًا",
     "video": "videos/post162.mp4",
     "poster": "videos/post162.jpg",
-    "caption": "#162_tricky_job\nشلت الـ outline من الـ inputs؟\nCSS | مستوى: متوسط\nالـ outline هو العلامة الوحيدة اللي بتوريك فين التركيز وانت بتستخدم الكيبورد، ولو شلتها من غير بديل المستخدم بيفقد مكانه. MDN بيشرح إن :focus-visible بتتفعل لما المتصفح يقرر إن التركيز محتاج يبان، زي التنقل بالكيبورد (developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible).\nالحل: استبدل outline: none بـ style واضح على :focus-visible.\nعندك outline: none في الكود؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
+    "caption": "#162_tricky_job\nشلت الـ outline من الـ inputs؟\nCSS\nالـ outline هو العلامة الوحيدة اللي بتوريك فين التركيز وانت بتستخدم الكيبورد، ولو شلتها من غير بديل المستخدم بيفقد مكانه. MDN بيشرح إن :focus-visible بتتفعل لما المتصفح يقرر إن التركيز محتاج يبان، زي التنقل بالكيبورد (developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible).\nالحل: استبدل outline: none بـ style واضح على :focus-visible.\nعندك outline: none في الكود؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
   },
   {
     "id": "post163",
@@ -1458,7 +1458,7 @@ const POSTS = [
     "date": "الأحد 2 مايو · 12:00 ظهرًا",
     "video": "videos/post163.mp4",
     "poster": "videos/post163.jpg",
-    "caption": "#163_tricky_job\nبتستخدم == null عشان تمسك الاتنين؟\nJAVASCRIPT | مستوى: مبتدئ\nundefined معناها القيمة مش متحددة أصلاً، وnull معناها القيمة متحددة إنها فاضية. MDN بيوضّح الفرق وإن المقارنة الصارمة === بتفرّق بينهم (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/null).\nالحل: === undefined و === null كل واحدة لوحدها، و ?? للقيمة البديلة.\nبتفرّق بين null و undefined؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#163_tricky_job\nبتستخدم == null عشان تمسك الاتنين؟\nJAVASCRIPT\nundefined معناها القيمة مش متحددة أصلاً، وnull معناها القيمة متحددة إنها فاضية. MDN بيوضّح الفرق وإن المقارنة الصارمة === بتفرّق بينهم (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/null).\nالحل: === undefined و === null كل واحدة لوحدها، و ?? للقيمة البديلة.\nبتفرّق بين null و undefined؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post164",
@@ -1467,7 +1467,7 @@ const POSTS = [
     "date": "الاثنين 3 مايو · 12:00 ظهرًا",
     "video": "videos/post164.mp4",
     "poster": "videos/post164.jpg",
-    "caption": "#164_tricky_job\nطلع error setState بعد ما قفلت الشاشة؟\nFLUTTER | مستوى: متوسط\nTimer.periodic بيفضل بينادي الـ callback بعد ما الشاشة تتقفل، فـ setState بتتنادى على State اتشالت. توثيق Dart بيقول إن cancel بتوقف الـ timer وتمنع أي نداءات تانية (api.dart.dev/stable/dart-core/Timer-class.html).\nالحل: احفظ الـ Timer واعمل cancel في dispose قبل super.dispose().\nبتعمل cancel للـ timers؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#164_tricky_job\nطلع error setState بعد ما قفلت الشاشة؟\nFLUTTER\nTimer.periodic بيفضل بينادي الـ callback بعد ما الشاشة تتقفل، فـ setState بتتنادى على State اتشالت. توثيق Dart بيقول إن cancel بتوقف الـ timer وتمنع أي نداءات تانية (api.dart.dev/stable/dart-core/Timer-class.html).\nالحل: احفظ الـ Timer واعمل cancel في dispose قبل super.dispose().\nبتعمل cancel للـ timers؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post165",
@@ -1476,7 +1476,7 @@ const POSTS = [
     "date": "الثلاثاء 4 مايو · 12:00 ظهرًا",
     "video": "videos/post165.mp4",
     "poster": "videos/post165.jpg",
-    "caption": "#165_tricky_job\nبتفحص نص بشروط in متكررة؟\nPYTHON | مستوى: متوسط\nوحدة re بتدوّر على نمط في نص وتقدر تتأكد من الشكل كله بـ fullmatch. توثيق Python بيشرح الدوال الأساسية زي search و match و fullmatch (docs.python.org/3/library/re.html).\nالحل: re.fullmatch للنمط الكامل، و re.search للبحث في أي مكان.\nبتستخدم re ولا شروط in؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#165_tricky_job\nبتفحص نص بشروط in متكررة؟\nPYTHON\nوحدة re بتدوّر على نمط في نص وتقدر تتأكد من الشكل كله بـ fullmatch. توثيق Python بيشرح الدوال الأساسية زي search و match و fullmatch (docs.python.org/3/library/re.html).\nالحل: re.fullmatch للنمط الكامل، و re.search للبحث في أي مكان.\nبتستخدم re ولا شروط in؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post166",
@@ -1485,7 +1485,7 @@ const POSTS = [
     "date": "الأربعاء 5 مايو · 12:00 ظهرًا",
     "video": "videos/post166.mp4",
     "poster": "videos/post166.jpg",
-    "caption": "#166_tricky_job\nنفس الاستعلام بقى بطيء لما البيانات كبرت؟\nSQL | مستوى: متوسط\nمن غير index على العمود اللي بتفلتر بيه، قاعدة البيانات بتقرا الجدول كله لكل استعلام. توثيق PostgreSQL بيشرح إن الـ index بيسمح بالوصول للصفوف المطلوبة من غير مسح كامل (postgresql.org/docs/current/indexes.html).\nالحل: اعمل index على أعمدة الـ WHERE والـ JOIN، وافحص الخطة بـ EXPLAIN.\nبتشوف EXPLAIN قبل ما تضيف index؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+    "caption": "#166_tricky_job\nنفس الاستعلام بقى بطيء لما البيانات كبرت؟\nSQL\nمن غير index على العمود اللي بتفلتر بيه، قاعدة البيانات بتقرا الجدول كله لكل استعلام. توثيق PostgreSQL بيشرح إن الـ index بيسمح بالوصول للصفوف المطلوبة من غير مسح كامل (postgresql.org/docs/current/indexes.html).\nالحل: اعمل index على أعمدة الـ WHERE والـ JOIN، وافحص الخطة بـ EXPLAIN.\nبتشوف EXPLAIN قبل ما تضيف index؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
   },
   {
     "id": "post167",
@@ -1494,7 +1494,7 @@ const POSTS = [
     "date": "الخميس 6 مايو · 12:00 ظهرًا",
     "video": "videos/post167.mp4",
     "poster": "videos/post167.jpg",
-    "caption": "#167_tricky_job\nبترجع لإصدار قديم إزاي؟\nGIT | مستوى: مبتدئ\nالـ tag بيدّي اسم ثابت لـ commit، فتقدر ترجع لإصدار معين بالاسم بدل ما تدوّر على hash. توثيق Git بيشرح إن -a بتعمل annotated tag مع رسالة، وإن الـ tags محتاجة push لوحدها (git-scm.com/docs/git-tag).\nالحل: git tag -a v1.2 -m 'release' عند كل إصدار، و git push --tags.\nبتعمل tags للإصدارات؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#167_tricky_job\nبترجع لإصدار قديم إزاي؟\nGIT\nالـ tag بيدّي اسم ثابت لـ commit، فتقدر ترجع لإصدار معين بالاسم بدل ما تدوّر على hash. توثيق Git بيشرح إن -a بتعمل annotated tag مع رسالة، وإن الـ tags محتاجة push لوحدها (git-scm.com/docs/git-tag).\nالحل: git tag -a v1.2 -m 'release' عند كل إصدار، و git push --tags.\nبتعمل tags للإصدارات؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post168",
@@ -1503,7 +1503,7 @@ const POSTS = [
     "date": "الجمعة 7 مايو · 12:00 ظهرًا",
     "video": "videos/post168.mp4",
     "poster": "videos/post168.jpg",
-    "caption": "#168_tricky_job\nالصفحة بتنطّ وانت بتحمّل الصور؟\nCSS | مستوى: مبتدئ\nمن غير ارتفاع محدد، الصورة بتاخد مساحة صفر لحد ما تحمّل وبعدها الصفحة بتنط. MDN بيشرح إن aspect-ratio بتحدد نسبة العرض للارتفاع فالمتصفح يحجز المكان مقدمًا (developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio).\nالحل: aspect-ratio على الصور أو الأب، مع object-fit: cover.\nبتحدد نسبة الصور في CSS؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#168_tricky_job\nالصفحة بتنطّ وانت بتحمّل الصور؟\nCSS\nمن غير ارتفاع محدد، الصورة بتاخد مساحة صفر لحد ما تحمّل وبعدها الصفحة بتنط. MDN بيشرح إن aspect-ratio بتحدد نسبة العرض للارتفاع فالمتصفح يحجز المكان مقدمًا (developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio).\nالحل: aspect-ratio على الصور أو الأب، مع object-fit: cover.\nبتحدد نسبة الصور في CSS؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post169",
@@ -1512,7 +1512,7 @@ const POSTS = [
     "date": "السبت 8 مايو · 12:00 ظهرًا",
     "video": "videos/post169.mp4",
     "poster": "videos/post169.jpg",
-    "caption": "#169_tricky_job\nبتكتب const لكل حقل في الـ object؟\nJAVASCRIPT | مستوى: مبتدئ\nالـ destructuring بتطلّع قيم متعددة من object أو array في تعبير واحد، وتقدر تحدد قيمة افتراضية. MDN بيشرح صيغة التفكيك للـ objects والـ arrays (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment).\nالحل: const { a, b } = obj، و { a = 0 } لو محتاج default.\nبتستخدم destructuring؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#169_tricky_job\nبتكتب const لكل حقل في الـ object؟\nJAVASCRIPT\nالـ destructuring بتطلّع قيم متعددة من object أو array في تعبير واحد، وتقدر تحدد قيمة افتراضية. MDN بيشرح صيغة التفكيك للـ objects والـ arrays (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment).\nالحل: const { a, b } = obj، و { a = 0 } لو محتاج default.\nبتستخدم destructuring؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post170",
@@ -1521,7 +1521,7 @@ const POSTS = [
     "date": "الأحد 9 مايو · 12:00 ظهرًا",
     "video": "videos/post170.mp4",
     "poster": "videos/post170.jpg",
-    "caption": "#170_tricky_job\nالكود بيقول NameError ومش شايف ليه؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالـ NameError بتطلع لما الاسم مش متعرّف في المكان ده، وأشهر سبب حرف كبير أو صغير في اسم المتغير. توثيق Python بيوصف NameError كاستثناء بيتنهى لما الاسم مش موجود (docs.python.org/3/library/exceptions.html#NameError).\nالحل: اقرا الاسم في الرسالة وقارنه بسطر التعريف حرف بحرف.\nبتضيّع وقت في NameError؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#170_tricky_job\nالكود بيقول NameError ومش شايف ليه؟\nBASIC PROGRAMMING\nالـ NameError بتطلع لما الاسم مش متعرّف في المكان ده، وأشهر سبب حرف كبير أو صغير في اسم المتغير. توثيق Python بيوصف NameError كاستثناء بيتنهى لما الاسم مش موجود (docs.python.org/3/library/exceptions.html#NameError).\nالحل: اقرا الاسم في الرسالة وقارنه بسطر التعريف حرف بحرف.\nبتضيّع وقت في NameError؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post171",
@@ -1530,7 +1530,7 @@ const POSTS = [
     "date": "الاثنين 10 مايو · 12:00 ظهرًا",
     "video": "videos/post171.mp4",
     "poster": "videos/post171.jpg",
-    "caption": "#171_tricky_job\nالألوان بتتغير من غير انتقال؟\nFLUTTER | مستوى: مبتدئ\nالـ Container بيرسم القيمة الجديدة على طول، فالتغيير بيبان كقفزة. توثيق Flutter بيقول إن AnimatedContainer بيعمل animation بين القيم القديمة والجديدة على مدة تحددها (api.flutter.dev/flutter/widgets/AnimatedContainer-class.html).\nالحل: بدّل Container بـ AnimatedContainer وزوّد duration.\nبتستخدم النسخ المتحركة ولا Container عادي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#171_tricky_job\nالألوان بتتغير من غير انتقال؟\nFLUTTER\nالـ Container بيرسم القيمة الجديدة على طول، فالتغيير بيبان كقفزة. توثيق Flutter بيقول إن AnimatedContainer بيعمل animation بين القيم القديمة والجديدة على مدة تحددها (api.flutter.dev/flutter/widgets/AnimatedContainer-class.html).\nالحل: بدّل Container بـ AnimatedContainer وزوّد duration.\nبتستخدم النسخ المتحركة ولا Container عادي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post172",
@@ -1539,7 +1539,7 @@ const POSTS = [
     "date": "الثلاثاء 11 مايو · 12:00 ظهرًا",
     "video": "videos/post172.mp4",
     "poster": "videos/post172.jpg",
-    "caption": "#172_tricky_job\nبتدوّر على الـ commit اللي كسر حاجة؟\nGIT | مستوى: متوسط\ngit bisect بيعمل بحث ثنائي بين commit سليم وcommit فيه المشكلة، وكل خطوة بتقول good أو bad. توثيق Git بيشرح إن bisect بيختار الـ commit في النص ويضيّق المدى لحد ما يحدد أول commit سبب المشكلة (git-scm.com/docs/git-bisect).\nالحل: git bisect start ثم bad ثم good على إصدار سليم، وبعدها reset.\nجربت bisect قبل كده؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#172_tricky_job\nبتدوّر على الـ commit اللي كسر حاجة؟\nGIT\ngit bisect بيعمل بحث ثنائي بين commit سليم وcommit فيه المشكلة، وكل خطوة بتقول good أو bad. توثيق Git بيشرح إن bisect بيختار الـ commit في النص ويضيّق المدى لحد ما يحدد أول commit سبب المشكلة (git-scm.com/docs/git-bisect).\nالحل: git bisect start ثم bad ثم good على إصدار سليم، وبعدها reset.\nجربت bisect قبل كده؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post173",
@@ -1548,7 +1548,7 @@ const POSTS = [
     "date": "الأربعاء 12 مايو · 12:00 ظهرًا",
     "video": "videos/post173.mp4",
     "poster": "videos/post173.jpg",
-    "caption": "#173_tricky_job\nالمستخدم كبّر الخط والتطبيق ما اتغيّرش؟\nCSS | مستوى: مبتدئ\nالـ px ثابت ومش بيتأثر بإعدادات المتصفح، أما rem فمربوطة بحجم خط الـ root اللي المستخدم يقدر يغيّره. MDN بيشرح وحدات الطول وإن rem بتتحسب من حجم خط العنصر الجذري (developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units).\nالحل: استخدم rem للنصوص والمسافات، وسب px للحدود والظلال.\nبتكتب النصوص بـ rem ولا px؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
+    "caption": "#173_tricky_job\nالمستخدم كبّر الخط والتطبيق ما اتغيّرش؟\nCSS\nالـ px ثابت ومش بيتأثر بإعدادات المتصفح، أما rem فمربوطة بحجم خط الـ root اللي المستخدم يقدر يغيّره. MDN بيشرح وحدات الطول وإن rem بتتحسب من حجم خط العنصر الجذري (developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units).\nالحل: استخدم rem للنصوص والمسافات، وسب px للحدود والظلال.\nبتكتب النصوص بـ rem ولا px؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
   },
   {
     "id": "post174",
@@ -1557,7 +1557,7 @@ const POSTS = [
     "date": "الخميس 13 مايو · 12:00 ظهرًا",
     "video": "videos/post174.mp4",
     "poster": "videos/post174.jpg",
-    "caption": "#174_tricky_job\nبتكتب اسم الكائن في كل سطر إعداد؟\nDART | مستوى: متوسط\nالـ cascade operator (..) بتنادي أعضاء على نفس الكائن وبترجّع الكائن نفسه، فتقدر تجهّزه في تعبير واحد. توثيق Dart بيوصف الـ cascades كطريقة لتنفيذ تسلسل عمليات على نفس الكائن (dart.dev/language/operators).\nالحل: استخدم .. لإعداد كائن جديد، وخلي المتغير مرة واحدة.\nبتستخدم cascades؟\n#Neo #tricky_job #Dart #Flutter #Programming"
+    "caption": "#174_tricky_job\nبتكتب اسم الكائن في كل سطر إعداد؟\nDART\nالـ cascade operator (..) بتنادي أعضاء على نفس الكائن وبترجّع الكائن نفسه، فتقدر تجهّزه في تعبير واحد. توثيق Dart بيوصف الـ cascades كطريقة لتنفيذ تسلسل عمليات على نفس الكائن (dart.dev/language/operators).\nالحل: استخدم .. لإعداد كائن جديد، وخلي المتغير مرة واحدة.\nبتستخدم cascades؟\n#Neo #tricky_job #Dart #Flutter #Programming"
   },
   {
     "id": "post175",
@@ -1566,7 +1566,7 @@ const POSTS = [
     "date": "الجمعة 14 مايو · 12:00 ظهرًا",
     "video": "videos/post175.mp4",
     "poster": "videos/post175.jpg",
-    "caption": "#175_tricky_job\nالمستخدم كتب yes والشرط رفض؟\nPYTHON | مستوى: مبتدئ\nأي مسافة أو سطر جديد في أول أو آخر النص بيخلي المقارنة تفشل، لأن النص مش متساوي حرف بحرف. توثيق Python بيوصف strip كدالة بترجع نسخة من النص من غير المسافات في الطرفين (docs.python.org/3/library/stdtypes.html).\nالحل: input().strip() لكل نص من المستخدم، و casefold() لو المقارنة مش حساسة.\nبتعمل strip على الـ input؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#175_tricky_job\nالمستخدم كتب yes والشرط رفض؟\nPYTHON\nأي مسافة أو سطر جديد في أول أو آخر النص بيخلي المقارنة تفشل، لأن النص مش متساوي حرف بحرف. توثيق Python بيوصف strip كدالة بترجع نسخة من النص من غير المسافات في الطرفين (docs.python.org/3/library/stdtypes.html).\nالحل: input().strip() لكل نص من المستخدم، و casefold() لو المقارنة مش حساسة.\nبتعمل strip على الـ input؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post176",
@@ -1575,7 +1575,7 @@ const POSTS = [
     "date": "السبت 15 مايو · 12:00 ظهرًا",
     "video": "videos/post176.mp4",
     "poster": "videos/post176.jpg",
-    "caption": "#176_tricky_job\nبتعمل تصنيف الصفوف في كود التطبيق؟\nSQL | مستوى: متوسط\nCASE WHEN بترجّع قيمة حسب شرط، فبتقدر تعمل عمود مصنّف وتجمّع عليه في نفس الاستعلام. توثيق PostgreSQL بيشرح صيغة CASE داخل تعبيرات الـ SELECT (postgresql.org/docs/current/functions-conditional.html).\nالحل: CASE WHEN ... END AS الاسم، و GROUP BY على نفس التعبير لو محتاج.\nبتستخدم CASE WHEN؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#176_tricky_job\nبتعمل تصنيف الصفوف في كود التطبيق؟\nSQL\nCASE WHEN بترجّع قيمة حسب شرط، فبتقدر تعمل عمود مصنّف وتجمّع عليه في نفس الاستعلام. توثيق PostgreSQL بيشرح صيغة CASE داخل تعبيرات الـ SELECT (postgresql.org/docs/current/functions-conditional.html).\nالحل: CASE WHEN ... END AS الاسم، و GROUP BY على نفس التعبير لو محتاج.\nبتستخدم CASE WHEN؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post177",
@@ -1584,7 +1584,7 @@ const POSTS = [
     "date": "الأحد 16 مايو · 12:00 ظهرًا",
     "video": "videos/post177.mp4",
     "poster": "videos/post177.jpg",
-    "caption": "#177_tricky_job\nالـ loop طلعت مفاتيح مش بتاعتك؟\nJAVASCRIPT | مستوى: مبتدئ\nfor...in بتمر على كل الخصائص الموروثة القابلة للتعداد كمان، فممكن تطلع مفاتيح من الـ prototype. MDN بيشرح إن Object.entries بترجع أزواج [key, value] للخصائص الخاصة بالكائن (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries).\nالحل: Object.entries مع for...of، أو Object.keys لو محتاج المفاتيح بس.\nبتلف على الـ objects بـ إيه؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#177_tricky_job\nالـ loop طلعت مفاتيح مش بتاعتك؟\nJAVASCRIPT\nfor...in بتمر على كل الخصائص الموروثة القابلة للتعداد كمان، فممكن تطلع مفاتيح من الـ prototype. MDN بيشرح إن Object.entries بترجع أزواج [key, value] للخصائص الخاصة بالكائن (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries).\nالحل: Object.entries مع for...of، أو Object.keys لو محتاج المفاتيح بس.\nبتلف على الـ objects بـ إيه؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post178",
@@ -1593,7 +1593,7 @@ const POSTS = [
     "date": "الاثنين 17 مايو · 12:00 ظهرًا",
     "video": "videos/post178.mp4",
     "poster": "videos/post178.jpg",
-    "caption": "#178_tricky_job\nعايز الصورة تطير للشاشة التانية؟\nFLUTTER | مستوى: متوسط\nالـ Hero بيعمل animation للعنصر اللي ليه نفس الـ tag بين الشاشتين وقت الـ push. توثيق Flutter بيشرح إن العنصر بيتحرك من مكانه في الشاشة الأولى لمكانه في التانية (api.flutter.dev/flutter/widgets/Hero-class.html).\nالحل: Hero بنفس الـ tag على العنصر في الشاشتين، وخلي الـ tag فريد.\nبتستخدم Hero في التنقل؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#178_tricky_job\nعايز الصورة تطير للشاشة التانية؟\nFLUTTER\nالـ Hero بيعمل animation للعنصر اللي ليه نفس الـ tag بين الشاشتين وقت الـ push. توثيق Flutter بيشرح إن العنصر بيتحرك من مكانه في الشاشة الأولى لمكانه في التانية (api.flutter.dev/flutter/widgets/Hero-class.html).\nالحل: Hero بنفس الـ tag على العنصر في الشاشتين، وخلي الـ tag فريد.\nبتستخدم Hero في التنقل؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post179",
@@ -1602,7 +1602,7 @@ const POSTS = [
     "date": "الثلاثاء 18 مايو · 12:00 ظهرًا",
     "video": "videos/post179.mp4",
     "poster": "videos/post179.jpg",
-    "caption": "#179_tricky_job\nالترتيب طلع غلط مع إن التواريخ شكلها صح؟\nPYTHON | مستوى: متوسط\nمقارنة النصوص بتحصل حرف بحرف، فـ 2027-10 بتيجي قبل 2027-9 لأن 1 أصغر من 9. توثيق Python بيوفر date.fromisoformat لتحويل نص ISO لتاريخ قابل للمقارنة (docs.python.org/3/library/datetime.html).\nالحل: حوّل بـ date.fromisoformat أو datetime.strptime قبل أي مقارنة.\nبتقارن تواريخ كـ strings؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#179_tricky_job\nالترتيب طلع غلط مع إن التواريخ شكلها صح؟\nPYTHON\nمقارنة النصوص بتحصل حرف بحرف، فـ 2027-10 بتيجي قبل 2027-9 لأن 1 أصغر من 9. توثيق Python بيوفر date.fromisoformat لتحويل نص ISO لتاريخ قابل للمقارنة (docs.python.org/3/library/datetime.html).\nالحل: حوّل بـ date.fromisoformat أو datetime.strptime قبل أي مقارنة.\nبتقارن تواريخ كـ strings؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post180",
@@ -1611,7 +1611,7 @@ const POSTS = [
     "date": "الأربعاء 19 مايو · 12:00 ظهرًا",
     "video": "videos/post180.mp4",
     "poster": "videos/post180.jpg",
-    "caption": "#180_tricky_job\nبتكتب ليستة IDs بإيدك في الـ query؟\nSQL | مستوى: متوسط\nالـ subquery بتتنفّذ جوه استعلام تاني وبتغذّي الشرط بنتيجتها، فمش محتاج تحدّث الليستة يدوي. توثيق PostgreSQL بيشرح صيغة الاستعلامات الفرعية في WHERE و IN (postgresql.org/docs/current/functions-subquery.html).\nالحل: IN (SELECT ...) بدل الليستة الثابتة، و EXISTS لو محتاج فحص وجود.\nبتستخدم subqueries؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#180_tricky_job\nبتكتب ليستة IDs بإيدك في الـ query؟\nSQL\nالـ subquery بتتنفّذ جوه استعلام تاني وبتغذّي الشرط بنتيجتها، فمش محتاج تحدّث الليستة يدوي. توثيق PostgreSQL بيشرح صيغة الاستعلامات الفرعية في WHERE و IN (postgresql.org/docs/current/functions-subquery.html).\nالحل: IN (SELECT ...) بدل الليستة الثابتة، و EXISTS لو محتاج فحص وجود.\nبتستخدم subqueries؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post181",
@@ -1620,7 +1620,7 @@ const POSTS = [
     "date": "الخميس 20 مايو · 12:00 ظهرًا",
     "video": "videos/post181.mp4",
     "poster": "videos/post181.jpg",
-    "caption": "#181_tricky_job\nمحتاج تعرف سطر معين جاي من إمتى؟\nGIT | مستوى: مبتدئ\ngit blame بيعرض لكل سطر الـ commit والكاتب اللي جابه، فتقدر ترجع للسياق. توثيق Git بيوصف blame كأداة بتوضّح آخر تعديل على كل سطر ومين عمله (git-scm.com/docs/git-blame).\nالحل: git blame على الملف، وبعدها git show على الـ commit.\nبتستخدم blame ولا بتسأل الفريق؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#181_tricky_job\nمحتاج تعرف سطر معين جاي من إمتى؟\nGIT\ngit blame بيعرض لكل سطر الـ commit والكاتب اللي جابه، فتقدر ترجع للسياق. توثيق Git بيوصف blame كأداة بتوضّح آخر تعديل على كل سطر ومين عمله (git-scm.com/docs/git-blame).\nالحل: git blame على الملف، وبعدها git show على الـ commit.\nبتستخدم blame ولا بتسأل الفريق؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post182",
@@ -1629,7 +1629,7 @@ const POSTS = [
     "date": "الجمعة 21 مايو · 12:00 ظهرًا",
     "video": "videos/post182.mp4",
     "poster": "videos/post182.jpg",
-    "caption": "#182_tricky_job\nبتحسب place-items بالأرقام كل مرة؟\nCSS | مستوى: متوسط\ngrid-template-areas بترسم شكل الصفحة بالاسم، وكل عنصر بياخد مكانه بـ grid-area. MDN بيشرح إن المناطق بتتحدد بنصوص في الشبكة وبتتكرر بأسماء. (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas)\nالحل: areas للتقسيمات الكبيرة، و line numbers للتفاصيل الصغيرة.\nبتستخدم grid areas؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#182_tricky_job\nبتحسب place-items بالأرقام كل مرة؟\nCSS\ngrid-template-areas بترسم شكل الصفحة بالاسم، وكل عنصر بياخد مكانه بـ grid-area. MDN بيشرح إن المناطق بتتحدد بنصوص في الشبكة وبتتكرر بأسماء. (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas)\nالحل: areas للتقسيمات الكبيرة، و line numbers للتفاصيل الصغيرة.\nبتستخدم grid areas؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post183",
@@ -1638,7 +1638,7 @@ const POSTS = [
     "date": "السبت 22 مايو · 12:00 ظهرًا",
     "video": "videos/post183.mp4",
     "poster": "videos/post183.jpg",
-    "caption": "#183_tricky_job\nعدّلت نسخة والليستة الأصلية اتغيرت؟\nJAVASCRIPT | مستوى: مبتدئ\nالـ assignment بينسخ المرجع مش المحتوى، فأي تعديل على copy بيأثر على items. MDN بيشرح إن الـ spread بيعمل نسخة سطحية جديدة من الـ array (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax).\nالحل: [...items] قبل أي تعديل، وافحص لو فيه objects جوه محتاجة نسخة أعمق.\nبتعمل spread قبل التعديل؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#183_tricky_job\nعدّلت نسخة والليستة الأصلية اتغيرت؟\nJAVASCRIPT\nالـ assignment بينسخ المرجع مش المحتوى، فأي تعديل على copy بيأثر على items. MDN بيشرح إن الـ spread بيعمل نسخة سطحية جديدة من الـ array (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax).\nالحل: [...items] قبل أي تعديل، وافحص لو فيه objects جوه محتاجة نسخة أعمق.\nبتعمل spread قبل التعديل؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post184",
@@ -1647,7 +1647,7 @@ const POSTS = [
     "date": "الأحد 23 مايو · 12:00 ظهرًا",
     "video": "videos/post184.mp4",
     "poster": "videos/post184.jpg",
-    "caption": "#184_tricky_job\nحطيت = جوه الشرط؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nعلامة = بتعيّن قيمة، و == بتقارن، وخلطهم جوه الشرط بيدي نتيجة مش اللي انت قاصدها. توثيق Python بيشرح إن الـ assignment مش تعبير فمينفعش جوه if (docs.python.org/3/reference/expressions.html).\nالحل: == أو === للمقارنة، و = للتعيين بس.\nوقعت في = جوه if قبل كده؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#184_tricky_job\nحطيت = جوه الشرط؟\nBASIC PROGRAMMING\nعلامة = بتعيّن قيمة، و == بتقارن، وخلطهم جوه الشرط بيدي نتيجة مش اللي انت قاصدها. توثيق Python بيشرح إن الـ assignment مش تعبير فمينفعش جوه if (docs.python.org/3/reference/expressions.html).\nالحل: == أو === للمقارنة، و = للتعيين بس.\nوقعت في = جوه if قبل كده؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post185",
@@ -1656,7 +1656,7 @@ const POSTS = [
     "date": "الاثنين 24 مايو · 12:00 ظهرًا",
     "video": "videos/post185.mp4",
     "poster": "videos/post185.jpg",
-    "caption": "#185_tricky_job\nعايز الهيدر يتصغّر مع الـ scroll؟\nFLUTTER | مستوى: متوسط\nالـ AppBar العادي مش بيتصغّر مع التمرير لأنه مش جزء من الـ scroll، أما SliverAppBar فبيتحرك جوه الـ CustomScrollView. توثيق Flutter بيشرح إن SliverAppBar بتتحط في slivers وبتتصغّر مع التمرير (api.flutter.dev/flutter/material/SliverAppBar-class.html).\nالحل: CustomScrollView مع SliverAppBar، و pinned: true لو محتاجها تفضل ظاهرة.\nبتستخدم SliverAppBar؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#185_tricky_job\nعايز الهيدر يتصغّر مع الـ scroll؟\nFLUTTER\nالـ AppBar العادي مش بيتصغّر مع التمرير لأنه مش جزء من الـ scroll، أما SliverAppBar فبيتحرك جوه الـ CustomScrollView. توثيق Flutter بيشرح إن SliverAppBar بتتحط في slivers وبتتصغّر مع التمرير (api.flutter.dev/flutter/material/SliverAppBar-class.html).\nالحل: CustomScrollView مع SliverAppBar، و pinned: true لو محتاجها تفضل ظاهرة.\nبتستخدم SliverAppBar؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post186",
@@ -1665,7 +1665,7 @@ const POSTS = [
     "date": "الثلاثاء 25 مايو · 12:00 ظهرًا",
     "video": "videos/post186.mp4",
     "poster": "videos/post186.jpg",
-    "caption": "#186_tricky_job\nعايز ترتيب بأكتر من حقل؟\nPYTHON | مستوى: متوسط\nالـ key دالة بتتنادى على كل عنصر وبترجع القيمة اللي الترتيب بيحصل عليها، ولو رجّعت tuple الترتيب بيمشي على عناصرها بالترتيب. توثيق Python بيشرح الـ key functions وقاعدة الترتيب (docs.python.org/3/howto/sorting.html#key-functions).\nالحل: key=lambda x: (-x.score, x.name) للترتيب المركب، وسالبة للعكس.\nبتستخدم key في الترتيب؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#186_tricky_job\nعايز ترتيب بأكتر من حقل؟\nPYTHON\nالـ key دالة بتتنادى على كل عنصر وبترجع القيمة اللي الترتيب بيحصل عليها، ولو رجّعت tuple الترتيب بيمشي على عناصرها بالترتيب. توثيق Python بيشرح الـ key functions وقاعدة الترتيب (docs.python.org/3/howto/sorting.html#key-functions).\nالحل: key=lambda x: (-x.score, x.name) للترتيب المركب، وسالبة للعكس.\nبتستخدم key في الترتيب؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post187",
@@ -1674,7 +1674,7 @@ const POSTS = [
     "date": "الأربعاء 26 مايو · 12:00 ظهرًا",
     "video": "videos/post187.mp4",
     "poster": "videos/post187.jpg",
-    "caption": "#187_tricky_job\nعدد الصفوف بعد الـ UNION أقل من المتوقع؟\nSQL | مستوى: متوسط\nالـ UNION بيعمل distinct على النتيجة كلها، فالصفوف المتطابقة بتظهر مرة واحدة، أما UNION ALL فبيمرر كل الصفوف. توثيق PostgreSQL بيشرح الفرق بين الاتنين (postgresql.org/docs/current/queries-union.html).\nالحل: UNION ALL لما تكون متأكد إن مفيش تكرار أو انت عايزه، و UNION لما تحتاج قيم فريدة.\nبتكتب UNION ولا UNION ALL؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#187_tricky_job\nعدد الصفوف بعد الـ UNION أقل من المتوقع؟\nSQL\nالـ UNION بيعمل distinct على النتيجة كلها، فالصفوف المتطابقة بتظهر مرة واحدة، أما UNION ALL فبيمرر كل الصفوف. توثيق PostgreSQL بيشرح الفرق بين الاتنين (postgresql.org/docs/current/queries-union.html).\nالحل: UNION ALL لما تكون متأكد إن مفيش تكرار أو انت عايزه، و UNION لما تحتاج قيم فريدة.\nبتكتب UNION ولا UNION ALL؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post188",
@@ -1683,7 +1683,7 @@ const POSTS = [
     "date": "الخميس 27 مايو · 12:00 ظهرًا",
     "video": "videos/post188.mp4",
     "poster": "videos/post188.jpg",
-    "caption": "#188_tricky_job\nعملت reset ومحتاج ترجع؟\nGIT | مستوى: متوسط\nالـ reflog بيسجل كل حركة للـ HEAD، فحتى الـ commits اللي خرجت من الـ log ليها أثر تقدر ترجع بيه. توثيق Git بيوصف reflog كسجل للحركات السابقة للـ refs (git-scm.com/docs/git-reflog).\nالحل: git reflog بعدين reset --hard على الـ hash اللي قبل الغلطة.\nجربت ترجع بـ reflog؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#188_tricky_job\nعملت reset ومحتاج ترجع؟\nGIT\nالـ reflog بيسجل كل حركة للـ HEAD، فحتى الـ commits اللي خرجت من الـ log ليها أثر تقدر ترجع بيه. توثيق Git بيوصف reflog كسجل للحركات السابقة للـ refs (git-scm.com/docs/git-reflog).\nالحل: git reflog بعدين reset --hard على الـ hash اللي قبل الغلطة.\nجربت ترجع بـ reflog؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post189",
@@ -1692,7 +1692,7 @@ const POSTS = [
     "date": "الجمعة 28 مايو · 12:00 ظهرًا",
     "video": "videos/post189.mp4",
     "poster": "videos/post189.jpg",
-    "caption": "#189_tricky_job\nflex: 1 ضيّق المحتوى؟\nCSS | مستوى: متوسط\nالاختصار flex: 1 معناه grow 1 و shrink 1 و basis 0%، فالعنصر بيبدأ من غير عرض ويوزّع المساحة. MDN بيشرح إن flex-basis بتحدد الحجم الابتدائي قبل التوزيع (developer.mozilla.org/en-US/docs/Web/CSS/flex-basis).\nالحل: لو محتاج المحتوى يحدد البداية استخدم flex: 1 1 auto أو حدد flex-basis.\nبتعرف flex: 1 بتعمل إيه بالظبط؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#189_tricky_job\nflex: 1 ضيّق المحتوى؟\nCSS\nالاختصار flex: 1 معناه grow 1 و shrink 1 و basis 0%، فالعنصر بيبدأ من غير عرض ويوزّع المساحة. MDN بيشرح إن flex-basis بتحدد الحجم الابتدائي قبل التوزيع (developer.mozilla.org/en-US/docs/Web/CSS/flex-basis).\nالحل: لو محتاج المحتوى يحدد البداية استخدم flex: 1 1 auto أو حدد flex-basis.\nبتعرف flex: 1 بتعمل إيه بالظبط؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post190",
@@ -1701,7 +1701,7 @@ const POSTS = [
     "date": "السبت 29 مايو · 12:00 ظهرًا",
     "video": "videos/post190.mp4",
     "poster": "videos/post190.jpg",
-    "caption": "#190_tricky_job\nحطيت borderRadius على الصورة ومفيش حاجة؟\nFLUTTER | مستوى: مبتدئ\nالـ Image مش بتقرا borderRadius، فلو حطيتها على الـ Container الحواف بتفضل مربعة. توثيق Flutter بيقول إن ClipRRect بيقص الطفل على مستطيل بحواف دائرية (api.flutter.dev/flutter/widgets/ClipRRect-class.html).\nالحل: ClipRRect حوالين الصورة، أو decoration على Container مع clipBehavior.\nبتلف الصور في ClipRRect؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#190_tricky_job\nحطيت borderRadius على الصورة ومفيش حاجة؟\nFLUTTER\nالـ Image مش بتقرا borderRadius، فلو حطيتها على الـ Container الحواف بتفضل مربعة. توثيق Flutter بيقول إن ClipRRect بيقص الطفل على مستطيل بحواف دائرية (api.flutter.dev/flutter/widgets/ClipRRect-class.html).\nالحل: ClipRRect حوالين الصورة، أو decoration على Container مع clipBehavior.\nبتلف الصور في ClipRRect؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post191",
@@ -1710,7 +1710,7 @@ const POSTS = [
     "date": "الأحد 30 مايو · 12:00 ظهرًا",
     "video": "videos/post191.mp4",
     "poster": "videos/post191.jpg",
-    "caption": "#191_tricky_job\nبتقرا JSON من ملف بـ loads؟\nPYTHON | مستوى: متوسط\njson.loads بتاخد نص، أما json.load فبتقرا من ملف أو stream مباشرة. توثيق Python بيشرح الفرق بين الدالتين (docs.python.org/3/library/json.html).\nالحل: json.load مع with open، و loads للنص الجاي من الشبكة.\nبتستخدم load ولا loads؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#191_tricky_job\nبتقرا JSON من ملف بـ loads؟\nPYTHON\njson.loads بتاخد نص، أما json.load فبتقرا من ملف أو stream مباشرة. توثيق Python بيشرح الفرق بين الدالتين (docs.python.org/3/library/json.html).\nالحل: json.load مع with open، و loads للنص الجاي من الشبكة.\nبتستخدم load ولا loads؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post192",
@@ -1719,7 +1719,7 @@ const POSTS = [
     "date": "الاثنين 31 مايو · 12:00 ظهرًا",
     "video": "videos/post192.mp4",
     "poster": "videos/post192.jpg",
-    "caption": "#192_tricky_job\nحفظت object ورجع [object Object]؟\nJAVASCRIPT | مستوى: مبتدئ\nlocalStorage بتخزّن أزواج نصية، فأي object بيتحوّل لنص عام مش بياناتك. MDN بيشرح إن القيم بتتخزّن كنصوص وإن JSON.stringify و JSON.parse هما الطريقة لحفظ الكائنات (developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).\nالحل: JSON.stringify قبل setItem و JSON.parse بعد getItem، وافحص null.\nبتعمل stringify قبل الحفظ؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#192_tricky_job\nحفظت object ورجع [object Object]؟\nJAVASCRIPT\nlocalStorage بتخزّن أزواج نصية، فأي object بيتحوّل لنص عام مش بياناتك. MDN بيشرح إن القيم بتتخزّن كنصوص وإن JSON.stringify و JSON.parse هما الطريقة لحفظ الكائنات (developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).\nالحل: JSON.stringify قبل setItem و JSON.parse بعد getItem، وافحص null.\nبتعمل stringify قبل الحفظ؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post193",
@@ -1728,7 +1728,7 @@ const POSTS = [
     "date": "الثلاثاء 1 يونيو · 12:00 ظهرًا",
     "video": "videos/post193.mp4",
     "poster": "videos/post193.jpg",
-    "caption": "#193_tricky_job\nالـ pull عمل merge وانت مش مستعد؟\nGIT | مستوى: مبتدئ\ngit pull هو fetch متبوع بـ merge أو rebase على طول، فبيغيّر شغلك من غير ما تشوف اللي جاي. توثيق Git بيوصف pull كخطوتين مدموجتين (git-scm.com/docs/git-pull).\nالحل: git fetch الأول و راجع git log، وبعدها merge أو rebase.\nبتعمل fetch قبل الـ merge؟\n#Neo #tricky_job #Git #GitHub #DevOps"
+    "caption": "#193_tricky_job\nالـ pull عمل merge وانت مش مستعد؟\nGIT\ngit pull هو fetch متبوع بـ merge أو rebase على طول، فبيغيّر شغلك من غير ما تشوف اللي جاي. توثيق Git بيوصف pull كخطوتين مدموجتين (git-scm.com/docs/git-pull).\nالحل: git fetch الأول و راجع git log، وبعدها merge أو rebase.\nبتعمل fetch قبل الـ merge؟\n#Neo #tricky_job #Git #GitHub #DevOps"
   },
   {
     "id": "post194",
@@ -1737,7 +1737,7 @@ const POSTS = [
     "date": "الأربعاء 2 يونيو · 12:00 ظهرًا",
     "video": "videos/post194.mp4",
     "poster": "videos/post194.jpg",
-    "caption": "#194_tricky_job\nبتحدد المسافة بين السطور بـ px؟\nCSS | مستوى: مبتدئ\nline-height برقم من غير وحدة بيتضرب في حجم الخط، فبيكبر مع النص بدل ما يفضل ثابت. MDN بيشرح إن القيمة بلا وحدة بتتحسب من حجم خط العنصر (developer.mozilla.org/en-US/docs/Web/CSS/line-height).\nالحل: line-height: 1.5 أو 1.6 للنصوص الطويلة، وسب px للعناوين لو محتاج تحكم دقيق.\nبتستخدم line-height من غير وحدة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#194_tricky_job\nبتحدد المسافة بين السطور بـ px؟\nCSS\nline-height برقم من غير وحدة بيتضرب في حجم الخط، فبيكبر مع النص بدل ما يفضل ثابت. MDN بيشرح إن القيمة بلا وحدة بتتحسب من حجم خط العنصر (developer.mozilla.org/en-US/docs/Web/CSS/line-height).\nالحل: line-height: 1.5 أو 1.6 للنصوص الطويلة، وسب px للعناوين لو محتاج تحكم دقيق.\nبتستخدم line-height من غير وحدة؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post195",
@@ -1746,7 +1746,7 @@ const POSTS = [
     "date": "الخميس 3 يونيو · 12:00 ظهرًا",
     "video": "videos/post195.mp4",
     "poster": "videos/post195.jpg",
-    "caption": "#195_tricky_job\nالكود بقى جوه 4 مستويات if؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nكل if جوه if بيزوّد مستوى تعشيش، والرجوع البدري بيحوّل الشروط لحراس في أول الدالة. توثيق Python بيشرح إن return بتخرج من الدالة على طول بالقيمة (docs.python.org/3/tutorial/controlflow.html#defining-functions).\nالحل: اعكس الشرط وارجع بدري، وخلي المسار الأساسي مش متعشّش.\nبتستخدم early return؟\n#Neo #tricky_job #Programming #Python #Beginners"
+    "caption": "#195_tricky_job\nالكود بقى جوه 4 مستويات if؟\nBASIC PROGRAMMING\nكل if جوه if بيزوّد مستوى تعشيش، والرجوع البدري بيحوّل الشروط لحراس في أول الدالة. توثيق Python بيشرح إن return بتخرج من الدالة على طول بالقيمة (docs.python.org/3/tutorial/controlflow.html#defining-functions).\nالحل: اعكس الشرط وارجع بدري، وخلي المسار الأساسي مش متعشّش.\nبتستخدم early return؟\n#Neo #tricky_job #Programming #Python #Beginners"
   },
   {
     "id": "post196",
@@ -1755,7 +1755,7 @@ const POSTS = [
     "date": "الجمعة 4 يونيو · 12:00 ظهرًا",
     "video": "videos/post196.mp4",
     "poster": "videos/post196.jpg",
-    "caption": "#196_tricky_job\nالمستخدم عامل دارك مود والتطبيق أبيض؟\nFLUTTER | مستوى: متوسط\nMaterialApp بيستخدم theme واحد لو darkTheme مش متحدد، فإعداد النظام مش بيتأثر. توثيق Flutter بيشرح إن themeMode بتحدد إذا كان بيستخدم light أو dark أو إعداد النظام (api.flutter.dev/flutter/material/ThemeMode-class.html).\nالحل: حدد theme و darkTheme و themeMode: ThemeMode.system.\nعندك darkTheme في التطبيق؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#196_tricky_job\nالمستخدم عامل دارك مود والتطبيق أبيض؟\nFLUTTER\nMaterialApp بيستخدم theme واحد لو darkTheme مش متحدد، فإعداد النظام مش بيتأثر. توثيق Flutter بيشرح إن themeMode بتحدد إذا كان بيستخدم light أو dark أو إعداد النظام (api.flutter.dev/flutter/material/ThemeMode-class.html).\nالحل: حدد theme و darkTheme و themeMode: ThemeMode.system.\nعندك darkTheme في التطبيق؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post197",
@@ -1764,7 +1764,7 @@ const POSTS = [
     "date": "السبت 5 يونيو · 12:00 ظهرًا",
     "video": "videos/post197.mp4",
     "poster": "videos/post197.jpg",
-    "caption": "#197_tricky_job\nبتاخد [0] من نتيجة filter؟\nJAVASCRIPT | مستوى: مبتدئ\nfilter بتمشي على كل العناصر وترجع ليستة، أما find فبترجع أول عنصر يطابق وتوقف. MDN بيشرح إن find بترجع أول قيمة مطابقة أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find).\nالحل: find للعنصر الواحد، و filter لما تحتاج كل المطابقين.\nبتستخدم find ولا filter[0]؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#197_tricky_job\nبتاخد [0] من نتيجة filter؟\nJAVASCRIPT\nfilter بتمشي على كل العناصر وترجع ليستة، أما find فبترجع أول عنصر يطابق وتوقف. MDN بيشرح إن find بترجع أول قيمة مطابقة أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find).\nالحل: find للعنصر الواحد، و filter لما تحتاج كل المطابقين.\nبتستخدم find ولا filter[0]؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post198",
@@ -1773,7 +1773,7 @@ const POSTS = [
     "date": "الأحد 6 يونيو · 12:00 ظهرًا",
     "video": "videos/post198.mp4",
     "poster": "videos/post198.jpg",
-    "caption": "#198_tricky_job\nنسخة مكتبة كسرت مشروع تاني؟\nPYTHON | مستوى: مبتدئ\nالتثبيت بدون بيئة بيحط المكتبات على مستوى النظام، فأي مشروع بيشوف نفس النسخ. توثيق Python بيشرح إن venv بتعمل بيئة معزولة فيها interpreter ومكتبات خاصة بالمشروع (docs.python.org/3/library/venv.html).\nالحل: python -m venv .venv لكل مشروع، وفعّلها قبل أي pip install.\nبتستخدم venv لكل مشروع؟\n#Neo #tricky_job #Python #LearnPython #Tooling"
+    "caption": "#198_tricky_job\nنسخة مكتبة كسرت مشروع تاني؟\nPYTHON\nالتثبيت بدون بيئة بيحط المكتبات على مستوى النظام، فأي مشروع بيشوف نفس النسخ. توثيق Python بيشرح إن venv بتعمل بيئة معزولة فيها interpreter ومكتبات خاصة بالمشروع (docs.python.org/3/library/venv.html).\nالحل: python -m venv .venv لكل مشروع، وفعّلها قبل أي pip install.\nبتستخدم venv لكل مشروع؟\n#Neo #tricky_job #Python #LearnPython #Tooling"
   },
   {
     "id": "post199",
@@ -1782,7 +1782,7 @@ const POSTS = [
     "date": "الاثنين 7 يونيو · 12:00 ظهرًا",
     "video": "videos/post199.mp4",
     "poster": "videos/post199.jpg",
-    "caption": "#199_tricky_job\nالليستة بتتقل وانت بتنزل؟\nFLUTTER | مستوى: مبتدئ\nListView اللي بياخد children بيبني كل العناصر مرة واحدة عند أول build، فقائمة طويلة بتدفع التكلفة كلها في أول فريم. التوثيق بيقول إن ListView.builder بيبني العناصر على الطلب وقت ما تتحاج (api.flutter.dev/flutter/widgets/ListView/ListView.builder.html).\nالحل: ListView.builder مع itemCount وitemBuilder بدل children.\nعندك ليستة طويلة في التطبيق؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+    "caption": "#199_tricky_job\nالليستة بتتقل وانت بتنزل؟\nFLUTTER\nListView اللي بياخد children بيبني كل العناصر مرة واحدة عند أول build، فقائمة طويلة بتدفع التكلفة كلها في أول فريم. التوثيق بيقول إن ListView.builder بيبني العناصر على الطلب وقت ما تتحاج (api.flutter.dev/flutter/widgets/ListView/ListView.builder.html).\nالحل: ListView.builder مع itemCount وitemBuilder بدل children.\nعندك ليستة طويلة في التطبيق؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
   },
   {
     "id": "post200",
@@ -1791,7 +1791,7 @@ const POSTS = [
     "date": "الثلاثاء 8 يونيو · 12:00 ظهرًا",
     "video": "videos/post200.mp4",
     "poster": "videos/post200.jpg",
-    "caption": "#200_tricky_job\nالدالة بتفتكر نداءات قديمة؟\nPYTHON | مستوى: مبتدئ\nالقيمة الافتراضية بتتحسب مرة واحدة وقت تعريف الدالة، فلو كانت list أو dict بتفضل نفس الكائن بين كل النداءات. توثيق Python بيحذّر من ده وبيقول استخدم None وابني الجداد جوه الدالة (docs.python.org/3/tutorial/controlflow.html#default-argument-values).\nالحل: خلي الافتراضي None وابني الـ list جوه الدالة.\nشفت الـ bug ده قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#200_tricky_job\nالدالة بتفتكر نداءات قديمة؟\nPYTHON\nالقيمة الافتراضية بتتحسب مرة واحدة وقت تعريف الدالة، فلو كانت list أو dict بتفضل نفس الكائن بين كل النداءات. توثيق Python بيحذّر من ده وبيقول استخدم None وابني الجداد جوه الدالة (docs.python.org/3/tutorial/controlflow.html#default-argument-values).\nالحل: خلي الافتراضي None وابني الـ list جوه الدالة.\nشفت الـ bug ده قبل كده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post201",
@@ -1800,7 +1800,7 @@ const POSTS = [
     "date": "الأربعاء 9 يونيو · 12:00 ظهرًا",
     "video": "videos/post201.mp4",
     "poster": "videos/post201.jpg",
-    "caption": "#201_tricky_job\nعايز ترتيب جوه كل قسم؟\nSQL | مستوى: متوسط\nلما تحط عمود مش في GROUP BY، الاستعلام بيرفضه لأن التجميع بيرجّع صف واحد لكل مجموعة. دوال الـ window بتحسب على مجموعة صفوف وترجّع صف لكل صف، زي ROW_NUMBER مع PARTITION BY (postgresql.org/docs/current/tutorial-window.html).\nالحل: ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) وبعدها فلتر على rn.\nبتستخدم window functions؟\n#Neo #tricky_job #SQL #Database #DataEngineering"
+    "caption": "#201_tricky_job\nعايز ترتيب جوه كل قسم؟\nSQL\nلما تحط عمود مش في GROUP BY، الاستعلام بيرفضه لأن التجميع بيرجّع صف واحد لكل مجموعة. دوال الـ window بتحسب على مجموعة صفوف وترجّع صف لكل صف، زي ROW_NUMBER مع PARTITION BY (postgresql.org/docs/current/tutorial-window.html).\nالحل: ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) وبعدها فلتر على rn.\nبتستخدم window functions؟\n#Neo #tricky_job #SQL #Database #DataEngineering"
   },
   {
     "id": "post202",
@@ -1809,7 +1809,7 @@ const POSTS = [
     "date": "الخميس 10 يونيو · 12:00 ظهرًا",
     "video": "videos/post202.mp4",
     "poster": "videos/post202.jpg",
-    "caption": "#202_tricky_job\nضفت الملف للـ .gitignore وبيفضل يظهر؟\nGIT | مستوى: مبتدئ\ngitignore بيأثر على الملفات اللي git مش بيتابعها، فأي ملف اتضاف قبل كده بيفضل متتبَّع. توثيق git بيقول الملفات المتتبَّعة مش بتتأثر بقواعد الـ ignore (git-scm.com/docs/gitignore).\nالحل: git rm --cached للملف، وبعدها الـ .gitignore هيمشي عليه.\nحصلت معاك؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#202_tricky_job\nضفت الملف للـ .gitignore وبيفضل يظهر؟\nGIT\ngitignore بيأثر على الملفات اللي git مش بيتابعها، فأي ملف اتضاف قبل كده بيفضل متتبَّع. توثيق git بيقول الملفات المتتبَّعة مش بتتأثر بقواعد الـ ignore (git-scm.com/docs/gitignore).\nالحل: git rm --cached للملف، وبعدها الـ .gitignore هيمشي عليه.\nحصلت معاك؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post203",
@@ -1818,7 +1818,7 @@ const POSTS = [
     "date": "الجمعة 11 يونيو · 12:00 ظهرًا",
     "video": "videos/post203.mp4",
     "poster": "videos/post203.jpg",
-    "caption": "#203_tricky_job\nبتلف على العناصر تمسح المارجن؟\nCSS | مستوى: مبتدئ\nزمان كان لازم تحط margin على كل عنصر وتشيله من الأخير. CSS gap بقت شغالة في flex وgrid وبتحدد المسافة بين العناصر مباشرة (developer.mozilla.org/en-US/docs/Web/CSS/gap).\nالحل: gap على الأب بدل مارجن على كل ابن.\nلسه بتستخدم مارجن للفليكس؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#203_tricky_job\nبتلف على العناصر تمسح المارجن؟\nCSS\nزمان كان لازم تحط margin على كل عنصر وتشيله من الأخير. CSS gap بقت شغالة في flex وgrid وبتحدد المسافة بين العناصر مباشرة (developer.mozilla.org/en-US/docs/Web/CSS/gap).\nالحل: gap على الأب بدل مارجن على كل ابن.\nلسه بتستخدم مارجن للفليكس؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post204",
@@ -1827,7 +1827,7 @@ const POSTS = [
     "date": "السبت 12 يونيو · 12:00 ظهرًا",
     "video": "videos/post204.mp4",
     "poster": "videos/post204.jpg",
-    "caption": "#204_tricky_job\nالكود اللي بعد اللوب بيشتغل قبله؟\nJAVASCRIPT | مستوى: متوسط\nforEach بتنادي الدالة على كل عنصر وبترمي القيمة اللي بترجعها، فلو الدالة async الـ promise مش بيتمسك. MDN بتوضح إن forEach مش بتستنى الـ promises، والبديل for...of مع await (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach).\nالحل: for...of مع await، أو Promise.all لو مش محتاج الترتيب.\nوقعت في دي؟\n#Neo #tricky_job #JavaScript #AsyncJS #WebDev"
+    "caption": "#204_tricky_job\nالكود اللي بعد اللوب بيشتغل قبله؟\nJAVASCRIPT\nforEach بتنادي الدالة على كل عنصر وبترمي القيمة اللي بترجعها، فلو الدالة async الـ promise مش بيتمسك. MDN بتوضح إن forEach مش بتستنى الـ promises، والبديل for...of مع await (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach).\nالحل: for...of مع await، أو Promise.all لو مش محتاج الترتيب.\nوقعت في دي؟\n#Neo #tricky_job #JavaScript #AsyncJS #WebDev"
   },
   {
     "id": "post205",
@@ -1836,7 +1836,7 @@ const POSTS = [
     "date": "الأحد 13 يونيو · 12:00 ظهرًا",
     "video": "videos/post205.mp4",
     "poster": "videos/post205.jpg",
-    "caption": "#205_tricky_job\nليستة جوه Column وبتطلع خطأ؟\nFLUTTER | مستوى: متوسط\nالـ Column بترتّب الأبناء على ارتفاع غير محدود، والـ ListView عايزة ارتفاع معروف عشان تعرف تقيس. التوثيق بيقول Expanded بتدي الابن المساحة الباقية بعد الأبناء التانية (api.flutter.dev/flutter/widgets/Expanded-class.html).\nالحل: لف الـ ListView في Expanded أو حطها في SizedBox بارتفاع.\nطلعلك الـ error ده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#205_tricky_job\nليستة جوه Column وبتطلع خطأ؟\nFLUTTER\nالـ Column بترتّب الأبناء على ارتفاع غير محدود، والـ ListView عايزة ارتفاع معروف عشان تعرف تقيس. التوثيق بيقول Expanded بتدي الابن المساحة الباقية بعد الأبناء التانية (api.flutter.dev/flutter/widgets/Expanded-class.html).\nالحل: لف الـ ListView في Expanded أو حطها في SizedBox بارتفاع.\nطلعلك الـ error ده؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post206",
@@ -1845,7 +1845,7 @@ const POSTS = [
     "date": "الاثنين 14 يونيو · 12:00 ظهرًا",
     "video": "videos/post206.mp4",
     "poster": "videos/post206.jpg",
-    "caption": "#206_tricky_job\nالفرق بين final وconst؟\nDART | مستوى: مبتدئ\nfinal بتتحدد مرة واحدة وقت التشغيل، وconst لازم تكون قيمتها معروفة وقت الكومبايل وبتتحسب مرة واحدة. توثيق Dart بيشرح الفرق ده (dart.dev/language/variables#final-and-const).\nالحل: const لكل قيمة معروفة سلفاً، وfinal للباقي.\nبتستخدم أنهي واحدة أكتر؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+    "caption": "#206_tricky_job\nالفرق بين final وconst؟\nDART\nfinal بتتحدد مرة واحدة وقت التشغيل، وconst لازم تكون قيمتها معروفة وقت الكومبايل وبتتحسب مرة واحدة. توثيق Dart بيشرح الفرق ده (dart.dev/language/variables#final-and-const).\nالحل: const لكل قيمة معروفة سلفاً، وfinal للباقي.\nبتستخدم أنهي واحدة أكتر؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
   },
   {
     "id": "post207",
@@ -1854,7 +1854,7 @@ const POSTS = [
     "date": "الثلاثاء 15 يونيو · 12:00 ظهرًا",
     "video": "videos/post207.mp4",
     "poster": "videos/post207.jpg",
-    "caption": "#207_tricky_job\nبتكتب لوب عشان تعرف فيه عنصر ولا لأ؟\nPYTHON | مستوى: مبتدئ\nany بترجع True أول عنصر يتحقق، وall بترجع False أول عنصر ما يتحققش، فالليستة الكبيرة مش بتتلف كلها. توثيق Python بيوصف الاثنين كـ short-circuit (docs.python.org/3/library/functions.html#any).\nالحل: any() أو all() مع generator expression بدل لوب ومتغير flag.\nهتستخدمها بعد كده؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+    "caption": "#207_tricky_job\nبتكتب لوب عشان تعرف فيه عنصر ولا لأ؟\nPYTHON\nany بترجع True أول عنصر يتحقق، وall بترجع False أول عنصر ما يتحققش، فالليستة الكبيرة مش بتتلف كلها. توثيق Python بيوصف الاثنين كـ short-circuit (docs.python.org/3/library/functions.html#any).\nالحل: any() أو all() مع generator expression بدل لوب ومتغير flag.\nهتستخدمها بعد كده؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
   },
   {
     "id": "post208",
@@ -1863,7 +1863,7 @@ const POSTS = [
     "date": "الأربعاء 16 يونيو · 12:00 ظهرًا",
     "video": "videos/post208.mp4",
     "poster": "videos/post208.jpg",
-    "caption": "#208_tricky_job\nالعنوان داخل تحت شريط الحالة؟\nFLUTTER | مستوى: مبتدئ\nالـ MediaQuery بتقول المساحات اللي النظام واخدها، والـ SafeArea بتستخدمها وتضيف padding حوالين الابن. التوثيق بيقول SafeArea بتلف المحتوى بعيد عن التداخلات زي الـ notch وشريط الحالة (api.flutter.dev/flutter/widgets/SafeArea-class.html).\nالحل: لف الـ body في SafeArea، أو استخدم MediaQuery.padding لو محتاج تحكم أدق.\nبتستخدم SafeArea في شاشتك؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
+    "caption": "#208_tricky_job\nالعنوان داخل تحت شريط الحالة؟\nFLUTTER\nالـ MediaQuery بتقول المساحات اللي النظام واخدها، والـ SafeArea بتستخدمها وتضيف padding حوالين الابن. التوثيق بيقول SafeArea بتلف المحتوى بعيد عن التداخلات زي الـ notch وشريط الحالة (api.flutter.dev/flutter/widgets/SafeArea-class.html).\nالحل: لف الـ body في SafeArea، أو استخدم MediaQuery.padding لو محتاج تحكم أدق.\nبتستخدم SafeArea في شاشتك؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
   },
   {
     "id": "post209",
@@ -1872,7 +1872,7 @@ const POSTS = [
     "date": "الخميس 17 يونيو · 12:00 ظهرًا",
     "video": "videos/post209.mp4",
     "poster": "videos/post209.jpg",
-    "caption": "#209_tricky_job\nالصفوف الفاضية طالعة فوق؟\nSQL | مستوى: مبتدئ\nPostgres بتعتبر الـ NULL أكبر من أي قيمة، فالترتيب التنازلي بيحطها الأول. التوثيق بيقول NULLS FIRST هي الافتراضي في DESC وNULLS LAST في ASC، وتقدر تحددها بنفسك (postgresql.org/docs/current/queries-order.html).\nالحل: ORDER BY score DESC NULLS LAST.\nشفت الـ NULLs فوق قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#209_tricky_job\nالصفوف الفاضية طالعة فوق؟\nSQL\nPostgres بتعتبر الـ NULL أكبر من أي قيمة، فالترتيب التنازلي بيحطها الأول. التوثيق بيقول NULLS FIRST هي الافتراضي في DESC وNULLS LAST في ASC، وتقدر تحددها بنفسك (postgresql.org/docs/current/queries-order.html).\nالحل: ORDER BY score DESC NULLS LAST.\nشفت الـ NULLs فوق قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post210",
@@ -1881,7 +1881,7 @@ const POSTS = [
     "date": "الجمعة 18 يونيو · 12:00 ظهرًا",
     "video": "videos/post210.mp4",
     "poster": "videos/post210.jpg",
-    "caption": "#210_tricky_job\nبتخلط بين checkout وrestore؟\nGIT | مستوى: مبتدئ\ngit checkout بتعمل أكتر من حاجة: تبديل برانش أو استرجاع ملف. git restore اتضافت عشان تسترجع الملفات بس، و--staged بتشيل من الـ staging من غير ما تلمس الشغل (git-scm.com/docs/git-restore).\nالحل: git restore للملفات، وgit restore --staged للـ staging، وسيب checkout للبرانشات.\nهتستخدم restore من دلوقتي؟\n#Neo #tricky_job #Git #DevTips #VersionControl"
+    "caption": "#210_tricky_job\nبتخلط بين checkout وrestore؟\nGIT\ngit checkout بتعمل أكتر من حاجة: تبديل برانش أو استرجاع ملف. git restore اتضافت عشان تسترجع الملفات بس، و--staged بتشيل من الـ staging من غير ما تلمس الشغل (git-scm.com/docs/git-restore).\nالحل: git restore للملفات، وgit restore --staged للـ staging، وسيب checkout للبرانشات.\nهتستخدم restore من دلوقتي؟\n#Neo #tricky_job #Git #DevTips #VersionControl"
   },
   {
     "id": "post211",
@@ -1890,7 +1890,7 @@ const POSTS = [
     "date": "السبت 19 يونيو · 12:00 ظهرًا",
     "video": "videos/post211.mp4",
     "poster": "videos/post211.jpg",
-    "caption": "#211_tricky_job\nاللون مش ظاهر والمتغير مش معرّف؟\nCSS | مستوى: متوسط\nلو الـ custom property مش معرّفة، var() بترجع القيمة الاحتياطية اللي بعد الكومّا، ولو مفيش احتياطية الخاصية بتبقى غير صالحة. MDN بتشرح الشكل ده (developer.mozilla.org/en-US/docs/Web/CSS/var).\nالحل: حط احتياطية في var()، وعرّف المتغيرات على :root.\nبتستخدم CSS variables؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#211_tricky_job\nاللون مش ظاهر والمتغير مش معرّف؟\nCSS\nلو الـ custom property مش معرّفة، var() بترجع القيمة الاحتياطية اللي بعد الكومّا، ولو مفيش احتياطية الخاصية بتبقى غير صالحة. MDN بتشرح الشكل ده (developer.mozilla.org/en-US/docs/Web/CSS/var).\nالحل: حط احتياطية في var()، وعرّف المتغيرات على :root.\nبتستخدم CSS variables؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post212",
@@ -1899,7 +1899,7 @@ const POSTS = [
     "date": "الأحد 20 يونيو · 12:00 ظهرًا",
     "video": "videos/post212.mp4",
     "poster": "videos/post212.jpg",
-    "caption": "#212_tricky_job\nعايز جزء من السطر بولد؟\nFLUTTER | مستوى: متوسط\nلو عايز أكتر من ستايل في نفس السطر، Text واحد مش بيكفي. RichText بتاخد TextSpan فيه children، وكل span بياخد ستايله، والنص بيلف كسطر واحد (api.flutter.dev/flutter/widgets/RichText-class.html).\nالحل: RichText مع TextSpan وchildren لكل جزء بستايله.\nبتعمل ده إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#212_tricky_job\nعايز جزء من السطر بولد؟\nFLUTTER\nلو عايز أكتر من ستايل في نفس السطر، Text واحد مش بيكفي. RichText بتاخد TextSpan فيه children، وكل span بياخد ستايله، والنص بيلف كسطر واحد (api.flutter.dev/flutter/widgets/RichText-class.html).\nالحل: RichText مع TextSpan وchildren لكل جزء بستايله.\nبتعمل ده إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   },
   {
     "id": "post213",
@@ -1908,7 +1908,7 @@ const POSTS = [
     "date": "الاثنين 21 يونيو · 12:00 ظهرًا",
     "video": "videos/post213.mp4",
     "poster": "videos/post213.jpg",
-    "caption": "#213_tricky_job\nالشاشة بترجع تحمّل لوحدها؟\nFLUTTER | مستوى: متوسط\nلو عملت الـ Future جوه build، كل rebuild بيبني Future جديد والـ FutureBuilder بيبدأ من الأول. توثيق Flutter بيحذّر إن الـ future لازم يتعمل قبل build أو في initState (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: خزّن الـ Future في initState وابعته للـ FutureBuilder.\nبتحط الـ future فين؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#213_tricky_job\nالشاشة بترجع تحمّل لوحدها؟\nFLUTTER\nلو عملت الـ Future جوه build، كل rebuild بيبني Future جديد والـ FutureBuilder بيبدأ من الأول. توثيق Flutter بيحذّر إن الـ future لازم يتعمل قبل build أو في initState (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: خزّن الـ Future في initState وابعته للـ FutureBuilder.\nبتحط الـ future فين؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post214",
@@ -1917,7 +1917,7 @@ const POSTS = [
     "date": "الثلاثاء 22 يونيو · 12:00 ظهرًا",
     "video": "videos/post214.mp4",
     "poster": "videos/post214.jpg",
-    "caption": "#214_tricky_job\nعدّلت النسخة والأصل اتغير؟\nPYTHON | مستوى: متوسط\nالإسناد بينسخ المرجع مش المحتوى، وcopy() بتعمل نسخة سطحية: العناصر جواها لسه نفس الكائنات. توثيق Python بيقول الفرق بين shallow وdeep copy (docs.python.org/3/library/copy.html).\nالحل: deepcopy للهياكل المتداخلة، وcopy لما تكون مسطّحة.\nمحتاج deep copy إمتى؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#214_tricky_job\nعدّلت النسخة والأصل اتغير؟\nPYTHON\nالإسناد بينسخ المرجع مش المحتوى، وcopy() بتعمل نسخة سطحية: العناصر جواها لسه نفس الكائنات. توثيق Python بيقول الفرق بين shallow وdeep copy (docs.python.org/3/library/copy.html).\nالحل: deepcopy للهياكل المتداخلة، وcopy لما تكون مسطّحة.\nمحتاج deep copy إمتى؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post215",
@@ -1926,7 +1926,7 @@ const POSTS = [
     "date": "الأربعاء 23 يونيو · 12:00 ظهرًا",
     "video": "videos/post215.mp4",
     "poster": "videos/post215.jpg",
-    "caption": "#215_tricky_job\nعايز تقرير شهري من جدول طلبات؟\nSQL | مستوى: متوسط\nالتجميع على created_at نفسه بيعمل مجموعة لكل قيمة مختلفة. توثيق PostgreSQL بيقول إن date_trunc بتقصّ الطابع الزمني لأول الشهر فالتجميع يبقى شهري (postgresql.org/docs/current/functions-datetime.html#FUNCTIONS-DATETIME-TRUNC).\nالحل: date_trunc('month', created_at) في SELECT وGROUP BY.\nبتعمل تقارير شهرية؟\n#Neo #tricky_job #SQL #PostgreSQL #DataEngineering"
+    "caption": "#215_tricky_job\nعايز تقرير شهري من جدول طلبات؟\nSQL\nالتجميع على created_at نفسه بيعمل مجموعة لكل قيمة مختلفة. توثيق PostgreSQL بيقول إن date_trunc بتقصّ الطابع الزمني لأول الشهر فالتجميع يبقى شهري (postgresql.org/docs/current/functions-datetime.html#FUNCTIONS-DATETIME-TRUNC).\nالحل: date_trunc('month', created_at) في SELECT وGROUP BY.\nبتعمل تقارير شهرية؟\n#Neo #tricky_job #SQL #PostgreSQL #DataEngineering"
   },
   {
     "id": "post216",
@@ -1935,7 +1935,7 @@ const POSTS = [
     "date": "الخميس 24 يونيو · 12:00 ظهرًا",
     "video": "videos/post216.mp4",
     "poster": "videos/post216.jpg",
-    "caption": "#216_tricky_job\nعندك commits كتير لنفس التغيير؟\nGIT | مستوى: متوسط\nالـ interactive rebase بيفتح لستة الـ commits وتقدر تحط squash جنب اللي بعده فيندمجوا في واحد. توثيق Git بيقول إن اللستة دي بتتحكم في الـ commits (git-scm.com/docs/git-rebase).\nالحل: git rebase -i HEAD~n وحدد squash قبل الـ push.\nبتنضف الـ commits قبل الـ push؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#216_tricky_job\nعندك commits كتير لنفس التغيير؟\nGIT\nالـ interactive rebase بيفتح لستة الـ commits وتقدر تحط squash جنب اللي بعده فيندمجوا في واحد. توثيق Git بيقول إن اللستة دي بتتحكم في الـ commits (git-scm.com/docs/git-rebase).\nالحل: git rebase -i HEAD~n وحدد squash قبل الـ push.\nبتنضف الـ commits قبل الـ push؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post217",
@@ -1944,7 +1944,7 @@ const POSTS = [
     "date": "الجمعة 25 يونيو · 12:00 ظهرًا",
     "video": "videos/post217.mp4",
     "poster": "videos/post217.jpg",
-    "caption": "#217_tricky_job\nصورك بتطلع ممدودة؟\nCSS | مستوى: مبتدئ\nلما تحدد عرض وارتفاع ثابتين، الصورة بتتمط على المقاس. MDN بيشرح إن object-fit: cover بتخلي الصورة تملأ الصندوق وتقص الزيادة، وcontain بتخليها تظهر كاملة (developer.mozilla.org/en-US/docs/Web/CSS/object-fit).\nالحل: object-fit: cover مع ارتفاع ثابت، أو aspect-ratio بدل الارتفاع.\nبتستخدم object-fit؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#217_tricky_job\nصورك بتطلع ممدودة؟\nCSS\nلما تحدد عرض وارتفاع ثابتين، الصورة بتتمط على المقاس. MDN بيشرح إن object-fit: cover بتخلي الصورة تملأ الصندوق وتقص الزيادة، وcontain بتخليها تظهر كاملة (developer.mozilla.org/en-US/docs/Web/CSS/object-fit).\nالحل: object-fit: cover مع ارتفاع ثابت، أو aspect-ratio بدل الارتفاع.\nبتستخدم object-fit؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post218",
@@ -1953,7 +1953,7 @@ const POSTS = [
     "date": "السبت 26 يونيو · 12:00 ظهرًا",
     "video": "videos/post218.mp4",
     "poster": "videos/post218.jpg",
-    "caption": "#218_tricky_job\nالـ MediaQuery.of بتعمل rebuild كتير؟\nFLUTTER | مستوى: متوسط\nMediaQuery.of بتخلي الويدجت تعتمد على الـ InheritedWidget كله، فأي تغيير في الكيبورد أو الـ padding بيعمل rebuild. توثيق Flutter بيقول استخدم sizeOf أو paddingOf عشان تعتمد على حقل واحد (api.flutter.dev/flutter/widgets/MediaQuery/sizeOf.html).\nالحل: MediaQuery.sizeOf(context) بدل MediaQuery.of(context).size.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+    "caption": "#218_tricky_job\nالـ MediaQuery.of بتعمل rebuild كتير؟\nFLUTTER\nMediaQuery.of بتخلي الويدجت تعتمد على الـ InheritedWidget كله، فأي تغيير في الكيبورد أو الـ padding بيعمل rebuild. توثيق Flutter بيقول استخدم sizeOf أو paddingOf عشان تعتمد على حقل واحد (api.flutter.dev/flutter/widgets/MediaQuery/sizeOf.html).\nالحل: MediaQuery.sizeOf(context) بدل MediaQuery.of(context).size.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
   },
   {
     "id": "post219",
@@ -1962,7 +1962,7 @@ const POSTS = [
     "date": "الأحد 27 يونيو · 12:00 ظهرًا",
     "video": "videos/post219.mp4",
     "poster": "videos/post219.jpg",
-    "caption": "#219_tricky_job\nالـ sort بيرتّب الأرقام غلط؟\nJAVASCRIPT | مستوى: مبتدئ\nمن غير دالة مقارنة، sort بتحوّل العناصر لنصوص وبتقارنها بالترتيب الأبجدي، فـ 100 بتيجي قبل 9. MDN بيشرح إن لازم دالة مقارنة للأرقام (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort).\nالحل: sort((a, b) => a - b) للأرقام، ومقارنة على الحقل للأوبجكتس.\nوقعت في دي قبل كده؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
+    "caption": "#219_tricky_job\nالـ sort بيرتّب الأرقام غلط؟\nJAVASCRIPT\nمن غير دالة مقارنة، sort بتحوّل العناصر لنصوص وبتقارنها بالترتيب الأبجدي، فـ 100 بتيجي قبل 9. MDN بيشرح إن لازم دالة مقارنة للأرقام (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort).\nالحل: sort((a, b) => a - b) للأرقام، ومقارنة على الحقل للأوبجكتس.\nوقعت في دي قبل كده؟\n#Neo #tricky_job #JavaScript #WebDev #CodingTips"
   },
   {
     "id": "post220",
@@ -1971,7 +1971,7 @@ const POSTS = [
     "date": "الاثنين 28 يونيو · 12:00 ظهرًا",
     "video": "videos/post220.mp4",
     "poster": "videos/post220.jpg",
-    "caption": "#220_tricky_job\nالمقارنة بترجع false والمفروض true؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالأرقام العشرية بتتخزن بصيغة ثنائية، و0.1 مش ممثلة بالظبط، فجمعها بيطلع فرق صغير جداً. توثيق Python بيقول إن المشكلة في التمثيل الثنائي (docs.python.org/3/tutorial/floatingpoint.html).\nالحل: قارن بفرق صغير (tolerance) بدل == على الأرقام العشرية.\nشفت الحالة دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+    "caption": "#220_tricky_job\nالمقارنة بترجع false والمفروض true؟\nBASIC PROGRAMMING\nالأرقام العشرية بتتخزن بصيغة ثنائية، و0.1 مش ممثلة بالظبط، فجمعها بيطلع فرق صغير جداً. توثيق Python بيقول إن المشكلة في التمثيل الثنائي (docs.python.org/3/tutorial/floatingpoint.html).\nالحل: قارن بفرق صغير (tolerance) بدل == على الأرقام العشرية.\nشفت الحالة دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
   },
   {
     "id": "post221",
@@ -1980,7 +1980,7 @@ const POSTS = [
     "date": "الثلاثاء 29 يونيو · 12:00 ظهرًا",
     "video": "videos/post221.mp4",
     "poster": "videos/post221.jpg",
-    "caption": "#221_tricky_job\nالفورم بتطلع overflow مع الكيبورد؟\nFLUTTER | مستوى: مبتدئ\nلما الكيبورد يفتح، المساحة بتقل والـ Column مبتعرفش تقصّر أبنائها. توثيق Flutter بيقول إن SingleChildScrollView بتدي المحتوى مساحة يتزحلق فيها بدل ما يفيض (api.flutter.dev/flutter/widgets/SingleChildScrollView-class.html).\nالحل: لف الـ Column في SingleChildScrollView، وسيب الـ Scaffold يتعامل مع الـ keyboard.\nبتلف الفورم في إيه؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
+    "caption": "#221_tricky_job\nالفورم بتطلع overflow مع الكيبورد؟\nFLUTTER\nلما الكيبورد يفتح، المساحة بتقل والـ Column مبتعرفش تقصّر أبنائها. توثيق Flutter بيقول إن SingleChildScrollView بتدي المحتوى مساحة يتزحلق فيها بدل ما يفيض (api.flutter.dev/flutter/widgets/SingleChildScrollView-class.html).\nالحل: لف الـ Column في SingleChildScrollView، وسيب الـ Scaffold يتعامل مع الـ keyboard.\nبتلف الفورم في إيه؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
   },
   {
     "id": "post222",
@@ -1989,7 +1989,7 @@ const POSTS = [
     "date": "الأربعاء 30 يونيو · 12:00 ظهرًا",
     "video": "videos/post222.mp4",
     "poster": "videos/post222.jpg",
-    "caption": "#222_tricky_job\nبتعدّ تكرارات بكود طويل؟\nPYTHON | مستوى: مبتدئ\nCounter نوع dict بيعدّ العناصر لوحده، وmost_common بيرجّع الأكثر تكراراً مرتب. توثيق Python بيقول إن Counter بيعدّ وmost_common بيرتّب (docs.python.org/3/library/collections.html#collections.Counter).\nالحل: Counter(words) وmost_common(n) بدل اللوب.\nبتستخدم Counter؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+    "caption": "#222_tricky_job\nبتعدّ تكرارات بكود طويل؟\nPYTHON\nCounter نوع dict بيعدّ العناصر لوحده، وmost_common بيرجّع الأكثر تكراراً مرتب. توثيق Python بيقول إن Counter بيعدّ وmost_common بيرتّب (docs.python.org/3/library/collections.html#collections.Counter).\nالحل: Counter(words) وmost_common(n) بدل اللوب.\nبتستخدم Counter؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
   },
   {
     "id": "post223",
@@ -1998,7 +1998,7 @@ const POSTS = [
     "date": "الخميس 1 يوليو · 12:00 ظهرًا",
     "video": "videos/post223.mp4",
     "poster": "videos/post223.jpg",
-    "caption": "#223_tricky_job\nبتكرر نفس الـ subquery؟\nSQL | مستوى: متوسط\nلما تحتاج نفس النتيجة مرتين، الـ CTE بتعرّفها مرة وتستخدم اسمها. توثيق PostgreSQL بيقول إن الـ WITH بتسمح بتقسيم الاستعلام لأجزاء مسماة (postgresql.org/docs/current/queries-with.html).\nالحل: WITH name AS (...) واستخدم الاسم في الـ JOIN.\nبتستخدم CTEs؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#223_tricky_job\nبتكرر نفس الـ subquery؟\nSQL\nلما تحتاج نفس النتيجة مرتين، الـ CTE بتعرّفها مرة وتستخدم اسمها. توثيق PostgreSQL بيقول إن الـ WITH بتسمح بتقسيم الاستعلام لأجزاء مسماة (postgresql.org/docs/current/queries-with.html).\nالحل: WITH name AS (...) واستخدم الاسم في الـ JOIN.\nبتستخدم CTEs؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post224",
@@ -2007,7 +2007,7 @@ const POSTS = [
     "date": "الجمعة 2 يوليو · 12:00 ظهرًا",
     "video": "videos/post224.mp4",
     "poster": "videos/post224.jpg",
-    "caption": "#224_tricky_job\nبتستخدم switch ولا checkout؟\nGIT | مستوى: مبتدئ\ngit switch اتعملت عشان تبدّل البرانشات بس، و-c بتعمل برانش جديد وتدخل عليه، فمش هتلمس ملفاتك بالغلط. توثيق Git بيقول إن switch مخصصة للبرانشات (git-scm.com/docs/git-switch).\nالحل: git switch للبرانشات وgit switch -c للجديد، وgit restore للملفات.\nهتجرب switch؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#224_tricky_job\nبتستخدم switch ولا checkout؟\nGIT\ngit switch اتعملت عشان تبدّل البرانشات بس، و-c بتعمل برانش جديد وتدخل عليه، فمش هتلمس ملفاتك بالغلط. توثيق Git بيقول إن switch مخصصة للبرانشات (git-scm.com/docs/git-switch).\nالحل: git switch للبرانشات وgit switch -c للجديد، وgit restore للملفات.\nهتجرب switch؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post225",
@@ -2016,7 +2016,7 @@ const POSTS = [
     "date": "السبت 3 يوليو · 12:00 ظهرًا",
     "video": "videos/post225.mp4",
     "poster": "videos/post225.jpg",
-    "caption": "#225_tricky_job\nالـ Expanded بيكبّر العنصر زيادة؟\nFLUTTER | مستوى: متوسط\nExpanded بتفرض على الابن ياخد كل المساحة الباقية، وFlexible بتديه حد أقصى بس. توثيق Flutter بيقول إن Flexible بتخلي الابن أصغر من أو يساوي المساحة المتاحة (api.flutter.dev/flutter/widgets/Flexible-class.html).\nالحل: Flexible لو عايز حجم طبيعي، وExpanded لو عايز يملأ الباقي.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#225_tricky_job\nالـ Expanded بيكبّر العنصر زيادة؟\nFLUTTER\nExpanded بتفرض على الابن ياخد كل المساحة الباقية، وFlexible بتديه حد أقصى بس. توثيق Flutter بيقول إن Flexible بتخلي الابن أصغر من أو يساوي المساحة المتاحة (api.flutter.dev/flutter/widgets/Flexible-class.html).\nالحل: Flexible لو عايز حجم طبيعي، وExpanded لو عايز يملأ الباقي.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   },
   {
     "id": "post226",
@@ -2025,7 +2025,7 @@ const POSTS = [
     "date": "الأحد 4 يوليو · 12:00 ظهرًا",
     "video": "videos/post226.mp4",
     "poster": "videos/post226.jpg",
-    "caption": "#226_tricky_job\nالسكشن أطول من الشاشة في الموبايل؟\nCSS | مستوى: متوسط\nوحدة vh بتتحسب من أكبر ارتفاع للـ viewport، فشريط المتصفح في الموبايل بيخلي القسم أطول من الشاشة. MDN بيشرح إن dvh بتتبع الارتفاع الظاهر فعلاً (developer.mozilla.org/en-US/docs/Web/CSS/length#dynamic_viewport_units).\nالحل: min-height: 100vh كـ fallback وبعدها 100dvh.\nبتستخدم dvh؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#226_tricky_job\nالسكشن أطول من الشاشة في الموبايل؟\nCSS\nوحدة vh بتتحسب من أكبر ارتفاع للـ viewport، فشريط المتصفح في الموبايل بيخلي القسم أطول من الشاشة. MDN بيشرح إن dvh بتتبع الارتفاع الظاهر فعلاً (developer.mozilla.org/en-US/docs/Web/CSS/length#dynamic_viewport_units).\nالحل: min-height: 100vh كـ fallback وبعدها 100dvh.\nبتستخدم dvh؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post227",
@@ -2034,7 +2034,7 @@ const POSTS = [
     "date": "الاثنين 5 يوليو · 12:00 ظهرًا",
     "video": "videos/post227.mp4",
     "poster": "videos/post227.jpg",
-    "caption": "#227_tricky_job\nالشاشة بتعمل rebuild مع كل ضغطة؟\nFLUTTER | مستوى: متوسط\nلو القيمة اللي بتتغير صغيرة، setState بتعيد بناء الشاشة كلها. توثيق Flutter بيقول إن ValueListenableBuilder بيسمع على ValueNotifier ويعيد بناء الأبناء بس لما القيمة تتغير (api.flutter.dev/flutter/widgets/ValueListenableBuilder-class.html).\nالحل: ValueNotifier للقيمة وValueListenableBuilder حوالين الجزء اللي بيتغير.\nبتستخدم setState لكل حاجة؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+    "caption": "#227_tricky_job\nالشاشة بتعمل rebuild مع كل ضغطة؟\nFLUTTER\nلو القيمة اللي بتتغير صغيرة، setState بتعيد بناء الشاشة كلها. توثيق Flutter بيقول إن ValueListenableBuilder بيسمع على ValueNotifier ويعيد بناء الأبناء بس لما القيمة تتغير (api.flutter.dev/flutter/widgets/ValueListenableBuilder-class.html).\nالحل: ValueNotifier للقيمة وValueListenableBuilder حوالين الجزء اللي بيتغير.\nبتستخدم setState لكل حاجة؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
   },
   {
     "id": "post228",
@@ -2043,7 +2043,7 @@ const POSTS = [
     "date": "الثلاثاء 6 يوليو · 12:00 ظهرًا",
     "video": "videos/post228.mp4",
     "poster": "videos/post228.jpg",
-    "caption": "#228_tricky_job\nبتبني مسار بـ +؟\nPYTHON | مستوى: مبتدئ\nجمع النصوص بيفترض فاصل واحد، وده بيختلف بين الأنظمة. توثيق Python بيقول إن Path بتتعامل مع المسارات حسب النظام وتدعم / للتجميع (docs.python.org/3/library/pathlib.html).\nالحل: Path(base) / name بدل جمع النصوص، واستخدم p.exists() وp.suffix.\nبتستخدم pathlib؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#228_tricky_job\nبتبني مسار بـ +؟\nPYTHON\nجمع النصوص بيفترض فاصل واحد، وده بيختلف بين الأنظمة. توثيق Python بيقول إن Path بتتعامل مع المسارات حسب النظام وتدعم / للتجميع (docs.python.org/3/library/pathlib.html).\nالحل: Path(base) / name بدل جمع النصوص، واستخدم p.exists() وp.suffix.\nبتستخدم pathlib؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post229",
@@ -2052,7 +2052,7 @@ const POSTS = [
     "date": "الأربعاء 7 يوليو · 12:00 ظهرًا",
     "video": "videos/post229.mp4",
     "poster": "videos/post229.jpg",
-    "caption": "#229_tricky_job\nبتعمل INSERT وبعدها SELECT للـ id؟\nSQL | مستوى: متوسط\nلو جبت الـ id باستعلام تاني بعد الـ INSERT، ممكن تلاقي صف مختلف تحت الضغط. توثيق PostgreSQL بيقول RETURNING بترجّع الصفوف اللي اتأثرت في نفس الأمر (postgresql.org/docs/current/sql-insert.html).\nالحل: INSERT ... RETURNING id في نفس الأمر.\nبتستخدم RETURNING؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#229_tricky_job\nبتعمل INSERT وبعدها SELECT للـ id؟\nSQL\nلو جبت الـ id باستعلام تاني بعد الـ INSERT، ممكن تلاقي صف مختلف تحت الضغط. توثيق PostgreSQL بيقول RETURNING بترجّع الصفوف اللي اتأثرت في نفس الأمر (postgresql.org/docs/current/sql-insert.html).\nالحل: INSERT ... RETURNING id في نفس الأمر.\nبتستخدم RETURNING؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post230",
@@ -2061,7 +2061,7 @@ const POSTS = [
     "date": "الخميس 8 يوليو · 12:00 ظهرًا",
     "video": "videos/post230.mp4",
     "poster": "videos/post230.jpg",
-    "caption": "#230_tricky_job\nبتلاقي commit فيه حاجات ملهاش علاقة؟\nGIT | مستوى: متوسط\ngit add . بيضيف كل التعديلات، فالتغييرات المختلفة بتتجمع في commit واحد. توثيق Git بيقول add -p بيعرض كل جزء من التعديل ويسألك تضيفه ولا لأ (git-scm.com/docs/git-add).\nالحل: git add -p واختار الـ hunks اللي تخص التغيير.\nبتستخدم add -p؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#230_tricky_job\nبتلاقي commit فيه حاجات ملهاش علاقة؟\nGIT\ngit add . بيضيف كل التعديلات، فالتغييرات المختلفة بتتجمع في commit واحد. توثيق Git بيقول add -p بيعرض كل جزء من التعديل ويسألك تضيفه ولا لأ (git-scm.com/docs/git-add).\nالحل: git add -p واختار الـ hunks اللي تخص التغيير.\nبتستخدم add -p؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post231",
@@ -2070,7 +2070,7 @@ const POSTS = [
     "date": "الجمعة 9 يوليو · 12:00 ظهرًا",
     "video": "videos/post231.mp4",
     "poster": "videos/post231.jpg",
-    "caption": "#231_tricky_job\nبتمسح عنصر والتاني بيختفي؟\nFLUTTER | مستوى: متوسط\nالـ Dismissible محتاجة key عشان Flutter يعرف العنصر بعد الحذف. توثيق Flutter بيقول الـ key لازم تكون فريدة ومستقرة لكل عنصر (api.flutter.dev/flutter/widgets/Dismissible-class.html).\nالحل: key: ValueKey(item.id) على كل عنصر في الليستة.\nبتحط keys في الليستات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#231_tricky_job\nبتمسح عنصر والتاني بيختفي؟\nFLUTTER\nالـ Dismissible محتاجة key عشان Flutter يعرف العنصر بعد الحذف. توثيق Flutter بيقول الـ key لازم تكون فريدة ومستقرة لكل عنصر (api.flutter.dev/flutter/widgets/Dismissible-class.html).\nالحل: key: ValueKey(item.id) على كل عنصر في الليستة.\nبتحط keys في الليستات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post232",
@@ -2079,7 +2079,7 @@ const POSTS = [
     "date": "السبت 10 يوليو · 12:00 ظهرًا",
     "video": "videos/post232.mp4",
     "poster": "videos/post232.jpg",
-    "caption": "#232_tricky_job\nالصفر بيتحوّل لقيمة افتراضية؟\nJAVASCRIPT | مستوى: متوسط\nالـ || بترجع الطرف التاني لأي قيمة falsy زي 0 و''، وده غلط لو الصفر قيمة صحيحة. MDN بيشرح إن ?? بترجع الطرف التاني بس لو كانت null أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing).\nالحل: استخدم ?? للقيم الافتراضية اللي ممكن تكون 0 أو ''.\nبتستخدم || ولا ??؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+    "caption": "#232_tricky_job\nالصفر بيتحوّل لقيمة افتراضية؟\nJAVASCRIPT\nالـ || بترجع الطرف التاني لأي قيمة falsy زي 0 و''، وده غلط لو الصفر قيمة صحيحة. MDN بيشرح إن ?? بترجع الطرف التاني بس لو كانت null أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing).\nالحل: استخدم ?? للقيم الافتراضية اللي ممكن تكون 0 أو ''.\nبتستخدم || ولا ??؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
   },
   {
     "id": "post233",
@@ -2088,7 +2088,7 @@ const POSTS = [
     "date": "الأحد 11 يوليو · 12:00 ظهرًا",
     "video": "videos/post233.mp4",
     "poster": "videos/post233.jpg",
-    "caption": "#233_tricky_job\nمحتاج تنسّق العنصر الأب حسب أولاده؟\nCSS | مستوى: متوسط\nزمان كان لازم تضيف كلاس من الجافاسكربت عشان توصل للأب. MDN بيشرح إن :has() بتختار عنصر لو جواه عنصر مطابق (developer.mozilla.org/en-US/docs/Web/CSS/:has).\nالحل: div:has(> img) بدل كلاس بتضيفه من JS.\nبتستخدم :has()؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#233_tricky_job\nمحتاج تنسّق العنصر الأب حسب أولاده؟\nCSS\nزمان كان لازم تضيف كلاس من الجافاسكربت عشان توصل للأب. MDN بيشرح إن :has() بتختار عنصر لو جواه عنصر مطابق (developer.mozilla.org/en-US/docs/Web/CSS/:has).\nالحل: div:has(> img) بدل كلاس بتضيفه من JS.\nبتستخدم :has()؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post234",
@@ -2097,7 +2097,7 @@ const POSTS = [
     "date": "الاثنين 12 يوليو · 12:00 ظهرًا",
     "video": "videos/post234.mp4",
     "poster": "videos/post234.jpg",
-    "caption": "#234_tricky_job\nبيطلع IndexError في آخر لفة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nrange بتوقف قبل الحد الأخير، فزيادة واحد بتخلي آخر لفة تقرأ خارج الليستة. توثيق Python بيقول إن range(b) بتوقف عند b - 1 (docs.python.org/3/library/stdtypes.html#range).\nالحل: for x in a بدل الفهرس، أو range(len(a)) من غير زيادة.\nبتلف بالفهرس ولا بالعنصر؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+    "caption": "#234_tricky_job\nبيطلع IndexError في آخر لفة؟\nBASIC PROGRAMMING\nrange بتوقف قبل الحد الأخير، فزيادة واحد بتخلي آخر لفة تقرأ خارج الليستة. توثيق Python بيقول إن range(b) بتوقف عند b - 1 (docs.python.org/3/library/stdtypes.html#range).\nالحل: for x in a بدل الفهرس، أو range(len(a)) من غير زيادة.\nبتلف بالفهرس ولا بالعنصر؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
   },
   {
     "id": "post235",
@@ -2106,7 +2106,7 @@ const POSTS = [
     "date": "الثلاثاء 13 يوليو · 12:00 ظهرًا",
     "video": "videos/post235.mp4",
     "poster": "videos/post235.jpg",
-    "caption": "#235_tricky_job\nالتابلت بيعرض نفس عدد الأعمدة؟\nFLUTTER | مستوى: متوسط\nالـ MediaQuery بتقيس الشاشة كلها، والـ LayoutBuilder بيقيس المساحة اللي الويدجت واخداها. توثيق Flutter بيقول الـ builder بيتبني بالـ constraints المتاحة (api.flutter.dev/flutter/widgets/LayoutBuilder-class.html).\nالحل: LayoutBuilder وقرر عدد الأعمدة من maxWidth.\nبتعمل تصميم responsive إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#235_tricky_job\nالتابلت بيعرض نفس عدد الأعمدة؟\nFLUTTER\nالـ MediaQuery بتقيس الشاشة كلها، والـ LayoutBuilder بيقيس المساحة اللي الويدجت واخداها. توثيق Flutter بيقول الـ builder بيتبني بالـ constraints المتاحة (api.flutter.dev/flutter/widgets/LayoutBuilder-class.html).\nالحل: LayoutBuilder وقرر عدد الأعمدة من maxWidth.\nبتعمل تصميم responsive إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   },
   {
     "id": "post236",
@@ -2115,7 +2115,7 @@ const POSTS = [
     "date": "الأربعاء 14 يوليو · 12:00 ظهرًا",
     "video": "videos/post236.mp4",
     "poster": "videos/post236.jpg",
-    "caption": "#236_tricky_job\nالـ traceback بيخفي السبب الحقيقي؟\nPYTHON | مستوى: متوسط\nلما ترمي exception جديد جوه except، السبب الأصلي بيتشال من الرسالة. توثيق Python بيقول إن from بتربط الاستثناء الجديد بالسبب (docs.python.org/3/tutorial/errors.html#exception-chaining).\nالحل: raise ValueError('bad') from e جوه except.\nبترمي exceptions بنفسك؟\n#Neo #tricky_job #Python #LearnPython #Debugging"
+    "caption": "#236_tricky_job\nالـ traceback بيخفي السبب الحقيقي؟\nPYTHON\nلما ترمي exception جديد جوه except، السبب الأصلي بيتشال من الرسالة. توثيق Python بيقول إن from بتربط الاستثناء الجديد بالسبب (docs.python.org/3/tutorial/errors.html#exception-chaining).\nالحل: raise ValueError('bad') from e جوه except.\nبترمي exceptions بنفسك؟\n#Neo #tricky_job #Python #LearnPython #Debugging"
   },
   {
     "id": "post237",
@@ -2124,7 +2124,7 @@ const POSTS = [
     "date": "الخميس 15 يوليو · 12:00 ظهرًا",
     "video": "videos/post237.mp4",
     "poster": "videos/post237.jpg",
-    "caption": "#237_tricky_job\nالاستعلام بطيء ومش عارف السبب؟\nSQL | مستوى: متوسط\nالتخمين بيضيّع وقت. توثيق PostgreSQL بيقول إن EXPLAIN ANALYZE بينفّذ الاستعلام وبيوريك الخطة والوقت الفعلي لكل خطوة (postgresql.org/docs/current/using-explain.html).\nالحل: EXPLAIN ANALYZE قبل أي تعديل، واقرا Seq Scan مقابل Index Scan.\nبتقرا خطط الاستعلام؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+    "caption": "#237_tricky_job\nالاستعلام بطيء ومش عارف السبب؟\nSQL\nالتخمين بيضيّع وقت. توثيق PostgreSQL بيقول إن EXPLAIN ANALYZE بينفّذ الاستعلام وبيوريك الخطة والوقت الفعلي لكل خطوة (postgresql.org/docs/current/using-explain.html).\nالحل: EXPLAIN ANALYZE قبل أي تعديل، واقرا Seq Scan مقابل Index Scan.\nبتقرا خطط الاستعلام؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
   },
   {
     "id": "post238",
@@ -2133,7 +2133,7 @@ const POSTS = [
     "date": "الجمعة 16 يوليو · 12:00 ظهرًا",
     "video": "videos/post238.mp4",
     "poster": "videos/post238.jpg",
-    "caption": "#238_tricky_job\nبرانشات متمسوحة لسه في اللستة؟\nGIT | مستوى: مبتدئ\ngit fetch بينزّل الجديد بس مش بيشيل المراجع اللي اتمسحت من السيرفر. توثيق Git بيقول إن --prune بتشيل الـ remote-tracking refs اللي مبقاش لها وجود (git-scm.com/docs/git-fetch).\nالحل: git fetch --prune، أو خليها الافتراضية في الإعدادات.\nبتستخدم --prune؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#238_tricky_job\nبرانشات متمسوحة لسه في اللستة؟\nGIT\ngit fetch بينزّل الجديد بس مش بيشيل المراجع اللي اتمسحت من السيرفر. توثيق Git بيقول إن --prune بتشيل الـ remote-tracking refs اللي مبقاش لها وجود (git-scm.com/docs/git-fetch).\nالحل: git fetch --prune، أو خليها الافتراضية في الإعدادات.\nبتستخدم --prune؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post239",
@@ -2142,7 +2142,7 @@ const POSTS = [
     "date": "السبت 17 يوليو · 12:00 ظهرًا",
     "video": "videos/post239.mp4",
     "poster": "videos/post239.jpg",
-    "caption": "#239_tricky_job\nالسكرول بيوقف في نص العنصر؟\nCSS | مستوى: متوسط\nالسكرول الأفقي بيفضل واقف في أي مكان. MDN بيشرح إن scroll-snap-type على الحاوية وscroll-snap-align على العنصر بيخلوا الوقفة على حدود العناصر (developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-type).\nالحل: scroll-snap-type على الحاوية وscroll-snap-align: start على الكروت.\nبتستخدم scroll snap؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#239_tricky_job\nالسكرول بيوقف في نص العنصر؟\nCSS\nالسكرول الأفقي بيفضل واقف في أي مكان. MDN بيشرح إن scroll-snap-type على الحاوية وscroll-snap-align على العنصر بيخلوا الوقفة على حدود العناصر (developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-type).\nالحل: scroll-snap-type على الحاوية وscroll-snap-align: start على الكروت.\nبتستخدم scroll snap؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post240",
@@ -2151,7 +2151,7 @@ const POSTS = [
     "date": "الأحد 18 يوليو · 12:00 ظهرًا",
     "video": "videos/post240.mp4",
     "poster": "videos/post240.jpg",
-    "caption": "#240_tricky_job\nالنص بيرجع فاضي بعد rebuild؟\nFLUTTER | مستوى: متوسط\nلو عملت TextEditingController جوه build، كل rebuild بيعمل واحد جديد والنص القديم بيروح. توثيق Flutter بيقول إن الكنترولر لازم يتعمل مرة ويتشال في dispose (api.flutter.dev/flutter/widgets/TextEditingController-class.html).\nالحل: خزّن الكنترولر في الـ State واعمل dispose في dispose().\nبتحط الكنترولر فين؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#240_tricky_job\nالنص بيرجع فاضي بعد rebuild؟\nFLUTTER\nلو عملت TextEditingController جوه build، كل rebuild بيعمل واحد جديد والنص القديم بيروح. توثيق Flutter بيقول إن الكنترولر لازم يتعمل مرة ويتشال في dispose (api.flutter.dev/flutter/widgets/TextEditingController-class.html).\nالحل: خزّن الكنترولر في الـ State واعمل dispose في dispose().\nبتحط الكنترولر فين؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post241",
@@ -2160,7 +2160,7 @@ const POSTS = [
     "date": "الاثنين 19 يوليو · 12:00 ظهرًا",
     "video": "videos/post241.mp4",
     "poster": "videos/post241.jpg",
-    "caption": "#241_tricky_job\nالصف بيعمل overflow لما العناصر تكتر؟\nFLUTTER | مستوى: مبتدئ\nالـ Row بتحط كل الأبناء في سطر واحد ومبتلفش. توثيق Flutter بيقول إن Wrap بتحط الأبناء واحد ورا التاني وبتنقل لسطر جديد لما المساحة تخلص (api.flutter.dev/flutter/widgets/Wrap-class.html).\nالحل: Wrap بدل Row مع spacing وrunSpacing.\nبتستخدم Wrap إمتى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#241_tricky_job\nالصف بيعمل overflow لما العناصر تكتر؟\nFLUTTER\nالـ Row بتحط كل الأبناء في سطر واحد ومبتلفش. توثيق Flutter بيقول إن Wrap بتحط الأبناء واحد ورا التاني وبتنقل لسطر جديد لما المساحة تخلص (api.flutter.dev/flutter/widgets/Wrap-class.html).\nالحل: Wrap بدل Row مع spacing وrunSpacing.\nبتستخدم Wrap إمتى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   },
   {
     "id": "post242",
@@ -2169,7 +2169,7 @@ const POSTS = [
     "date": "الثلاثاء 20 يوليو · 12:00 ظهرًا",
     "video": "videos/post242.mp4",
     "poster": "videos/post242.jpg",
-    "caption": "#242_tricky_job\nبرنامجك بياخد رام كتير مع الملفات الكبيرة؟\nPYTHON | مستوى: مبتدئ\nreadlines بتحمّل الملف كله في ليستة قبل ما تبدأ. توثيق Python بيقول إن الملف نفسه iterable وبيقرا سطر بسطر من غير ما يشيله كله (docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects).\nالحل: for line in f بدل readlines لما الملف كبير.\nبتقرا الملفات إزاي؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+    "caption": "#242_tricky_job\nبرنامجك بياخد رام كتير مع الملفات الكبيرة؟\nPYTHON\nreadlines بتحمّل الملف كله في ليستة قبل ما تبدأ. توثيق Python بيقول إن الملف نفسه iterable وبيقرا سطر بسطر من غير ما يشيله كله (docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects).\nالحل: for line in f بدل readlines لما الملف كبير.\nبتقرا الملفات إزاي؟\n#Neo #tricky_job #Python #LearnPython #Performance"
   },
   {
     "id": "post243",
@@ -2178,7 +2178,7 @@ const POSTS = [
     "date": "الأربعاء 21 يوليو · 12:00 ظهرًا",
     "video": "videos/post243.mp4",
     "poster": "videos/post243.jpg",
-    "caption": "#243_tricky_job\nبتعمل استعلام لكل حالة؟\nSQL | مستوى: متوسط\nلو عايز عدّاد لكل حالة، الاستعلامات المتكررة بتقرا الجدول كذا مرة. توثيق PostgreSQL بيقول إن FILTER بتحدد أي صفوف تدخل في التجميع (postgresql.org/docs/current/sql-expressions.html#SYNTAX-AGGREGATES).\nالحل: COUNT(*) FILTER (WHERE status = 'paid') في نفس الاستعلام.\nبتستخدم FILTER؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#243_tricky_job\nبتعمل استعلام لكل حالة؟\nSQL\nلو عايز عدّاد لكل حالة، الاستعلامات المتكررة بتقرا الجدول كذا مرة. توثيق PostgreSQL بيقول إن FILTER بتحدد أي صفوف تدخل في التجميع (postgresql.org/docs/current/sql-expressions.html#SYNTAX-AGGREGATES).\nالحل: COUNT(*) FILTER (WHERE status = 'paid') في نفس الاستعلام.\nبتستخدم FILTER؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post244",
@@ -2187,7 +2187,7 @@ const POSTS = [
     "date": "الخميس 22 يوليو · 12:00 ظهرًا",
     "video": "videos/post244.mp4",
     "poster": "videos/post244.jpg",
-    "caption": "#244_tricky_job\nمسحت commit وعايز ترجّع التعديلات؟\nGIT | مستوى: متوسط\nالـ reset بترجّع الـ HEAD لكن الـ mode بيحدد مصير التعديلات. توثيق Git بيقول إن --soft بتسيب التعديلات في الـ staging و--hard بتمسحها من الـ working tree (git-scm.com/docs/git-reset).\nالحل: reset --soft HEAD~1 لتعديل الـ commit، و--hard لما تكون متأكد.\nبتستخدم أنهي mode؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#244_tricky_job\nمسحت commit وعايز ترجّع التعديلات؟\nGIT\nالـ reset بترجّع الـ HEAD لكن الـ mode بيحدد مصير التعديلات. توثيق Git بيقول إن --soft بتسيب التعديلات في الـ staging و--hard بتمسحها من الـ working tree (git-scm.com/docs/git-reset).\nالحل: reset --soft HEAD~1 لتعديل الـ commit، و--hard لما تكون متأكد.\nبتستخدم أنهي mode؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post245",
@@ -2196,7 +2196,7 @@ const POSTS = [
     "date": "الجمعة 23 يوليو · 12:00 ظهرًا",
     "video": "videos/post245.mp4",
     "poster": "videos/post245.jpg",
-    "caption": "#245_tricky_job\nالأرقام في الجدول مش متراصة؟\nCSS | مستوى: مبتدئ\nبعض الخطوط بتدي كل رقم عرض مختلف عشان النص يبان أحسن. MDN بيشرح إن tabular-nums بتخلي كل الأرقام بنفس العرض (developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric).\nالحل: font-variant-numeric: tabular-nums على خلايا الأرقام.\nلاحظت الفرق ده؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#245_tricky_job\nالأرقام في الجدول مش متراصة؟\nCSS\nبعض الخطوط بتدي كل رقم عرض مختلف عشان النص يبان أحسن. MDN بيشرح إن tabular-nums بتخلي كل الأرقام بنفس العرض (developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric).\nالحل: font-variant-numeric: tabular-nums على خلايا الأرقام.\nلاحظت الفرق ده؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post246",
@@ -2205,7 +2205,7 @@ const POSTS = [
     "date": "السبت 24 يوليو · 12:00 ظهرًا",
     "video": "videos/post246.mp4",
     "poster": "videos/post246.jpg",
-    "caption": "#246_tricky_job\nبتضيف listener لكل عنصر في اللستة؟\nJAVASCRIPT | مستوى: متوسط\nلو ضفت listener لكل عنصر، كل عنصر جديد محتاج واحد وكل حذف محتاج تشيله. MDN بيشرح إن الحدث بيطلع للأب فتسمعه مرة واحدة وتعرف العنصر من target (developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events#event_delegation).\nالحل: listener واحد على الأب مع closest أو matches.\nبتستخدم event delegation؟\n#Neo #tricky_job #JavaScript #WebDev #Performance"
+    "caption": "#246_tricky_job\nبتضيف listener لكل عنصر في اللستة؟\nJAVASCRIPT\nلو ضفت listener لكل عنصر، كل عنصر جديد محتاج واحد وكل حذف محتاج تشيله. MDN بيشرح إن الحدث بيطلع للأب فتسمعه مرة واحدة وتعرف العنصر من target (developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events#event_delegation).\nالحل: listener واحد على الأب مع closest أو matches.\nبتستخدم event delegation؟\n#Neo #tricky_job #JavaScript #WebDev #Performance"
   },
   {
     "id": "post247",
@@ -2214,7 +2214,7 @@ const POSTS = [
     "date": "الأحد 25 يوليو · 12:00 ظهرًا",
     "video": "videos/post247.mp4",
     "poster": "videos/post247.jpg",
-    "caption": "#247_tricky_job\nحقل رقمي بياخد قيم غريبة؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nدوال التحويل بتفترض إن النص رقم صحيح، وأي حرف زيادة بيوقفها أو بيعدّي قيمة غلط. توثيق Python بيقول إن int بترمي ValueError لو النص مش رقم صحيح (docs.python.org/3/library/functions.html#int).\nالحل: اتأكد إن النص أرقام بس قبل int()، واعرض رسالة واضحة.\nبتتحقق قبل التحويل؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+    "caption": "#247_tricky_job\nحقل رقمي بياخد قيم غريبة؟\nBASIC PROGRAMMING\nدوال التحويل بتفترض إن النص رقم صحيح، وأي حرف زيادة بيوقفها أو بيعدّي قيمة غلط. توثيق Python بيقول إن int بترمي ValueError لو النص مش رقم صحيح (docs.python.org/3/library/functions.html#int).\nالحل: اتأكد إن النص أرقام بس قبل int()، واعرض رسالة واضحة.\nبتتحقق قبل التحويل؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
   },
   {
     "id": "post248",
@@ -2223,7 +2223,7 @@ const POSTS = [
     "date": "الاثنين 26 يوليو · 12:00 ظهرًا",
     "video": "videos/post248.mp4",
     "poster": "videos/post248.jpg",
-    "caption": "#248_tricky_job\nالمحتوى بيتغير فجأة على الشاشة؟\nFLUTTER | مستوى: متوسط\nلما تبدّل ويدجت بويدجت تاني، Flutter بيشيل القديم ويحط الجديد على طول. توثيق Flutter بيقول إن AnimatedSwitcher بتعمل انتقال لما الابن يتغير (api.flutter.dev/flutter/widgets/AnimatedSwitcher-class.html).\nالحل: AnimatedSwitcher حوالين الابن اللي بيتغير مع duration.\nبتعمل انتقالات إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#248_tricky_job\nالمحتوى بيتغير فجأة على الشاشة؟\nFLUTTER\nلما تبدّل ويدجت بويدجت تاني، Flutter بيشيل القديم ويحط الجديد على طول. توثيق Flutter بيقول إن AnimatedSwitcher بتعمل انتقال لما الابن يتغير (api.flutter.dev/flutter/widgets/AnimatedSwitcher-class.html).\nالحل: AnimatedSwitcher حوالين الابن اللي بيتغير مع duration.\nبتعمل انتقالات إزاي؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   },
   {
     "id": "post249",
@@ -2232,7 +2232,7 @@ const POSTS = [
     "date": "الثلاثاء 27 يوليو · 12:00 ظهرًا",
     "video": "videos/post249.mp4",
     "poster": "videos/post249.jpg",
-    "caption": "#249_tricky_job\nبتجمع نصوص بلوب؟\nPYTHON | مستوى: مبتدئ\nكل += على نص بيعمل نص جديد وينسخ القديم، فاللوب بيبقى بطيء مع القوايم الكبيرة. توثيق Python بيقول إن join بترجّع نص واحد من الليستة بفاصل بينهم (docs.python.org/3/library/stdtypes.html#str.join).\nالحل: ' '.join(words) بدل += في لوب.\nبتستخدم join؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+    "caption": "#249_tricky_job\nبتجمع نصوص بلوب؟\nPYTHON\nكل += على نص بيعمل نص جديد وينسخ القديم، فاللوب بيبقى بطيء مع القوايم الكبيرة. توثيق Python بيقول إن join بترجّع نص واحد من الليستة بفاصل بينهم (docs.python.org/3/library/stdtypes.html#str.join).\nالحل: ' '.join(words) بدل += في لوب.\nبتستخدم join؟\n#Neo #tricky_job #Python #LearnPython #Performance"
   },
   {
     "id": "post250",
@@ -2241,7 +2241,7 @@ const POSTS = [
     "date": "الأربعاء 28 يوليو · 12:00 ظهرًا",
     "video": "videos/post250.mp4",
     "poster": "videos/post250.jpg",
-    "caption": "#250_tricky_job\nالفلتر بـ IN بقى بطيء؟\nSQL | مستوى: متوسط\nالـ IN بتجمّع كل النتائج من الاستعلام الداخلي الأول. توثيق PostgreSQL بيقول إن EXISTS بتوقف أول ما تلاقي صف مطابق (postgresql.org/docs/current/functions-subquery.html#FUNCTIONS-SUBQUERY-EXISTS).\nالحل: EXISTS مع شرط الربط بدل IN على ليستة كبيرة.\nبتستخدم EXISTS؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+    "caption": "#250_tricky_job\nالفلتر بـ IN بقى بطيء؟\nSQL\nالـ IN بتجمّع كل النتائج من الاستعلام الداخلي الأول. توثيق PostgreSQL بيقول إن EXISTS بتوقف أول ما تلاقي صف مطابق (postgresql.org/docs/current/functions-subquery.html#FUNCTIONS-SUBQUERY-EXISTS).\nالحل: EXISTS مع شرط الربط بدل IN على ليستة كبيرة.\nبتستخدم EXISTS؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
   },
   {
     "id": "post251",
@@ -2250,7 +2250,7 @@ const POSTS = [
     "date": "الخميس 29 يوليو · 12:00 ظهرًا",
     "video": "videos/post251.mp4",
     "poster": "videos/post251.jpg",
-    "caption": "#251_tricky_job\nمسحت ملفات مش متتبعة بالغلط؟\nGIT | مستوى: مبتدئ\ngit clean بتمسح الملفات اللي مش متتبعة نهائي ومفيش reflog بيرجّعها. توثيق Git بيقول إن -n بتعرض اللي هيتمسح من غير ما تمسح (git-scm.com/docs/git-clean).\nالحل: git clean -nd الأول، وبعد ما تتأكد -fd.\nبتستخدم git clean؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#251_tricky_job\nمسحت ملفات مش متتبعة بالغلط؟\nGIT\ngit clean بتمسح الملفات اللي مش متتبعة نهائي ومفيش reflog بيرجّعها. توثيق Git بيقول إن -n بتعرض اللي هيتمسح من غير ما تمسح (git-scm.com/docs/git-clean).\nالحل: git clean -nd الأول، وبعد ما تتأكد -fd.\nبتستخدم git clean؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post252",
@@ -2259,7 +2259,7 @@ const POSTS = [
     "date": "الجمعة 30 يوليو · 12:00 ظهرًا",
     "video": "videos/post252.mp4",
     "poster": "videos/post252.jpg",
-    "caption": "#252_tricky_job\nعايز النص يقف عند سطرين؟\nCSS | مستوى: متوسط\ntext-overflow بتحتاج سطر واحد وnowrap، فمش بتنفع لكارت بعنوان سطرين. MDN بيشرح إن -webkit-line-clamp مع display: -webkit-box بتقص بعد عدد أسطر (developer.mozilla.org/en-US/docs/Web/CSS/-webkit-line-clamp).\nالحل: display: -webkit-box مع -webkit-line-clamp وoverflow: hidden.\nبتقص النصوص إزاي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#252_tricky_job\nعايز النص يقف عند سطرين؟\nCSS\ntext-overflow بتحتاج سطر واحد وnowrap، فمش بتنفع لكارت بعنوان سطرين. MDN بيشرح إن -webkit-line-clamp مع display: -webkit-box بتقص بعد عدد أسطر (developer.mozilla.org/en-US/docs/Web/CSS/-webkit-line-clamp).\nالحل: display: -webkit-box مع -webkit-line-clamp وoverflow: hidden.\nبتقص النصوص إزاي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post253",
@@ -2268,7 +2268,7 @@ const POSTS = [
     "date": "السبت 31 يوليو · 12:00 ظهرًا",
     "video": "videos/post253.mp4",
     "poster": "videos/post253.jpg",
-    "caption": "#253_tricky_job\nخانة الأرقام بتاخد حروف؟\nFLUTTER | مستوى: مبتدئ\nالـ keyboardType بيغيّر شكل الكيبورد بس، والكيبورد الخارجي أو اللصق بيعدّي أي حاجة. توثيق Flutter بيقول إن inputFormatters بتتحكم في النص المسموح قبل ما يظهر (api.flutter.dev/flutter/services/TextInputFormatter-class.html).\nالحل: keyboardType مع inputFormatters: [FilteringTextInputFormatter.digitsOnly].\nبتستخدم inputFormatters؟\n#Neo #tricky_job #Flutter #Dart #MobileDev"
+    "caption": "#253_tricky_job\nخانة الأرقام بتاخد حروف؟\nFLUTTER\nالـ keyboardType بيغيّر شكل الكيبورد بس، والكيبورد الخارجي أو اللصق بيعدّي أي حاجة. توثيق Flutter بيقول إن inputFormatters بتتحكم في النص المسموح قبل ما يظهر (api.flutter.dev/flutter/services/TextInputFormatter-class.html).\nالحل: keyboardType مع inputFormatters: [FilteringTextInputFormatter.digitsOnly].\nبتستخدم inputFormatters؟\n#Neo #tricky_job #Flutter #Dart #MobileDev"
   },
   {
     "id": "post254",
@@ -2277,7 +2277,7 @@ const POSTS = [
     "date": "الأحد 1 أغسطس · 12:00 ظهرًا",
     "video": "videos/post254.mp4",
     "poster": "videos/post254.jpg",
-    "caption": "#254_tricky_job\nبتكتب if/else طويل لتحويل قيمة؟\nDART | مستوى: متوسط\nسلسلة if على نفس المتغير بتطول والحالة الافتراضية سهل تتنسى. توثيق Dart بيقول إن switch expression بترجّع قيمة وبتستخدم _ كحالة افتراضية (dart.dev/language/branches#switch-expressions).\nالحل: switch expression مع _ للحالة الافتراضية.\nبتستخدم switch expressions؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+    "caption": "#254_tricky_job\nبتكتب if/else طويل لتحويل قيمة؟\nDART\nسلسلة if على نفس المتغير بتطول والحالة الافتراضية سهل تتنسى. توثيق Dart بيقول إن switch expression بترجّع قيمة وبتستخدم _ كحالة افتراضية (dart.dev/language/branches#switch-expressions).\nالحل: switch expression مع _ للحالة الافتراضية.\nبتستخدم switch expressions؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
   },
   {
     "id": "post255",
@@ -2286,7 +2286,7 @@ const POSTS = [
     "date": "الاثنين 2 أغسطس · 12:00 ظهرًا",
     "video": "videos/post255.mp4",
     "poster": "videos/post255.jpg",
-    "caption": "#255_tricky_job\nالسكرول بينط بدل ما ينزل بنعومة؟\nFLUTTER | مستوى: متوسط\njumpTo بتغيّر الموضع في فريم واحد من غير أي حركة. توثيق Flutter بيقول إن animateTo بتحرّك الموضع بحركة على مدة ومنحنى (api.flutter.dev/flutter/widgets/ScrollController/animateTo.html).\nالحل: animateTo مع duration وcurve بدل jumpTo.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#255_tricky_job\nالسكرول بينط بدل ما ينزل بنعومة؟\nFLUTTER\njumpTo بتغيّر الموضع في فريم واحد من غير أي حركة. توثيق Flutter بيقول إن animateTo بتحرّك الموضع بحركة على مدة ومنحنى (api.flutter.dev/flutter/widgets/ScrollController/animateTo.html).\nالحل: animateTo مع duration وcurve بدل jumpTo.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   },
   {
     "id": "post256",
@@ -2295,7 +2295,7 @@ const POSTS = [
     "date": "الثلاثاء 3 أغسطس · 12:00 ظهرًا",
     "video": "videos/post256.mp4",
     "poster": "videos/post256.jpg",
-    "caption": "#256_tricky_job\nبتعمل if key in dict كل مرة؟\nPYTHON | مستوى: مبتدئ\nتوثيق Python بيقول إن defaultdict بينادي الدالة الممررة لما المفتاح مش موجود بدل ما يرمي KeyError (docs.python.org/3/library/collections.html#collections.defaultdict).\nالحل: defaultdict(list) بدل الفحص اليدوي قبل كل استخدام.\nبتستخدم defaultdict؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+    "caption": "#256_tricky_job\nبتعمل if key in dict كل مرة؟\nPYTHON\nتوثيق Python بيقول إن defaultdict بينادي الدالة الممررة لما المفتاح مش موجود بدل ما يرمي KeyError (docs.python.org/3/library/collections.html#collections.defaultdict).\nالحل: defaultdict(list) بدل الفحص اليدوي قبل كل استخدام.\nبتستخدم defaultdict؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
   },
   {
     "id": "post257",
@@ -2304,7 +2304,7 @@ const POSTS = [
     "date": "الأربعاء 4 أغسطس · 12:00 ظهرًا",
     "video": "videos/post257.mp4",
     "poster": "videos/post257.jpg",
-    "caption": "#257_tricky_job\nعايز أحدث صف لكل مستخدم؟\nSQL | مستوى: متوسط\nتوثيق PostgreSQL بيقول إن DISTINCT ON بترجّع أول صف لكل مجموعة حسب ترتيب ORDER BY (postgresql.org/docs/current/sql-select.html#SQL-DISTINCT).\nالحل: DISTINCT ON (user_id) مع ORDER BY user_id, created_at DESC.\nبتستخدم DISTINCT ON؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#257_tricky_job\nعايز أحدث صف لكل مستخدم؟\nSQL\nتوثيق PostgreSQL بيقول إن DISTINCT ON بترجّع أول صف لكل مجموعة حسب ترتيب ORDER BY (postgresql.org/docs/current/sql-select.html#SQL-DISTINCT).\nالحل: DISTINCT ON (user_id) مع ORDER BY user_id, created_at DESC.\nبتستخدم DISTINCT ON؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post258",
@@ -2313,7 +2313,7 @@ const POSTS = [
     "date": "الخميس 5 أغسطس · 12:00 ظهرًا",
     "video": "videos/post258.mp4",
     "poster": "videos/post258.jpg",
-    "caption": "#258_tricky_job\nبتعمل clone تاني عشان تشتغل على برانش؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن worktree بتربط شجرة عمل إضافية بنفس المستودع (git-scm.com/docs/git-worktree).\nالحل: git worktree add ../fix fix-branch بدل clone تاني.\nهتجرب worktree؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#258_tricky_job\nبتعمل clone تاني عشان تشتغل على برانش؟\nGIT\nتوثيق Git بيقول إن worktree بتربط شجرة عمل إضافية بنفس المستودع (git-scm.com/docs/git-worktree).\nالحل: git worktree add ../fix fix-branch بدل clone تاني.\nهتجرب worktree؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post259",
@@ -2322,7 +2322,7 @@ const POSTS = [
     "date": "الجمعة 6 أغسطس · 12:00 ظهرًا",
     "video": "videos/post259.mp4",
     "poster": "videos/post259.jpg",
-    "caption": "#259_tricky_job\nالخط صغير على الموبايل وكبير على الديسكتوب؟\nCSS | مستوى: مبتدئ\nMDN بيشرح إن clamp() بتاخد حد أدنى وقيمة مرنة وحد أقصى وترجّع القيمة المرنة بينهم (developer.mozilla.org/en-US/docs/Web/CSS/clamp).\nالحل: font-size: clamp(1.5rem, 4vw, 3rem) بدل مقاس ثابت.\nبتستخدم clamp؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#259_tricky_job\nالخط صغير على الموبايل وكبير على الديسكتوب؟\nCSS\nMDN بيشرح إن clamp() بتاخد حد أدنى وقيمة مرنة وحد أقصى وترجّع القيمة المرنة بينهم (developer.mozilla.org/en-US/docs/Web/CSS/clamp).\nالحل: font-size: clamp(1.5rem, 4vw, 3rem) بدل مقاس ثابت.\nبتستخدم clamp؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post260",
@@ -2331,7 +2331,7 @@ const POSTS = [
     "date": "السبت 7 أغسطس · 12:00 ظهرًا",
     "video": "videos/post260.mp4",
     "poster": "videos/post260.jpg",
-    "caption": "#260_tricky_job\nبتجمّع مجموع بمتغير بره اللوب؟\nJAVASCRIPT | مستوى: مبتدئ\nMDN بيشرح إن reduce بتنادي دالة على كل عنصر ومعاها القيمة المتراكمة وترجّع قيمة واحدة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce).\nالحل: reduce مع قيمة ابتدائية 0 بدل متغير خارجي.\nبتستخدم reduce؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+    "caption": "#260_tricky_job\nبتجمّع مجموع بمتغير بره اللوب؟\nJAVASCRIPT\nMDN بيشرح إن reduce بتنادي دالة على كل عنصر ومعاها القيمة المتراكمة وترجّع قيمة واحدة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce).\nالحل: reduce مع قيمة ابتدائية 0 بدل متغير خارجي.\nبتستخدم reduce؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
   },
   {
     "id": "post261",
@@ -2340,7 +2340,7 @@ const POSTS = [
     "date": "الأحد 8 أغسطس · 12:00 ظهرًا",
     "video": "videos/post261.mp4",
     "poster": "videos/post261.jpg",
-    "caption": "#261_tricky_job\nالحالة بتضيع لما تتنقل بين التابات؟\nFLUTTER | مستوى: متوسط\nتوثيق Flutter بيقول إن AutomaticKeepAliveClientMixin بتخلي العنصر يفضل حي جوه الـ lazy list (api.flutter.dev/flutter/widgets/AutomaticKeepAliveClientMixin-mixin.html).\nالحل: امزج الـ mixin في الـ State وخلي wantKeepAlive ترجّع true.\nبتستخدم التابات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#261_tricky_job\nالحالة بتضيع لما تتنقل بين التابات؟\nFLUTTER\nتوثيق Flutter بيقول إن AutomaticKeepAliveClientMixin بتخلي العنصر يفضل حي جوه الـ lazy list (api.flutter.dev/flutter/widgets/AutomaticKeepAliveClientMixin-mixin.html).\nالحل: امزج الـ mixin في الـ State وخلي wantKeepAlive ترجّع true.\nبتستخدم التابات؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post262",
@@ -2349,7 +2349,7 @@ const POSTS = [
     "date": "الاثنين 9 أغسطس · 12:00 ظهرًا",
     "video": "videos/post262.mp4",
     "poster": "videos/post262.jpg",
-    "caption": "#262_tricky_job\nبتكتب دالة لكل عدد وسائط؟\nPYTHON | مستوى: متوسط\nتوثيق Python بيقول إن *args بتلمّ الوسائط الموضعية الزيادة في tuple و**kwargs بتلمّ المسمّاة في dict (docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists).\nالحل: *args و**kwargs في التوقيع بدل باراميتر لكل حالة.\nبتستخدمهم؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#262_tricky_job\nبتكتب دالة لكل عدد وسائط؟\nPYTHON\nتوثيق Python بيقول إن *args بتلمّ الوسائط الموضعية الزيادة في tuple و**kwargs بتلمّ المسمّاة في dict (docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists).\nالحل: *args و**kwargs في التوقيع بدل باراميتر لكل حالة.\nبتستخدمهم؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post263",
@@ -2358,7 +2358,7 @@ const POSTS = [
     "date": "الثلاثاء 10 أغسطس · 12:00 ظهرًا",
     "video": "videos/post263.mp4",
     "poster": "videos/post263.jpg",
-    "caption": "#263_tricky_job\nالدالة بتستدعي نفسها ومش بتوقف؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nالنداء من غير شرط توقف بيفضل ينزل لحد ما الذاكرة تخلص. توثيق Python بيقول إن RecursionError بترفع لما الحد الأقصى لعمق النداءات يتعدى (docs.python.org/3/library/exceptions.html#RecursionError).\nالحل: حالة توقف قبل النداء المتكرر.\nبتكتب recursion كتير؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+    "caption": "#263_tricky_job\nالدالة بتستدعي نفسها ومش بتوقف؟\nBASIC PROGRAMMING\nالنداء من غير شرط توقف بيفضل ينزل لحد ما الذاكرة تخلص. توثيق Python بيقول إن RecursionError بترفع لما الحد الأقصى لعمق النداءات يتعدى (docs.python.org/3/library/exceptions.html#RecursionError).\nالحل: حالة توقف قبل النداء المتكرر.\nبتكتب recursion كتير؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
   },
   {
     "id": "post264",
@@ -2367,7 +2367,7 @@ const POSTS = [
     "date": "الأربعاء 11 أغسطس · 12:00 ظهرًا",
     "video": "videos/post264.mp4",
     "poster": "videos/post264.jpg",
-    "caption": "#264_tricky_job\nبتحسب الليستة كذا مرة؟\nDART | مستوى: متوسط\nتوثيق Dart بيقول إن map وwhere بترجّع Iterable بيتحسب عند الطلب، وtoList بتنفّذه مرة واحدة (api.dart.dev/stable/dart-core/Iterable/map.html).\nالحل: toList() بعد map أو where لو هتستخدم النتيجة أكتر من مرة.\nلاحظت الفرق ده؟\n#Neo #tricky_job #Dart #Flutter #Performance"
+    "caption": "#264_tricky_job\nبتحسب الليستة كذا مرة؟\nDART\nتوثيق Dart بيقول إن map وwhere بترجّع Iterable بيتحسب عند الطلب، وtoList بتنفّذه مرة واحدة (api.dart.dev/stable/dart-core/Iterable/map.html).\nالحل: toList() بعد map أو where لو هتستخدم النتيجة أكتر من مرة.\nلاحظت الفرق ده؟\n#Neo #tricky_job #Dart #Flutter #Performance"
   },
   {
     "id": "post265",
@@ -2376,7 +2376,7 @@ const POSTS = [
     "date": "الخميس 12 أغسطس · 12:00 ظهرًا",
     "video": "videos/post265.mp4",
     "poster": "videos/post265.jpg",
-    "caption": "#265_tricky_job\nعايز تجمع أسماء في سطر واحد؟\nSQL | مستوى: مبتدئ\nتوثيق PostgreSQL بيقول إن string_agg بتجمع القيم النصية في المجموعة بفاصل بينهم (postgresql.org/docs/current/functions-aggregate.html).\nالحل: string_agg(name, ', ') مع GROUP BY dept.\nبتستخدمها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#265_tricky_job\nعايز تجمع أسماء في سطر واحد؟\nSQL\nتوثيق PostgreSQL بيقول إن string_agg بتجمع القيم النصية في المجموعة بفاصل بينهم (postgresql.org/docs/current/functions-aggregate.html).\nالحل: string_agg(name, ', ') مع GROUP BY dept.\nبتستخدمها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post266",
@@ -2385,7 +2385,7 @@ const POSTS = [
     "date": "الجمعة 13 أغسطس · 12:00 ظهرًا",
     "video": "videos/post266.mp4",
     "poster": "videos/post266.jpg",
-    "caption": "#266_tricky_job\nالفورم مش بيبان إنه شغال؟\nCSS | مستوى: متوسط\nMDN بيشرح إن :focus-within بتطابق العنصر لو هو أو أي عنصر جواه واخد focus (developer.mozilla.org/en-US/docs/Web/CSS/:focus-within).\nالحل: :focus-within على الأب بدل تتبع الـ focus بالجافاسكربت.\nبتستخدم :focus-within؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#266_tricky_job\nالفورم مش بيبان إنه شغال؟\nCSS\nMDN بيشرح إن :focus-within بتطابق العنصر لو هو أو أي عنصر جواه واخد focus (developer.mozilla.org/en-US/docs/Web/CSS/:focus-within).\nالحل: :focus-within على الأب بدل تتبع الـ focus بالجافاسكربت.\nبتستخدم :focus-within؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post267",
@@ -2394,7 +2394,7 @@ const POSTS = [
     "date": "السبت 14 أغسطس · 12:00 ظهرًا",
     "video": "videos/post267.mp4",
     "poster": "videos/post267.jpg",
-    "caption": "#267_tricky_job\nنسيت تعديل في commit قديم؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن --fixup بيعمل commit عنوانه fixup! للـ commit المطلوب، و--autosquash بيرتّبه في المكان الصح (git-scm.com/docs/git-commit).\nالحل: git commit --fixup=<sha> ثم rebase -i --autosquash.\nبتنضف الـ commits؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#267_tricky_job\nنسيت تعديل في commit قديم؟\nGIT\nتوثيق Git بيقول إن --fixup بيعمل commit عنوانه fixup! للـ commit المطلوب، و--autosquash بيرتّبه في المكان الصح (git-scm.com/docs/git-commit).\nالحل: git commit --fixup=<sha> ثم rebase -i --autosquash.\nبتنضف الـ commits؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post268",
@@ -2403,7 +2403,7 @@ const POSTS = [
     "date": "الأحد 15 أغسطس · 12:00 ظهرًا",
     "video": "videos/post268.mp4",
     "poster": "videos/post268.jpg",
-    "caption": "#268_tricky_job\nالتاب بينط لحقل غلط؟\nFLUTTER | مستوى: مبتدئ\nتوثيق Flutter بيقول إن textInputAction بتحدد زر الإجراء في الكيبورد، وnext بتنقل للحقل اللي بعده (api.flutter.dev/flutter/services/TextInputAction.html).\nالحل: textInputAction: TextInputAction.next مع FocusScope.of(context).nextFocus().\nبتحدد زر الكيبورد؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
+    "caption": "#268_tricky_job\nالتاب بينط لحقل غلط؟\nFLUTTER\nتوثيق Flutter بيقول إن textInputAction بتحدد زر الإجراء في الكيبورد، وnext بتنقل للحقل اللي بعده (api.flutter.dev/flutter/services/TextInputAction.html).\nالحل: textInputAction: TextInputAction.next مع FocusScope.of(context).nextFocus().\nبتحدد زر الكيبورد؟\n#Neo #tricky_job #Flutter #MobileDev #UI"
   },
   {
     "id": "post269",
@@ -2412,7 +2412,7 @@ const POSTS = [
     "date": "الاثنين 16 أغسطس · 12:00 ظهرًا",
     "video": "videos/post269.mp4",
     "poster": "videos/post269.jpg",
-    "caption": "#269_tricky_job\nالفورم بيتبعت وهو فاضي؟\nFLUTTER | مستوى: متوسط\nتوثيق Flutter بيقول إن validate بتشغّل كل validators في الـ Form وترجّع true لو كلهم عدّوا (api.flutter.dev/flutter/widgets/FormState/validate.html).\nالحل: GlobalKey<FormState> على الـ Form وvalidate قبل الإرسال.\nبتتحقق من الفورم إزاي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
+    "caption": "#269_tricky_job\nالفورم بيتبعت وهو فاضي؟\nFLUTTER\nتوثيق Flutter بيقول إن validate بتشغّل كل validators في الـ Form وترجّع true لو كلهم عدّوا (api.flutter.dev/flutter/widgets/FormState/validate.html).\nالحل: GlobalKey<FormState> على الـ Form وvalidate قبل الإرسال.\nبتتحقق من الفورم إزاي؟\n#Neo #tricky_job #Flutter #Dart #FlutterDev"
   },
   {
     "id": "post270",
@@ -2421,7 +2421,7 @@ const POSTS = [
     "date": "الثلاثاء 17 أغسطس · 12:00 ظهرًا",
     "video": "videos/post270.mp4",
     "poster": "videos/post270.jpg",
-    "caption": "#270_tricky_job\nالملف بيتنفذ لما حد يستورده؟\nPYTHON | مستوى: مبتدئ\nتوثيق Python بيقول إن __name__ بيبقى '__main__' بس لما الملف يتشغّل مباشرة، واسم الموديول لما يتستورد (docs.python.org/3/library/__main__.html).\nالحل: حط التنفيذ تحت if __name__ == '__main__'.\nبتستخدم الحارس ده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
+    "caption": "#270_tricky_job\nالملف بيتنفذ لما حد يستورده؟\nPYTHON\nتوثيق Python بيقول إن __name__ بيبقى '__main__' بس لما الملف يتشغّل مباشرة، واسم الموديول لما يتستورد (docs.python.org/3/library/__main__.html).\nالحل: حط التنفيذ تحت if __name__ == '__main__'.\nبتستخدم الحارس ده؟\n#Neo #tricky_job #Python #LearnPython #CodingTips"
   },
   {
     "id": "post271",
@@ -2430,7 +2430,7 @@ const POSTS = [
     "date": "الأربعاء 18 أغسطس · 12:00 ظهرًا",
     "video": "videos/post271.mp4",
     "poster": "videos/post271.jpg",
-    "caption": "#271_tricky_job\nبتقرا حقل جوه عمود JSON؟\nSQL | مستوى: متوسط\nتوثيق PostgreSQL بيقول إن -> بترجّع json و->> بترجّع النص، فالفلتر والمقارنة بتحتاج ->> (postgresql.org/docs/current/functions-json.html).\nالحل: data->>'key' في SELECT وWHERE بدل تحليل الـ JSON في التطبيق.\nبتستخدم jsonb؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#271_tricky_job\nبتقرا حقل جوه عمود JSON؟\nSQL\nتوثيق PostgreSQL بيقول إن -> بترجّع json و->> بترجّع النص، فالفلتر والمقارنة بتحتاج ->> (postgresql.org/docs/current/functions-json.html).\nالحل: data->>'key' في SELECT وWHERE بدل تحليل الـ JSON في التطبيق.\nبتستخدم jsonb؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post272",
@@ -2439,7 +2439,7 @@ const POSTS = [
     "date": "الخميس 19 أغسطس · 12:00 ظهرًا",
     "video": "videos/post272.mp4",
     "poster": "videos/post272.jpg",
-    "caption": "#272_tricky_job\nبتدوّر على إضافة سطر معين؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن -S بتعرض الـ commits اللي غيّرت عدد مرات ظهور النص ده (git-scm.com/docs/git-log).\nالحل: git log -S 'retryLimit' --oneline بدل مراجعة السجل كله.\nجربت الـ pickaxe؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#272_tricky_job\nبتدوّر على إضافة سطر معين؟\nGIT\nتوثيق Git بيقول إن -S بتعرض الـ commits اللي غيّرت عدد مرات ظهور النص ده (git-scm.com/docs/git-log).\nالحل: git log -S 'retryLimit' --oneline بدل مراجعة السجل كله.\nجربت الـ pickaxe؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post273",
@@ -2448,7 +2448,7 @@ const POSTS = [
     "date": "الجمعة 20 أغسطس · 12:00 ظهرًا",
     "video": "videos/post273.mp4",
     "poster": "videos/post273.jpg",
-    "caption": "#273_tricky_job\nالكروت مش بتتمدد مع الشاشة؟\nCSS | مستوى: متوسط\nMDN بيشرح إن repeat مع auto-fit وminmax بتعمل أعمدة بعدد يتحدد من المساحة المتاحة (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns).\nالحل: grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)).\nبتستخدم auto-fit؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+    "caption": "#273_tricky_job\nالكروت مش بتتمدد مع الشاشة؟\nCSS\nMDN بيشرح إن repeat مع auto-fit وminmax بتعمل أعمدة بعدد يتحدد من المساحة المتاحة (developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns).\nالحل: grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)).\nبتستخدم auto-fit؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   },
   {
     "id": "post274",
@@ -2457,7 +2457,7 @@ const POSTS = [
     "date": "السبت 21 أغسطس · 12:00 ظهرًا",
     "video": "videos/post274.mp4",
     "poster": "videos/post274.jpg",
-    "caption": "#274_tricky_job\nisNaN بتقول رقم وهو مش رقم؟\nJAVASCRIPT | مستوى: مبتدئ\nMDN بيشرح إن isNaN بتحوّل القيمة لرقم الأول، وNumber.isNaN بتسأل لو القيمة نفسها NaN من غير تحويل (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN).\nالحل: Number.isNaN بدل isNaN، وNumber.isFinite للتحقق من رقم صالح.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+    "caption": "#274_tricky_job\nisNaN بتقول رقم وهو مش رقم؟\nJAVASCRIPT\nMDN بيشرح إن isNaN بتحوّل القيمة لرقم الأول، وNumber.isNaN بتسأل لو القيمة نفسها NaN من غير تحويل (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN).\nالحل: Number.isNaN بدل isNaN، وNumber.isFinite للتحقق من رقم صالح.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
   },
   {
     "id": "post275",
@@ -2466,7 +2466,7 @@ const POSTS = [
     "date": "الأحد 22 أغسطس · 12:00 ظهرًا",
     "video": "videos/post275.mp4",
     "poster": "videos/post275.jpg",
-    "caption": "#275_tricky_job\nعايز عنصر فوق التاني؟\nFLUTTER | مستوى: مبتدئ\nتوثيق Flutter بيقول إن Stack بترصّ الأبناء فوق بعض، وPositioned بتحدد مكان الابن من حواف الـ Stack (api.flutter.dev/flutter/widgets/Stack-class.html).\nالحل: Stack مع Positioned للعنصر اللي فوق.\nبتستخدم Stack إمتى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#275_tricky_job\nعايز عنصر فوق التاني؟\nFLUTTER\nتوثيق Flutter بيقول إن Stack بترصّ الأبناء فوق بعض، وPositioned بتحدد مكان الابن من حواف الـ Stack (api.flutter.dev/flutter/widgets/Stack-class.html).\nالحل: Stack مع Positioned للعنصر اللي فوق.\nبتستخدم Stack إمتى؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   },
   {
     "id": "post276",
@@ -2475,7 +2475,7 @@ const POSTS = [
     "date": "الاثنين 23 أغسطس · 12:00 ظهرًا",
     "video": "videos/post276.mp4",
     "poster": "videos/post276.jpg",
-    "caption": "#276_tricky_job\nبتحسب نفس الدالة كل مرة؟\nPYTHON | مستوى: متوسط\nتوثيق Python بيقول إن lru_cache بتحفظ نتائج الدالة وترجّعها من الكاش لنفس الوسائط (docs.python.org/3/library/functools.html#functools.lru_cache).\nالحل: @lru_cache على الدالة البطيئة المتكررة، مع maxsize مناسب.\nبتستخدم الكاش؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+    "caption": "#276_tricky_job\nبتحسب نفس الدالة كل مرة؟\nPYTHON\nتوثيق Python بيقول إن lru_cache بتحفظ نتائج الدالة وترجّعها من الكاش لنفس الوسائط (docs.python.org/3/library/functools.html#functools.lru_cache).\nالحل: @lru_cache على الدالة البطيئة المتكررة، مع maxsize مناسب.\nبتستخدم الكاش؟\n#Neo #tricky_job #Python #LearnPython #Performance"
   },
   {
     "id": "post277",
@@ -2484,7 +2484,7 @@ const POSTS = [
     "date": "الثلاثاء 24 أغسطس · 12:00 ظهرًا",
     "video": "videos/post277.mp4",
     "poster": "videos/post277.jpg",
-    "caption": "#277_tricky_job\nالشرط بينفي نفسه؟\nBASIC PROGRAMMING | مستوى: مبتدئ\nتوثيق Python بيقول إن not بترجّع النقيض، وnot (a and b) بيساوي (not a) or (not b) حسب قوانين De Morgan (docs.python.org/3/reference/expressions.html#boolean-operations).\nالحل: افرد النفي على كل جزء واقلبه: not a or not b.\nبتقع في دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
+    "caption": "#277_tricky_job\nالشرط بينفي نفسه؟\nBASIC PROGRAMMING\nتوثيق Python بيقول إن not بترجّع النقيض، وnot (a and b) بيساوي (not a) or (not b) حسب قوانين De Morgan (docs.python.org/3/reference/expressions.html#boolean-operations).\nالحل: افرد النفي على كل جزء واقلبه: not a or not b.\nبتقع في دي؟\n#Neo #tricky_job #Programming #Basics #CodingTips"
   },
   {
     "id": "post278",
@@ -2493,7 +2493,7 @@ const POSTS = [
     "date": "الأربعاء 25 أغسطس · 12:00 ظهرًا",
     "video": "videos/post278.mp4",
     "poster": "videos/post278.jpg",
-    "caption": "#278_tricky_job\nبترجّع أكتر من قيمة من دالة؟\nDART | مستوى: متوسط\nتوثيق Dart بيقول إن الـ record بيجمع قيم بأنواعها وترجعها الدالة كقيمة واحدة (dart.dev/language/records).\nالحل: (int, String) كـ return type وdestructure النتيجة.\nجربت records؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
+    "caption": "#278_tricky_job\nبترجّع أكتر من قيمة من دالة؟\nDART\nتوثيق Dart بيقول إن الـ record بيجمع قيم بأنواعها وترجعها الدالة كقيمة واحدة (dart.dev/language/records).\nالحل: (int, String) كـ return type وdestructure النتيجة.\nجربت records؟\n#Neo #tricky_job #Dart #Flutter #CleanCode"
   },
   {
     "id": "post279",
@@ -2502,7 +2502,7 @@ const POSTS = [
     "date": "الخميس 26 أغسطس · 12:00 ظهرًا",
     "video": "videos/post279.mp4",
     "poster": "videos/post279.jpg",
-    "caption": "#279_tricky_job\nبتحسب الفرق بين تاريخين بإيدك؟\nSQL | مستوى: متوسط\nتوثيق PostgreSQL بيقول إن age بترجّع interval بالسنين والشهور والأيام بين تاريخين، وinterval بتضيف مدة لتاريخ (postgresql.org/docs/current/functions-datetime.html).\nالحل: age(now(), created_at) للفرق، وnow() - interval '7 days' للحد.\nبتستخدم interval؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+    "caption": "#279_tricky_job\nبتحسب الفرق بين تاريخين بإيدك؟\nSQL\nتوثيق PostgreSQL بيقول إن age بترجّع interval بالسنين والشهور والأيام بين تاريخين، وinterval بتضيف مدة لتاريخ (postgresql.org/docs/current/functions-datetime.html).\nالحل: age(now(), created_at) للفرق، وnow() - interval '7 days' للحد.\nبتستخدم interval؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
   },
   {
     "id": "post280",
@@ -2511,7 +2511,7 @@ const POSTS = [
     "date": "الجمعة 27 أغسطس · 12:00 ظهرًا",
     "video": "videos/post280.mp4",
     "poster": "videos/post280.jpg",
-    "caption": "#280_tricky_job\nالأنيميشن بيلخبط ناس؟\nCSS | مستوى: متوسط\nMDN بيشرح إن @media (prefers-reduced-motion: reduce) بتشتغل لما المستخدم يطلب تقليل الحركة في نظامه (developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion).\nالحل: بلوك @media (prefers-reduced-motion: reduce) بيوقف الانتقالات.\nبتحترم الإعداد ده؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
+    "caption": "#280_tricky_job\nالأنيميشن بيلخبط ناس؟\nCSS\nMDN بيشرح إن @media (prefers-reduced-motion: reduce) بتشتغل لما المستخدم يطلب تقليل الحركة في نظامه (developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion).\nالحل: بلوك @media (prefers-reduced-motion: reduce) بيوقف الانتقالات.\nبتحترم الإعداد ده؟\n#Neo #tricky_job #CSS #WebDev #Accessibility"
   },
   {
     "id": "post281",
@@ -2520,7 +2520,7 @@ const POSTS = [
     "date": "السبت 28 أغسطس · 12:00 ظهرًا",
     "video": "videos/post281.mp4",
     "poster": "videos/post281.jpg",
-    "caption": "#281_tricky_job\nكل الملفات اتغيرت بعد clone؟\nGIT | مستوى: متوسط\nتوثيق Git بيقول إن .gitattributes بتحدد معالجة نهايات السطور لكل نوع ملف في المستودع (git-scm.com/docs/gitattributes).\nالحل: سطر eol=lf في .gitattributes لكل الملفات النصية.\nعندك .gitattributes؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+    "caption": "#281_tricky_job\nكل الملفات اتغيرت بعد clone؟\nGIT\nتوثيق Git بيقول إن .gitattributes بتحدد معالجة نهايات السطور لكل نوع ملف في المستودع (git-scm.com/docs/gitattributes).\nالحل: سطر eol=lf في .gitattributes لكل الملفات النصية.\nعندك .gitattributes؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
   },
   {
     "id": "post282",
@@ -2529,6 +2529,6 @@ const POSTS = [
     "date": "الأحد 29 أغسطس · 12:00 ظهرًا",
     "video": "videos/post282.mp4",
     "poster": "videos/post282.jpg",
-    "caption": "#282_tricky_job\nعايز فاصل بين عناصر الليستة؟\nFLUTTER | مستوى: مبتدئ\nتوثيق Flutter بيقول إن ListView.separated بتبني فاصل بين كل عنصرين من غير ما تضيفه جوه العنصر (api.flutter.dev/flutter/widgets/ListView/ListView.separated.html).\nالحل: ListView.separated مع separatorBuilder بدل الفاصل جوه العنصر.\nبتستخدم separated؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
+    "caption": "#282_tricky_job\nعايز فاصل بين عناصر الليستة؟\nFLUTTER\nتوثيق Flutter بيقول إن ListView.separated بتبني فاصل بين كل عنصرين من غير ما تضيفه جوه العنصر (api.flutter.dev/flutter/widgets/ListView/ListView.separated.html).\nالحل: ListView.separated مع separatorBuilder بدل الفاصل جوه العنصر.\nبتستخدم separated؟\n#Neo #tricky_job #Flutter #UI #FlutterDev"
   }
 ];
