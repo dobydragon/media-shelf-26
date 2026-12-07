@@ -3647,6 +3647,132 @@ const POSTS = [
     "poster": "videos/post406.jpg",
     "caption": "#406_tricky_job\nكل case بينفّذ اللي بعده؟\nJAVASCRIPT\nMDN بيشرح إن switch بتنفّذ من الـ case المطابق وتكمّل على اللي بعده لحد أول break أو نهاية الـ switch (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch).\nالحل: break بعد كل فرع، أو return.\nحصلت معاك؟\n#Neo #tricky_job #JavaScript #CleanCode #DevTips"
   },
+    {
+    "id": "post407",
+    "tag": "#407_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 1 يناير · 12:00 ظهرًا",
+    "video": "videos/post407.mp4",
+    "poster": "videos/post407.jpg",
+    "caption": "#407_tricky_job\nالكيبورد بيفضل مفتوح بعد الإرسال؟\nFLUTTER\nتوثيق Flutter بيقول إن FocusScope.of(context).unfocus() بتشيل الفوكس من العنصر الحالي فالكيبورد بيقفل (api.flutter.dev/flutter/widgets/FocusScope-class.html).\nالحل: unfocus بعد ما تبعت الفورم.\nبتقفل الكيبورد؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+    {
+    "id": "post408",
+    "tag": "#408_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 2 يناير · 12:00 ظهرًا",
+    "video": "videos/post408.mp4",
+    "poster": "videos/post408.jpg",
+    "caption": "#408_tricky_job\nالليستة الافتراضية بتتشارك بين النسخ؟\nPYTHON\nتوثيق Python بيقول إن default_factory بيتنادى لكل كائن جديد، وده الفرق بينه وبين قيمة افتراضية واحدة بتتشارك (docs.python.org/3/library/dataclasses.html#dataclasses.field).\nالحل: field(default_factory=list) بدل قيمة افتراضية مباشرة.\nوقعت في دي؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+    {
+    "id": "post409",
+    "tag": "#409_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 3 يناير · 12:00 ظهرًا",
+    "video": "videos/post409.mp4",
+    "poster": "videos/post409.jpg",
+    "caption": "#409_tricky_job\nالفهرس بيقفل الجدول؟\nSQL\nتوثيق PostgreSQL بيقول إن CREATE INDEX CONCURRENTLY بتبني الفهرس من غير ما تمنع الكتابة على الجدول، بس بتبقى أبطأ (postgresql.org/docs/current/sql-createindex.html).\nالحل: CONCURRENTLY على الجداول اللي بيتكتب فيها.\nبتستخدم CONCURRENTLY؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+    {
+    "id": "post410",
+    "tag": "#410_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 4 يناير · 12:00 ظهرًا",
+    "video": "videos/post410.mp4",
+    "poster": "videos/post410.jpg",
+    "caption": "#410_tricky_job\nبتضيف الملف كله وانت عايز جزء منه؟\nGIT\nتوثيق Git بيقول إن git add -p بيعرض التغييرات جزء جزء وبتختار اللي يتضاف، وده بيسمح بـ commit نضيف (git-scm.com/docs/git-add).\nالحل: git add -p واختار الـ hunks.\nبتستخدم -p؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+    {
+    "id": "post411",
+    "tag": "#411_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 5 يناير · 12:00 ظهرًا",
+    "video": "videos/post411.mp4",
+    "poster": "videos/post411.jpg",
+    "caption": "#411_tricky_job\nالسطور بتلزق في بعض؟\nCSS\nMDN بيشرح إن line-height من غير وحدة بتتحسب نسبة من حجم الخط نفسه، فبتفضل متناسبة لما الخط يتغيّر (developer.mozilla.org/en-US/docs/Web/CSS/line-height).\nالحل: line-height: 1.5 أو 1.6 على النص.\nبتحددها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+    {
+    "id": "post412",
+    "tag": "#412_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 6 يناير · 12:00 ظهرًا",
+    "video": "videos/post412.mp4",
+    "poster": "videos/post412.jpg",
+    "caption": "#412_tricky_job\nبترجّع -1 وبتقارن بيها؟\nJAVASCRIPT\nMDN بيشرح إن includes بترجّع true أو false، بينما indexOf بترجّع الموضع أو -1 (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/includes).\nالحل: includes للوجود، وindexOf لما محتاج الموضع.\nبتستخدم أنهي واحدة؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+    {
+    "id": "post413",
+    "tag": "#413_tricky_job",
+    "topic": "DART",
+    "date": "الخميس 7 يناير · 12:00 ظهرًا",
+    "video": "videos/post413.mp4",
+    "poster": "videos/post413.jpg",
+    "caption": "#413_tricky_job\nالويدجت بيتبني من جديد كل مرة؟\nDART\nتوثيق Dart بيقول إن الـ const constructor بيعمل كائن ثابت بيتحسب وقت الترجمة، فالنفس التعبير بيرجّع نفس الكائن (dart.dev/language/constructors).\nالحل: const على الويدجت اللي مش بتتغير.\nبتستخدم const؟\n#Neo #tricky_job #Dart #Flutter #Performance"
+  },
+    {
+    "id": "post414",
+    "tag": "#414_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 8 يناير · 12:00 ظهرًا",
+    "video": "videos/post414.mp4",
+    "poster": "videos/post414.jpg",
+    "caption": "#414_tricky_job\nبتعمل setState قبل أول بناء؟\nFLUTTER\nتوثيق Flutter بيقول إن addPostFrameCallback بينادي الدالة بعد ما أول إطار يترسم، فالأبعاد بتكون جاهزة (api.flutter.dev/flutter/widgets/WidgetsBinding/addPostFrameCallback.html).\nالحل: addPostFrameCallback بدل setState في initState.\nوقعت في دي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+    {
+    "id": "post415",
+    "tag": "#415_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 9 يناير · 12:00 ظهرًا",
+    "video": "videos/post415.mp4",
+    "poster": "videos/post415.jpg",
+    "caption": "#415_tricky_job\nبتقيس الوقت بـ time.time؟\nPYTHON\nتوثيق Python بيقول إن perf_counter بترجّع عدّاد بأعلى دقة متاحة وبيتحرك لقدام بس، فمش بيتأثر بتعديل ساعة النظام (docs.python.org/3/library/time.html#time.perf_counter).\nالحل: perf_counter لقياس المدة.\nبتقيس إزاي؟\n#Neo #tricky_job #Python #Performance #Debugging"
+  },
+    {
+    "id": "post416",
+    "tag": "#416_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 10 يناير · 12:00 ظهرًا",
+    "video": "videos/post416.mp4",
+    "poster": "videos/post416.jpg",
+    "caption": "#416_tricky_job\nمين واخد قفل على الجدول؟\nSQL\nتوثيق PostgreSQL بيقول إن pg_stat_activity فيها صف لكل اتصال وفيه حالته وwait_event_type اللي بيقول مستني إيه (postgresql.org/docs/current/monitoring-stats.html).\nالحل: اقرا pg_stat_activity قبل أي restart.\nبتبص عليها؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+    {
+    "id": "post417",
+    "tag": "#417_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 11 يناير · 12:00 ظهرًا",
+    "video": "videos/post417.mp4",
+    "poster": "videos/post417.jpg",
+    "caption": "#417_tricky_job\nبتدوّر على استخدام في الكود كله؟\nGIT\nتوثيق Git بيقول إن git grep بيدوّر في الملفات المتتبعة في الـ commit المحدد من غير ما يلمس الملفات المولّدة (git-scm.com/docs/git-grep).\nالحل: git grep بدل grep -r على المجلد.\nبتستخدم git grep؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+    {
+    "id": "post418",
+    "tag": "#418_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 12 يناير · 12:00 ظهرًا",
+    "video": "videos/post418.mp4",
+    "poster": "videos/post418.jpg",
+    "caption": "#418_tricky_job\nالليبل بيفضل فوق الحقل الفاضي؟\nCSS\nMDN بيشرح إن :placeholder-shown بتطابق الحقل اللي لسه بيعرض الـ placeholder، يعني فاضي (developer.mozilla.org/en-US/docs/Web/CSS/:placeholder-shown).\nالحل: :not(:placeholder-shown) لتحريك الليبل.\nجربتها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+    {
+    "id": "post419",
+    "tag": "#419_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 13 يناير · 12:00 ظهرًا",
+    "video": "videos/post419.mp4",
+    "poster": "videos/post419.jpg",
+    "caption": "#419_tricky_job\nالتاريخ بيطلع بشكل غريب للمستخدم؟\nJAVASCRIPT\nMDN بيشرح إن Intl.DateTimeFormat بتنسّق التاريخ حسب اللغة والمنطقة اللي بتحددها (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat).\nالحل: Intl.DateTimeFormat بدل تجميع الأرقام.\nبتنسّق التواريخ إزاي؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+    {
+    "id": "post420",
+    "tag": "#420_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الخميس 14 يناير · 12:00 ظهرًا",
+    "video": "videos/post420.mp4",
+    "poster": "videos/post420.jpg",
+    "caption": "#420_tricky_job\nالليستة الطويلة بتتقل؟\nFLUTTER\nتوثيق Flutter بيقول إن SliverList بتبني العناصر اللي في الشاشة بس وبتضيف الباقي وقت السكرول (api.flutter.dev/flutter/widgets/SliverList-class.html).\nالحل: CustomScrollView مع SliverList بدل Column جوه ScrollView.\nبتستخدم slivers؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
   {
     "id": "post421",
     "tag": "#421_tricky_job",
@@ -3772,5 +3898,131 @@ const POSTS = [
     "video": "videos/post434.mp4",
     "poster": "videos/post434.jpg",
     "caption": "#434_tricky_job\nبتنسى تقفل الملف؟\nPYTHON\nتوثيق Python بيقول إن with بتضمن إن الملف يتقفل حتى لو حصل خطأ جوه البلوك (docs.python.org/3/reference/compound_stmts.html#the-with-statement).\nالحل: with open(...) بدل open ثم close.\nبتستخدم with؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+    {
+    "id": "post435",
+    "tag": "#435_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 29 يناير · 12:00 ظهرًا",
+    "video": "videos/post435.mp4",
+    "poster": "videos/post435.jpg",
+    "caption": "#435_tricky_job\nالأنيميشن بيسيب استهلاك بعد الخروج؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimationController لازم يتم عمله dispose في dispose بتاع الـ State، وإلا الـ ticker بيفضل شغال (api.flutter.dev/flutter/animation/AnimationController/dispose.html).\nالحل: dispose للكونترولر مع الشاشة.\nبتعمل dispose؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+    {
+    "id": "post436",
+    "tag": "#436_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 30 يناير · 12:00 ظهرًا",
+    "video": "videos/post436.mp4",
+    "poster": "videos/post436.jpg",
+    "caption": "#436_tricky_job\nبتطبع المتغير ومش عارف قيمته؟\nPYTHON\nتوثيق Python بيقول إن إضافة = بعد التعبير جوه f-string بتطبع اسم التعبير وقيمته مع بعض (docs.python.org/3/reference/lexical_analysis.html#f-strings).\nالحل: f'{x=}' في الـ print.\nجربتها؟\n#Neo #tricky_job #Python #LearnPython #Debug"
+  },
+    {
+    "id": "post437",
+    "tag": "#437_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 31 يناير · 12:00 ظهرًا",
+    "video": "videos/post437.mp4",
+    "poster": "videos/post437.jpg",
+    "caption": "#437_tricky_job\nمقارنة الصفوف بتفشل مع NULL؟\nSQL\nتوثيق PostgreSQL بيقول إن IS DISTINCT FROM بتقارن وبتعتبر NULL قيمة عادية، عكس <> اللي بترجّع NULL لما يكون فيه NULL (postgresql.org/docs/current/functions-comparison.html).\nالحل: IS DISTINCT FROM بدل <>.\nوقعت في دي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+    {
+    "id": "post438",
+    "tag": "#438_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 1 فبراير · 12:00 ظهرًا",
+    "video": "videos/post438.mp4",
+    "poster": "videos/post438.jpg",
+    "caption": "#438_tricky_job\nبعّت commit وفيه غلطة صغيرة؟\nGIT\nتوثيق Git بيقول إن git commit --amend بتبدّل آخر commit بواحد جديد، ولو الـ commit اتبعت للريموت لازم force-with-lease بعدها (git-scm.com/docs/git-commit).\nالحل: amend قبل ما تدفع.\nبتستخدم amend؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+    {
+    "id": "post439",
+    "tag": "#439_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 2 فبراير · 12:00 ظهرًا",
+    "video": "videos/post439.mp4",
+    "poster": "videos/post439.jpg",
+    "caption": "#439_tricky_job\nالعنصر الطويل بيكسر الـ flex؟\nCSS\nMDN بيشرح إن عناصر flex ليها min-width: auto افتراضياً، فمبتنكمشش أقل من محتواها، وmin-width: 0 بتسمح بالانكماش (developer.mozilla.org/en-US/docs/Web/CSS/min-width).\nالحل: min-width: 0 على العنصر.\nحصلت معاك؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+    {
+    "id": "post440",
+    "tag": "#440_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 3 فبراير · 12:00 ظهرًا",
+    "video": "videos/post440.mp4",
+    "poster": "videos/post440.jpg",
+    "caption": "#440_tricky_job\nالكود بيكسر لو الحقل فاضي؟\nJAVASCRIPT\nMDN بيشرح إن ?. بترجّع undefined بدل ما ترمي خطأ لما يكون الجزء اللي قبلها null أو undefined (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining).\nالحل: ?. على المسار اللي ممكن يكون فاضي.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+    {
+    "id": "post441",
+    "tag": "#441_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الخميس 4 فبراير · 12:00 ظهرًا",
+    "video": "videos/post441.mp4",
+    "poster": "videos/post441.jpg",
+    "caption": "#441_tricky_job\nحقل النص بيفضل في الذاكرة؟\nFLUTTER\nتوثيق Flutter بيقول إن TextEditingController لازم يتم عمله dispose، وإن إنشاءه جوه build بيعمل controller جديد كل مرة (api.flutter.dev/flutter/widgets/TextEditingController/dispose.html).\nالحل: controller في initState وdispose في dispose.\nبتعمله فين؟\n#Neo #tricky_job #Flutter #FlutterDev #Debug"
+  },
+    {
+    "id": "post442",
+    "tag": "#442_tricky_job",
+    "topic": "PYTHON",
+    "date": "الجمعة 5 فبراير · 12:00 ظهرًا",
+    "video": "videos/post442.mp4",
+    "poster": "videos/post442.jpg",
+    "caption": "#442_tricky_job\nمقارنة الأرقام العشرية بتفشل؟\nPYTHON\nتوثيق Python بيقول إن math.isclose بتقارن رقمين بتفاوت نسبي أو مطلق بدل المقارنة بالظبط، وده بيحل أخطاء التمثيل العشري (docs.python.org/3/library/math.html#math.isclose).\nالحل: math.isclose بدل ==.\nوقعت في دي؟\n#Neo #tricky_job #Python #Testing #CleanCode"
+  },
+    {
+    "id": "post443",
+    "tag": "#443_tricky_job",
+    "topic": "SQL",
+    "date": "السبت 6 فبراير · 12:00 ظهرًا",
+    "video": "videos/post443.mp4",
+    "poster": "videos/post443.jpg",
+    "caption": "#443_tricky_job\nمسح الجدول بيسيب مساحة مش فاضية؟\nSQL\nتوثيق PostgreSQL بيقول إن TRUNCATE بتمسح كل صفوف الجدول بسرعة من غير مسح صف صف، وبتعيد المساحة (postgresql.org/docs/current/sql-truncate.html).\nالحل: TRUNCATE لو عايز تفضّي الجدول كله.\nبتستخدم إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+    {
+    "id": "post444",
+    "tag": "#444_tricky_job",
+    "topic": "CSS",
+    "date": "الأحد 7 فبراير · 12:00 ظهرًا",
+    "video": "videos/post444.mp4",
+    "poster": "videos/post444.jpg",
+    "caption": "#444_tricky_job\nالأنيميشن بيهنج على الموبايل؟\nCSS\nMDN بيشرح إن transform وopacity بيتحركوا على الـ compositor من غير إعادة layout، عكس تغيير width اللي بيعيد حساب الصفحة كل إطار (developer.mozilla.org/en-US/docs/Web/CSS/transform).\nالحل: transform بدل خصائص الليّاوت.\nبتأنيميشن إيه؟\n#Neo #tricky_job #CSS #Performance #Frontend"
+  },
+    {
+    "id": "post445",
+    "tag": "#445_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الاثنين 8 فبراير · 12:00 ظهرًا",
+    "video": "videos/post445.mp4",
+    "poster": "videos/post445.jpg",
+    "caption": "#445_tricky_job\nconst مش بيمنع التعديل؟\nJAVASCRIPT\nMDN بيشرح إن const بتمنع إعادة الإسناد للمتغير بس، ومحتوى الكائن لسه بيتغيّر، وObject.freeze هي اللي بتقفل التعديل (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/freeze).\nالحل: Object.freeze للكائن اللي مش بيتغيّر.\nكنت فاكرها كده؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+    {
+    "id": "post446",
+    "tag": "#446_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الثلاثاء 9 فبراير · 12:00 ظهرًا",
+    "video": "videos/post446.mp4",
+    "poster": "videos/post446.jpg",
+    "caption": "#446_tricky_job\nالرقم بيتحول لصفر؟\nJAVASCRIPT\nMDN بيشرح إن parseInt بتحتاج الأساس تاني باراميتر، ومن غيره بتحاول تخمّنه من شكل النص وده بيعمل نتايج غريبة مع الأصفار في الأول (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt).\nالحل: parseInt(s, 10) دايماً.\nبتحدد الأساس؟\n#Neo #tricky_job #JavaScript #WebDev #Debug"
+  },
+    {
+    "id": "post447",
+    "tag": "#447_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 10 فبراير · 12:00 ظهرًا",
+    "video": "videos/post447.mp4",
+    "poster": "videos/post447.jpg",
+    "caption": "#447_tricky_job\nالكود بيكسر لو المفتاح مش موجود؟\nPYTHON\nتوثيق Python بيقول إن dict.get بترجّع None أو القيمة الافتراضية اللي بتحددها لو المفتاح مش موجود، بدل ما ترمي KeyError (docs.python.org/3/library/stdtypes.html#dict.get).\nالحل: get مع قيمة افتراضية.\nبتستخدم get؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+    {
+    "id": "post448",
+    "tag": "#448_tricky_job",
+    "topic": "CSS",
+    "date": "الخميس 11 فبراير · 12:00 ظهرًا",
+    "video": "videos/post448.mp4",
+    "poster": "videos/post448.jpg",
+    "caption": "#448_tricky_job\nالعرض بيطلع أكبر من اللي حسبته؟\nCSS\nMDN بيشرح إن box-sizing: border-box بتخلي العرض يشمل البادينج والحدود، فالعنصر بيفضل بنفس العرض المكتوب (developer.mozilla.org/en-US/docs/Web/CSS/box-sizing).\nالحل: box-sizing: border-box على الكل.\nبتستخدمها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   }
 ];
