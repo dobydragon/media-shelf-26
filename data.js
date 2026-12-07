@@ -4276,5 +4276,131 @@ const POSTS = [
     "video": "videos/post476.mp4",
     "poster": "videos/post476.jpg",
     "caption": "#476_tricky_job\nالعنصر الثابت بيتحرك مع السكرول؟\nCSS\nMDN بيشرح إن position: fixed بيتثبت بالنسبة للمنفذ، لكن لو فيه أب فيه transform بيتثبت بالنسبة للأب ده بدل المنفذ (developer.mozilla.org/en-US/docs/Web/CSS/position).\nالحل: شيل transform من الحاوية.\nوقعت في دي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+{
+    "id": "post477",
+    "tag": "#477_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 12 مارس · 12:00 ظهرًا",
+    "video": "videos/post477.mp4",
+    "poster": "videos/post477.jpg",
+    "caption": "#477_tricky_job\nالرسالة مش بتظهر بعد الـ await؟\nFLUTTER\nتوثيق Flutter بيقول إن ScaffoldMessenger.of(context) بيرجّع الميسنجر المرتبط بالسياق، والأفضل تخده قبل الـ await وتستخدمه بعده (api.flutter.dev/flutter/material/ScaffoldMessenger/of.html).\nالحل: خد الميسنجر قبل الـ await.\nحصلت معاك؟\n#Neo #tricky_job #Flutter #FlutterDev #Debug"
+  },
+  {
+    "id": "post478",
+    "tag": "#478_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 13 مارس · 12:00 ظهرًا",
+    "video": "videos/post478.mp4",
+    "poster": "videos/post478.jpg",
+    "caption": "#478_tricky_job\nالأمر بيفشل ومفيش خطأ؟\nPYTHON\nتوثيق Python بيقول إن check=True بيخلي run ترمي CalledProcessError لو الأمر رجع بكود غير صفر (docs.python.org/3/library/subprocess.html#subprocess.run).\nالحل: check=True في كل استدعاء.\nبتستخدمها؟\n#Neo #tricky_job #Python #DevOps #Debug"
+  },
+  {
+    "id": "post479",
+    "tag": "#479_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 14 مارس · 12:00 ظهرًا",
+    "video": "videos/post479.mp4",
+    "poster": "videos/post479.jpg",
+    "caption": "#479_tricky_job\nخطأ في النص بيرجّع كل الشغل؟\nSQL\nتوثيق PostgreSQL بيقول إن SAVEPOINT بتعمل نقطة جوه المعاملة وROLLBACK TO بيرجّع لها بس، والباقي بيفضل (postgresql.org/docs/current/sql-savepoint.html).\nالحل: SAVEPOINT بين الخطوات.\nبتستخدمها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post480",
+    "tag": "#480_tricky_job",
+    "topic": "CSS",
+    "date": "الاثنين 15 مارس · 12:00 ظهرًا",
+    "video": "videos/post480.mp4",
+    "poster": "videos/post480.jpg",
+    "caption": "#480_tricky_job\nالعنصر المطلق بيطلع بره الكارت؟\nCSS\nMDN بيشرح إن position: absolute بتتمرتب بالنسبة لأقرب أب عنده position غير static، ولو مفيش بتمرتب على الصفحة (developer.mozilla.org/en-US/docs/Web/CSS/position).\nالحل: position: relative على الأب.\nوقعت في دي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post481",
+    "tag": "#481_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الثلاثاء 16 مارس · 12:00 ظهرًا",
+    "video": "videos/post481.mp4",
+    "poster": "videos/post481.jpg",
+    "caption": "#481_tricky_job\nsetTimeout صفر بيشتغل قبل اللي بعده؟\nJAVASCRIPT\nMDN بيشرح إن setTimeout بتحدد تأخير أدنى مش وقت تنفيذ، والكولباك بيتنفذ بعد ما الكود الحالي يخلص (developer.mozilla.org/en-US/docs/Web/API/setTimeout).\nالحل: متعتبرش صفر تنفيذ فوري.\nكنت فاكرها كده؟\n#Neo #tricky_job #JavaScript #Async #Debug"
+  },
+  {
+    "id": "post482",
+    "tag": "#482_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 17 مارس · 12:00 ظهرًا",
+    "video": "videos/post482.mp4",
+    "poster": "videos/post482.jpg",
+    "caption": "#482_tricky_job\nالملف المؤقت بيفضل على القرص؟\nPYTHON\nتوثيق Python بيقول إن tempfile بيعمل ملف باسم فريد جوه مجلد مؤقت، وبيتمسح لما تقفل الـ context (docs.python.org/3/library/tempfile.html).\nالحل: tempfile بدل مسار ثابت.\nبتستخدم إيه؟\n#Neo #tricky_job #Python #Backend #CleanCode"
+  },
+  {
+    "id": "post483",
+    "tag": "#483_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 18 مارس · 12:00 ظهرًا",
+    "video": "videos/post483.mp4",
+    "poster": "videos/post483.jpg",
+    "caption": "#483_tricky_job\nبتنسى تشغّل الاختبارات قبل الـ commit؟\nGIT\nتوثيق Git بيقول إن هوك pre-commit بيشتغل قبل ما الـ commit يتكتب، ولو رجع بكود غير صفر الـ commit بيتوقف (git-scm.com/docs/githooks).\nالحل: pre-commit hook للاختبارات السريعة.\nعندك هوك؟\n#Neo #tricky_job #Git #Testing #DevTips"
+  },
+  {
+    "id": "post484",
+    "tag": "#484_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 19 مارس · 12:00 ظهرًا",
+    "video": "videos/post484.mp4",
+    "poster": "videos/post484.jpg",
+    "caption": "#484_tricky_job\nالنص الطويل مش بيتقص بثلاث نقط؟\nCSS\nMDN بيشرح إن text-overflow بتشتغل على النص اللي في سطر واحد ومقطوع بـ overflow، فلازم white-space: nowrap معاها (developer.mozilla.org/en-US/docs/Web/CSS/text-overflow).\nالحل: nowrap و overflow مع ellipsis.\nبتستخدمها؟\n#Neo #tricky_job #CSS #UI #Frontend"
+  },
+  {
+    "id": "post485",
+    "tag": "#485_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "السبت 20 مارس · 12:00 ظهرًا",
+    "video": "videos/post485.mp4",
+    "poster": "videos/post485.jpg",
+    "caption": "#485_tricky_job\nبتضيف listener لكل عنصر؟\nJAVASCRIPT\nMDN بيشرح إن الحدث بيفضل يطلع للأب، فتقدر تحط listener واحد على الحاوية وتستخدم closest لتحدد العنصر (developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events).\nالحل: listener واحد على الحاوية.\nبتعمل إيه؟\n#Neo #tricky_job #JavaScript #WebDev #Performance"
+  },
+  {
+    "id": "post486",
+    "tag": "#486_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 21 مارس · 12:00 ظهرًا",
+    "video": "videos/post486.mp4",
+    "poster": "videos/post486.jpg",
+    "caption": "#486_tricky_job\nإزاي تتأكد إن الملف ما اتغيرش؟\nPYTHON\nتوثيق Python بيقول إن hashlib.sha256 بتحسب بصمة ثابتة للمحتوى، فأي تغيير ولو بايت واحد بيغيّر البصمة (docs.python.org/3/library/hashlib.html).\nالحل: sha256 على المحتوى مش الحجم.\nبتتحقق إزاي؟\n#Neo #tricky_job #Python #Security #DevOps"
+  },
+  {
+    "id": "post487",
+    "tag": "#487_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الاثنين 22 مارس · 12:00 ظهرًا",
+    "video": "videos/post487.mp4",
+    "poster": "videos/post487.jpg",
+    "caption": "#487_tricky_job\nعايز تمنع الرجوع بالزرار؟\nFLUTTER\nتوثيق Flutter بيقول إن PopScope هو البديل الحالي لـ WillPopScope، وبستخدم canPop وonPopInvoked للتحكم في الرجوع (api.flutter.dev/flutter/widgets/PopScope-class.html).\nالحل: PopScope بدل WillPopScope.\nمهاجر خلاص؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post488",
+    "tag": "#488_tricky_job",
+    "topic": "SQL",
+    "date": "الثلاثاء 23 مارس · 12:00 ظهرًا",
+    "video": "videos/post488.mp4",
+    "poster": "videos/post488.jpg",
+    "caption": "#488_tricky_job\nالصف بيتكرر في الجدول؟\nSQL\nتوثيق PostgreSQL بيقول إن قيد UNIQUE بيمنع تكرار القيمة في العمود وبيعمل فهرس فريد تلقائي (postgresql.org/docs/current/ddl-constraints.html).\nالحل: UNIQUE على البريد.\nعندك قيد؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post489",
+    "tag": "#489_tricky_job",
+    "topic": "CSS",
+    "date": "الأربعاء 24 مارس · 12:00 ظهرًا",
+    "video": "videos/post489.mp4",
+    "poster": "videos/post489.jpg",
+    "caption": "#489_tricky_job\nالصفحة الطويلة بتتقّل؟\nCSS\nMDN بيشرح إن content-visibility: auto بتخلي المتصفح يتخطى رسم المحتوى اللي بره الشاشة لحد ما يقرب (developer.mozilla.org/en-US/docs/Web/CSS/content-visibility).\nالحل: content-visibility: auto على الأقسام.\nجربتها؟\n#Neo #tricky_job #CSS #Performance #Frontend"
+  },
+  {
+    "id": "post490",
+    "tag": "#490_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الخميس 25 مارس · 12:00 ظهرًا",
+    "video": "videos/post490.mp4",
+    "poster": "videos/post490.jpg",
+    "caption": "#490_tricky_job\nالتنظيف مش بيحصل لو الكود فشل؟\nJAVASCRIPT\nMDN بيشرح إن finally بيتنفذ سواء الـ try نجح أو رمى خطأ، فهو المكان الصح للتنظيف (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch).\nالحل: finally للتنظيف.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #CleanCode #Async"
   }
 ];
