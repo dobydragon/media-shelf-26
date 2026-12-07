@@ -4150,5 +4150,131 @@ const POSTS = [
     "video": "videos/post462.mp4",
     "poster": "videos/post462.jpg",
     "caption": "#462_tricky_job\nالتقريب بيطلع لنص اللي فوق؟\nPYTHON\nتوثيق Python بيقول إن round بتقرّب للنص الزوجي عند التعادل، وده بيخلي 2.5 تبقى 2 مش 3 (docs.python.org/3/library/functions.html#round).\nالحل: Decimal مع ROUND_HALF_UP للفلوس.\nكنت متوقع إيه؟\n#Neo #tricky_job #Python #Money #Debug"
+  },
+  {
+    "id": "post463",
+    "tag": "#463_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 26 فبراير · 12:00 ظهرًا",
+    "video": "videos/post463.mp4",
+    "poster": "videos/post463.jpg",
+    "caption": "#463_tricky_job\nالنص بيطلع بره الكارت؟\nFLUTTER\nتوثيق Flutter بيقول إن TextOverflow.ellipsis بيقص النص اللي مش داخل ويحط ثلاث نقط، بدل ما يطلع بره الحدود (api.flutter.dev/flutter/rendering/TextOverflow.html).\nالحل: overflow: TextOverflow.ellipsis مع maxLines.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post464",
+    "tag": "#464_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 27 فبراير · 12:00 ظهرًا",
+    "video": "videos/post464.mp4",
+    "poster": "videos/post464.jpg",
+    "caption": "#464_tricky_job\nالترتيب بيلخبط الليستة الأصلية؟\nPYTHON\nتوثيق Python بيقول إن list.sort بتعدل الليستة نفسها وبترجّع None، أما sorted فبترجّع ليستة جديدة وبتسيب الأصل (docs.python.org/3/howto/sorting.html).\nالحل: sorted بدل sort لو الأصل مهم.\nبتستخدم إيه؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
+  },
+  {
+    "id": "post465",
+    "tag": "#465_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 28 فبراير · 12:00 ظهرًا",
+    "video": "videos/post465.mp4",
+    "poster": "videos/post465.jpg",
+    "caption": "#465_tricky_job\nالمواعيد بتختلف بين السيرفرات؟\nSQL\nتوثيق PostgreSQL بيقول إن timestamptz بيخزن اللحظة كـ UTC وبيحوّلها حسب منطقة الاتصال، أما timestamp فبلا منطقة خالص (postgresql.org/docs/current/datatype-datetime.html).\nالحل: timestamptz بدل timestamp.\nبتستخدم إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post466",
+    "tag": "#466_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 1 مارس · 12:00 ظهرًا",
+    "video": "videos/post466.mp4",
+    "poster": "videos/post466.jpg",
+    "caption": "#466_tricky_job\nالفروع القديمة لسه بتظهر؟\nGIT\nتوثيق Git بيقول إن --prune بيمسح الـ refs البعيدة اللي اتمسحت من السيرفر قبل ما يجيب الجديد (git-scm.com/docs/git-fetch).\nالحل: fetch --prune كل فترة.\nبتستخدمها؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post467",
+    "tag": "#467_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 2 مارس · 12:00 ظهرًا",
+    "video": "videos/post467.mp4",
+    "poster": "videos/post467.jpg",
+    "caption": "#467_tricky_job\nالعناصر بتطلع بره السطر؟\nCSS\nMDN بيشرح إن flex-wrap: wrap بتسمح للعناصر تنزل لسطر جديد لما المساحة متكفيش، بدل ما تفضل في سطر واحد (developer.mozilla.org/en-US/docs/Web/CSS/flex-wrap).\nالحل: flex-wrap: wrap على الحاوية.\nبتستخدمها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post468",
+    "tag": "#468_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 3 مارس · 12:00 ظهرًا",
+    "video": "videos/post468.mp4",
+    "poster": "videos/post468.jpg",
+    "caption": "#468_tricky_job\nالعربي بيطلع رموز في الـ JSON؟\nPYTHON\nتوثيق Python بيقول إن ensure_ascii لما تبقى False بتكتب الحروف زي ما هي بدل ما تحولها لـ escape sequences (docs.python.org/3/library/json.html#json.dump).\nالحل: ensure_ascii=False مع encoding utf-8.\nوقعت في دي؟\n#Neo #tricky_job #Python #Backend #Debug"
+  },
+  {
+    "id": "post469",
+    "tag": "#469_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الخميس 4 مارس · 12:00 ظهرًا",
+    "video": "videos/post469.mp4",
+    "poster": "videos/post469.jpg",
+    "caption": "#469_tricky_job\nالشاشة كلها بتتبني من جديد؟\nFLUTTER\nتوثيق Flutter بيقول إن Theme.of بيعمل rebuild للودجت اللي بتقرا الثيم لما يتغيّر، فالأفضل تقرا الجزء المحتاجه بس من colorScheme (api.flutter.dev/flutter/material/Theme/of.html).\nالحل: خد الجزء المحتاجه من الثيم مرة واحدة.\nبتعمل إيه؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post470",
+    "tag": "#470_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الجمعة 5 مارس · 12:00 ظهرًا",
+    "video": "videos/post470.mp4",
+    "poster": "videos/post470.jpg",
+    "caption": "#470_tricky_job\nالفحص بيقول object وانت متوقع null؟\nJAVASCRIPT\nMDN بيشرح إن typeof null بترجّع object، وده سلوك قديم في اللغة، فلازم تفحص null لوحده قبل ما تعتمد على typeof (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof).\nالحل: v === null في الأول.\nوقعت في دي؟\n#Neo #tricky_job #JavaScript #WebDev #Debug"
+  },
+  {
+    "id": "post471",
+    "tag": "#471_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 6 مارس · 12:00 ظهرًا",
+    "video": "videos/post471.mp4",
+    "poster": "videos/post471.jpg",
+    "caption": "#471_tricky_job\nبتكتب نفس الاختبار بعشر مدخلات؟\nPYTHON\nتوثيق pytest بيقول إن parametrize بتشغّل نفس الاختبار على قايمة من المدخلات وبتديك نتيجة منفصلة لكل حالة (docs.pytest.org/en/stable/how-to/parametrize.html).\nالحل: parametrize بدل نسخ الاختبار.\nبتستخدمها؟\n#Neo #tricky_job #Python #Testing #CleanCode"
+  },
+  {
+    "id": "post472",
+    "tag": "#472_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 7 مارس · 12:00 ظهرًا",
+    "video": "videos/post472.mp4",
+    "poster": "videos/post472.jpg",
+    "caption": "#472_tricky_job\nالاسم بيتقص لوحده؟\nSQL\nتوثيق PostgreSQL بيقول إن varchar(n) بترفض أي نص أطول من n، وtext بتخزن أي طول من غير حد (postgresql.org/docs/current/datatype-character.html).\nالحل: text للأسماء والنصوص الحرة.\nبتستخدم إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post473",
+    "tag": "#473_tricky_job",
+    "topic": "CSS",
+    "date": "الاثنين 8 مارس · 12:00 ظهرًا",
+    "video": "videos/post473.mp4",
+    "poster": "videos/post473.jpg",
+    "caption": "#473_tricky_job\nالـ transition مش بيشتغل مع display؟\nCSS\nMDN بيشرح إن transition بتشتغل على الخصائص اللي ليها قيم وسطية، وdisplay مش منها، فبتتنقل فجأة من none لـ block (developer.mozilla.org/en-US/docs/Web/CSS/transition).\nالحل: opacity وvisibility بدل display.\nحصلت معاك؟\n#Neo #tricky_job #CSS #UI #Frontend"
+  },
+  {
+    "id": "post474",
+    "tag": "#474_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 9 مارس · 12:00 ظهرًا",
+    "video": "videos/post474.mp4",
+    "poster": "videos/post474.jpg",
+    "caption": "#474_tricky_job\nالـ type hints بتمنع القيم الغلط؟\nPYTHON\nتوثيق Python بيقول إن الـ annotations بتتخزن في __annotations__ ومفيش فحص للنوع وقت التشغيل، فالتلميح للقارئ وللأدوات بس (docs.python.org/3/tutorial/controlflow.html#function-annotations).\nالحل: isinstance لو محتاج فحص حقيقي.\nكنت فاكرها كده؟\n#Neo #tricky_job #Python #CleanCode #Debug"
+  },
+  {
+    "id": "post475",
+    "tag": "#475_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 10 مارس · 12:00 ظهرًا",
+    "video": "videos/post475.mp4",
+    "poster": "videos/post475.jpg",
+    "caption": "#475_tricky_job\nالدالة بترجّع Promise وانت مش واخد بالك؟\nJAVASCRIPT\nMDN بيشرح إن أي دالة async بترجّع Promise دايمًا، حتى لو رجّعت قيمة عادية، فلازم await أو then عشان توصل للقيمة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function).\nالحل: await على نتيجة الدالة.\nحصلت معاك؟\n#Neo #tricky_job #JavaScript #Async #Debug"
+  },
+  {
+    "id": "post476",
+    "tag": "#476_tricky_job",
+    "topic": "CSS",
+    "date": "الخميس 11 مارس · 12:00 ظهرًا",
+    "video": "videos/post476.mp4",
+    "poster": "videos/post476.jpg",
+    "caption": "#476_tricky_job\nالعنصر الثابت بيتحرك مع السكرول؟\nCSS\nMDN بيشرح إن position: fixed بيتثبت بالنسبة للمنفذ، لكن لو فيه أب فيه transform بيتثبت بالنسبة للأب ده بدل المنفذ (developer.mozilla.org/en-US/docs/Web/CSS/position).\nالحل: شيل transform من الحاوية.\nوقعت في دي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
   }
 ];
