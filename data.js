@@ -3646,5 +3646,131 @@ const POSTS = [
     "video": "videos/post406.mp4",
     "poster": "videos/post406.jpg",
     "caption": "#406_tricky_job\nكل case بينفّذ اللي بعده؟\nJAVASCRIPT\nMDN بيشرح إن switch بتنفّذ من الـ case المطابق وتكمّل على اللي بعده لحد أول break أو نهاية الـ switch (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch).\nالحل: break بعد كل فرع، أو return.\nحصلت معاك؟\n#Neo #tricky_job #JavaScript #CleanCode #DevTips"
+  },
+  {
+    "id": "post421",
+    "tag": "#421_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 15 يناير · 12:00 ظهرًا",
+    "video": "videos/post421.mp4",
+    "poster": "videos/post421.jpg",
+    "caption": "#421_tricky_job\nالـ FutureBuilder بيعيد الطلب كل مرة؟\nFLUTTER\nتوثيق Flutter بيقول إن الـ future لازم يتعمل قبل build، لأن كل build بيعمل future جديد فالـ FutureBuilder بيرجع لحالة الانتظار (api.flutter.dev/flutter/widgets/FutureBuilder-class.html).\nالحل: اعمل الـ future في initState وابعته للـ builder.\nبتعمل الـ future فين؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post422",
+    "tag": "#422_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 16 يناير · 12:00 ظهرًا",
+    "video": "videos/post422.mp4",
+    "poster": "videos/post422.jpg",
+    "caption": "#422_tricky_job\nالكائنات كتير والذاكرة بتخلص؟\nPYTHON\nتوثيق Python بيقول إن __slots__ بتمنع إنشاء __dict__ لكل كائن، فبتوفر ذاكرة لما يكون عندك ملايين الكائنات (docs.python.org/3/reference/datamodel.html#slots).\nالحل: __slots__ في الكلاسات اللي ليها كائنات كتير.\nجربتها؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+  },
+  {
+    "id": "post423",
+    "tag": "#423_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 17 يناير · 12:00 ظهرًا",
+    "video": "videos/post423.mp4",
+    "poster": "videos/post423.jpg",
+    "caption": "#423_tricky_job\nWHERE مبتقبلش التجميع؟\nSQL\nتوثيق PostgreSQL بيقول إن HAVING بتفلتر المجموعات بعد GROUP BY، أما WHERE فبتفلتر الصفوف قبل التجميع (postgresql.org/docs/current/sql-select.html).\nالحل: HAVING لشروط التجميع.\nبتكتبها صح؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post424",
+    "tag": "#424_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 18 يناير · 12:00 ظهرًا",
+    "video": "videos/post424.mp4",
+    "poster": "videos/post424.jpg",
+    "caption": "#424_tricky_job\nعايز تشوف فرع تاني وشغلك لسه ناقص؟\nGIT\nتوثيق Git بيقول إن git stash بيحفظ التغييرات غير الملتزمة ويرجّع الشجرة لحالة آخر commit، وبعدين git stash pop بيرجّعهم (git-scm.com/docs/git-stash).\nالحل: stash قبل التبديل وpop بعده.\nبتستخدم stash؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post425",
+    "tag": "#425_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 19 يناير · 12:00 ظهرًا",
+    "video": "videos/post425.mp4",
+    "poster": "videos/post425.jpg",
+    "caption": "#425_tricky_job\nبتحط margin على كل عنصر في الـ flex؟\nCSS\nMDN بيشرح إن gap بتحدد المسافة بين عناصر flex من غير ما تضيف مسافة على الحدود الخارجية (developer.mozilla.org/en-US/docs/Web/CSS/gap).\nالحل: gap على الأب بدل margins.\nبتستخدم gap؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post426",
+    "tag": "#426_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 20 يناير · 12:00 ظهرًا",
+    "video": "videos/post426.mp4",
+    "poster": "videos/post426.jpg",
+    "caption": "#426_tricky_job\nالـ forEach مش مستني الـ await؟\nJAVASCRIPT\nMDN بيشرح إن forEach مش بتستنى الـ callback اللي بيرجّع Promise، فالكود اللي بعدها بيكمل قبل ما الشغل يخلص (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach).\nالحل: for...of لو محتاج ترتيب.\nوقعت في دي؟\n#Neo #tricky_job #JavaScript #WebDev #Async"
+  },
+  {
+    "id": "post427",
+    "tag": "#427_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الخميس 21 يناير · 12:00 ظهرًا",
+    "video": "videos/post427.mp4",
+    "poster": "videos/post427.jpg",
+    "caption": "#427_tricky_job\nالعناصر بتتبدل مكانها بعد الترتيب؟\nFLUTTER\nتوثيق Flutter بيقول إن الـ keys بتعرّف العنصر لما ترتيب الليستة يتغيّر، فالحالة بتفضل مع العنصر مش مع المكان (api.flutter.dev/flutter/foundation/ValueKey-class.html).\nالحل: ValueKey(id) على كل عنصر.\nبتحط keys؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post428",
+    "tag": "#428_tricky_job",
+    "topic": "PYTHON",
+    "date": "الجمعة 22 يناير · 12:00 ظهرًا",
+    "video": "videos/post428.mp4",
+    "poster": "videos/post428.jpg",
+    "caption": "#428_tricky_job\nالطلبات بتستنى بعض ليه؟\nPYTHON\nتوثيق Python بيقول إن asyncio.gather بتشغّل الـ awaitables في نفس الوقت وبترجّع النتايج بترتيبها (docs.python.org/3/library/asyncio-task.html#asyncio.gather).\nالحل: gather بدل loop بـ await.\nبتستخدم gather؟\n#Neo #tricky_job #Python #Async #Performance"
+  },
+  {
+    "id": "post429",
+    "tag": "#429_tricky_job",
+    "topic": "SQL",
+    "date": "السبت 23 يناير · 12:00 ظهرًا",
+    "video": "videos/post429.mp4",
+    "poster": "videos/post429.jpg",
+    "caption": "#429_tricky_job\nالـ NULL بيضيّع الصف في الشرط؟\nSQL\nتوثيق PostgreSQL بيقول إن COALESCE بترجّع أول قيمة مش NULL، وده بيخلي المقارنة تشمل الصفوف اللي فيها NULL (postgresql.org/docs/current/functions-conditional.html#FUNCTIONS-COALESCE-NVL-IFNULL).\nالحل: COALESCE في الشرط أو IS NOT NULL.\nوقعت في دي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post430",
+    "tag": "#430_tricky_job",
+    "topic": "CSS",
+    "date": "الأحد 24 يناير · 12:00 ظهرًا",
+    "video": "videos/post430.mp4",
+    "poster": "videos/post430.jpg",
+    "caption": "#430_tricky_job\nالـ sticky مش بيلزق؟\nCSS\nMDN بيشرح إن position: sticky بيلزق جوه أقرب حاوية ليها scroll، فلو الأب فيه overflow: hidden الالتصاق بيتلغي (developer.mozilla.org/en-US/docs/Web/CSS/position).\nالحل: شيل overflow: hidden من الأب.\nحصلت معاك؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post431",
+    "tag": "#431_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الاثنين 25 يناير · 12:00 ظهرًا",
+    "video": "videos/post431.mp4",
+    "poster": "videos/post431.jpg",
+    "caption": "#431_tricky_job\nالترتيب بيطلع غلط للأرقام؟\nJAVASCRIPT\nMDN بيشرح إن sort من غير دالة مقارنة بتحوّل العناصر لنصوص وبتقارنها أبجدياً، فالترتيب الرقمي بيطلع غلط (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort).\nالحل: sort((a, b) => a - b) للأرقام.\nجربتها؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post432",
+    "tag": "#432_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 26 يناير · 12:00 ظهرًا",
+    "video": "videos/post432.mp4",
+    "poster": "videos/post432.jpg",
+    "caption": "#432_tricky_job\nsetState بعد ما الشاشة اتقفلت؟\nFLUTTER\nتوثيق Flutter بيقول إن setState بعد dispose بيرمي خطأ، فلازم تتأكد من mounted بعد أي await قبل تحديث الحالة (api.flutter.dev/flutter/widgets/State/mounted.html).\nالحل: if (!mounted) return بعد الـ await.\nبتعمل التشييك؟\n#Neo #tricky_job #Flutter #FlutterDev #Debug"
+  },
+  {
+    "id": "post433",
+    "tag": "#433_tricky_job",
+    "topic": "GIT",
+    "date": "الأربعاء 27 يناير · 12:00 ظهرًا",
+    "video": "videos/post433.mp4",
+    "poster": "videos/post433.jpg",
+    "caption": "#433_tricky_job\nالملف لسه ظاهر بعد .gitignore؟\nGIT\nتوثيق Git بيقول إن .gitignore بتأثر على الملفات غير المتتبَّعة بس، فلو الملف متتبَّع لازم يتشال من الفهرس بـ git rm --cached (git-scm.com/docs/gitignore).\nالحل: git rm --cached للملف المتتبَّع.\nحصلت معاك؟\n#Neo #tricky_job #Git #VersionControl #Security"
+  },
+  {
+    "id": "post434",
+    "tag": "#434_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 28 يناير · 12:00 ظهرًا",
+    "video": "videos/post434.mp4",
+    "poster": "videos/post434.jpg",
+    "caption": "#434_tricky_job\nبتنسى تقفل الملف؟\nPYTHON\nتوثيق Python بيقول إن with بتضمن إن الملف يتقفل حتى لو حصل خطأ جوه البلوك (docs.python.org/3/reference/compound_stmts.html#the-with-statement).\nالحل: with open(...) بدل open ثم close.\nبتستخدم with؟\n#Neo #tricky_job #Python #LearnPython #CleanCode"
   }
 ];
