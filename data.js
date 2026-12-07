@@ -4024,5 +4024,131 @@ const POSTS = [
     "video": "videos/post448.mp4",
     "poster": "videos/post448.jpg",
     "caption": "#448_tricky_job\nالعرض بيطلع أكبر من اللي حسبته؟\nCSS\nMDN بيشرح إن box-sizing: border-box بتخلي العرض يشمل البادينج والحدود، فالعنصر بيفضل بنفس العرض المكتوب (developer.mozilla.org/en-US/docs/Web/CSS/box-sizing).\nالحل: box-sizing: border-box على الكل.\nبتستخدمها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post449",
+    "tag": "#449_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 12 فبراير · 12:00 ظهرًا",
+    "video": "videos/post449.mp4",
+    "poster": "videos/post449.jpg",
+    "caption": "#449_tricky_job\nالـ ListView جوه Column مش بيظهر؟\nFLUTTER\nتوثيق Flutter بيقول إن الـ ListView محتاجة طول محدد، وجوه Column الطول غير محدود، فالـ Expanded بتديها المساحة الباقية (api.flutter.dev/flutter/widgets/Expanded-class.html).\nالحل: Expanded حوالين الليستة.\nحصلت معاك؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post450",
+    "tag": "#450_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 13 فبراير · 12:00 ظهرًا",
+    "video": "videos/post450.mp4",
+    "poster": "videos/post450.jpg",
+    "caption": "#450_tricky_job\nالوقت بيطلع غلط على السيرفر؟\nPYTHON\nتوثيق Python بيقول إن utcnow بترجّع وقت بلا tzinfo وده اتشال في 3.12، والبديل now(timezone.utc) اللي بيرجّع وقت واعي بالمنطقة (docs.python.org/3/library/datetime.html#datetime.datetime.utcnow).\nالحل: now(timezone.utc) في كل مكان.\nبتستخدم إيه؟\n#Neo #tricky_job #Python #Backend #Debug"
+  },
+  {
+    "id": "post451",
+    "tag": "#451_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 14 فبراير · 12:00 ظهرًا",
+    "video": "videos/post451.mp4",
+    "poster": "videos/post451.jpg",
+    "caption": "#451_tricky_job\nأول صف بيختلف كل مرة؟\nSQL\nتوثيق PostgreSQL بيقول إن LIMIT من غير ORDER BY بترجّع صفوف بأي ترتيب، فمفيش ضمان إنها نفس الصفوف كل مرة (postgresql.org/docs/current/queries-limit.html).\nالحل: ORDER BY قبل LIMIT دايماً.\nبتكتب ORDER BY؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post452",
+    "tag": "#452_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 15 فبراير · 12:00 ظهرًا",
+    "video": "videos/post452.mp4",
+    "poster": "videos/post452.jpg",
+    "caption": "#452_tricky_job\nبتنسى تعمل فرع جديد؟\nGIT\nتوثيق Git بيقول إن git switch -c بتنشئ الفرع وتنقلك له في خطوة واحدة، وهي البديل الأوضح من checkout (git-scm.com/docs/git-switch).\nالحل: switch -c بدل branch ثم checkout.\nبتستخدم switch؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post453",
+    "tag": "#453_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 16 فبراير · 12:00 ظهرًا",
+    "video": "videos/post453.mp4",
+    "poster": "videos/post453.jpg",
+    "caption": "#453_tricky_job\nالقسم بيطلع أطول من شاشة الموبايل؟\nCSS\nMDN بيشرح إن 100vh بيتحسب على أكبر ارتفاع للمنفذ، أما dvh فبيتغير مع شريط المتصفح الظاهر، فالمحتوى بيفضل جوه الشاشة (developer.mozilla.org/en-US/docs/Web/CSS/length).\nالحل: 100dvh بدل 100vh على الموبايل.\nحصلت معاك؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post454",
+    "tag": "#454_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 17 فبراير · 12:00 ظهرًا",
+    "video": "videos/post454.mp4",
+    "poster": "videos/post454.jpg",
+    "caption": "#454_tricky_job\nالمقارنة بترجّع true غلط؟\nJAVASCRIPT\nMDN بيشرح إن == بتحوّل النوعين قبل المقارنة، أما === فبتقارن النوع والقيمة مع بعض من غير تحويل (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality).\nالحل: === في كل مقارنة.\nبتستخدم ==؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post455",
+    "tag": "#455_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 18 فبراير · 12:00 ظهرًا",
+    "video": "videos/post455.mp4",
+    "poster": "videos/post455.jpg",
+    "caption": "#455_tricky_job\nتجميع النص في لوب بطيء؟\nPYTHON\nتوثيق Python بيقول إن النصوص ثابتة، فكل + بيعمل نص جديد، وstr.join بتجمعهم في عملية واحدة (docs.python.org/3/library/stdtypes.html#str.join).\nالحل: join بدل + جوه اللوب.\nبتستخدم join؟\n#Neo #tricky_job #Python #LearnPython #Performance"
+  },
+  {
+    "id": "post456",
+    "tag": "#456_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 19 فبراير · 12:00 ظهرًا",
+    "video": "videos/post456.mp4",
+    "poster": "videos/post456.jpg",
+    "caption": "#456_tricky_job\nالصور بتاكل الذاكرة؟\nFLUTTER\nتوثيق Flutter بيقول إن cacheWidth بتخلي الصورة تتفك بحجم أصغر قبل ما تتعرض، فبتوفر ذاكرة في الليستات (api.flutter.dev/flutter/widgets/Image/Image.network.html).\nالحل: cacheWidth بحجم العرض الفعلي.\nبتحددها؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post457",
+    "tag": "#457_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 20 فبراير · 12:00 ظهرًا",
+    "video": "videos/post457.mp4",
+    "poster": "videos/post457.jpg",
+    "caption": "#457_tricky_job\nالـ z-index مش شغال؟\nCSS\nMDN بيشرح إن z-index بتأثر على العناصر اللي ليها position غير static، أو عناصر flex وgrid، فمن غير position مالهاش تأثير (developer.mozilla.org/en-US/docs/Web/CSS/z-index).\nالحل: position قبل z-index.\nوقعت في دي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post458",
+    "tag": "#458_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأحد 21 فبراير · 12:00 ظهرًا",
+    "video": "videos/post458.mp4",
+    "poster": "videos/post458.jpg",
+    "caption": "#458_tricky_job\nالاستبدال بيشتغل على أول واحد بس؟\nJAVASCRIPT\nMDN بيشرح إن replace بتبدّل أول مطابقة لما يكون النمط نص، وreplaceAll بتبدّل كل المطابقات (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replaceAll).\nالحل: replaceAll بدل replace.\nكنت فاكرها كده؟\n#Neo #tricky_job #JavaScript #WebDev #Debug"
+  },
+  {
+    "id": "post459",
+    "tag": "#459_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 22 فبراير · 12:00 ظهرًا",
+    "video": "videos/post459.mp4",
+    "poster": "videos/post459.jpg",
+    "caption": "#459_tricky_job\nالإعدادات ناقصة على السيرفر؟\nPYTHON\nتوثيق Python بيقول إن os.environ.get بترجّع None أو القيمة الافتراضية لو المتغير مش موجود، بدل ما ترمي KeyError (docs.python.org/3/library/os.html#os.environ).\nالحل: environ.get وبعدها تشييك واضح.\nبتعمل إيه؟\n#Neo #tricky_job #Python #Backend #DevOps"
+  },
+  {
+    "id": "post460",
+    "tag": "#460_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 23 فبراير · 12:00 ظهرًا",
+    "video": "videos/post460.mp4",
+    "poster": "videos/post460.jpg",
+    "caption": "#460_tricky_job\nالـ clone بياخد وقت طويل؟\nGIT\nتوثيق Git بيقول إن --depth بيعمل shallow clone بيجيب عدد محدود من الـ commits بدل التاريخ كله (git-scm.com/docs/git-clone).\nالحل: --depth 1 في الـ CI.\nبتستخدمها؟\n#Neo #tricky_job #Git #CI #DevOps"
+  },
+  {
+    "id": "post461",
+    "tag": "#461_tricky_job",
+    "topic": "CSS",
+    "date": "الأربعاء 24 فبراير · 12:00 ظهرًا",
+    "video": "videos/post461.mp4",
+    "poster": "videos/post461.jpg",
+    "caption": "#461_tricky_job\nالـ blur مش باين؟\nCSS\nMDN بيشرح إن backdrop-filter بيفلتر اللي ورا العنصر، فلو الخلفية مصمتة مفيش حاجة تتفلتر (developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter).\nالحل: خلفية شفافة تحت الـ blur.\nجربتها؟\n#Neo #tricky_job #CSS #UI #Frontend"
+  },
+  {
+    "id": "post462",
+    "tag": "#462_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 25 فبراير · 12:00 ظهرًا",
+    "video": "videos/post462.mp4",
+    "poster": "videos/post462.jpg",
+    "caption": "#462_tricky_job\nالتقريب بيطلع لنص اللي فوق؟\nPYTHON\nتوثيق Python بيقول إن round بتقرّب للنص الزوجي عند التعادل، وده بيخلي 2.5 تبقى 2 مش 3 (docs.python.org/3/library/functions.html#round).\nالحل: Decimal مع ROUND_HALF_UP للفلوس.\nكنت متوقع إيه؟\n#Neo #tricky_job #Python #Money #Debug"
   }
 ];
