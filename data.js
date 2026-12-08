@@ -4402,5 +4402,131 @@ const POSTS = [
     "video": "videos/post490.mp4",
     "poster": "videos/post490.jpg",
     "caption": "#490_tricky_job\nالتنظيف مش بيحصل لو الكود فشل؟\nJAVASCRIPT\nMDN بيشرح إن finally بيتنفذ سواء الـ try نجح أو رمى خطأ، فهو المكان الصح للتنظيف (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch).\nالحل: finally للتنظيف.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #CleanCode #Async"
+  },
+{
+    "id": "post491",
+    "tag": "#491_tricky_job",
+    "topic": "CSS",
+    "date": "الجمعة 26 مارس · 12:00 ظهرًا",
+    "video": "videos/post491.mp4",
+    "poster": "videos/post491.jpg",
+    "caption": "#491_tricky_job\nالخط بيختفي أول ما الصفحة تفتح؟\nCSS\nMDN بيشرح إن font-display: swap بتخلي المتصفح يعرض نص بخط بديل على طول ويبدّله لما الخط يتحمّل، بدل ما يخفي النص (developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display).\nالحل: font-display: swap في @font-face.\nبتستخدمها؟\n#Neo #tricky_job #CSS #Performance #Frontend"
+  },
+  {
+    "id": "post492",
+    "tag": "#492_tricky_job",
+    "topic": "CSS",
+    "date": "السبت 27 مارس · 12:00 ظهرًا",
+    "video": "videos/post492.mp4",
+    "poster": "videos/post492.jpg",
+    "caption": "#492_tricky_job\nالصفحة بتنتط وأنت بتقرا؟\nCSS\nMDN بيشرح إن تحديد width وheight للصورة بيخلي المتصفح يحجز مساحتها قبل التحميل، فالمحتوى مش بيتزحزح، وloading=lazy بيأجل تحميل اللي بره الشاشة (developer.mozilla.org/en-US/docs/Web/HTML/Element/img).\nالحل: width وheight مع loading=lazy.\nبتحدد الأبعاد؟\n#Neo #tricky_job #CSS #Performance #Frontend"
+  },
+  {
+    "id": "post493",
+    "tag": "#493_tricky_job",
+    "topic": "CSS",
+    "date": "الأحد 28 مارس · 12:00 ظهرًا",
+    "video": "videos/post493.mp4",
+    "poster": "videos/post493.jpg",
+    "caption": "#493_tricky_job\nالصورة الكبيرة بتنزل على الموبايل؟\nCSS\nMDN بيشرح إن srcset بتدي المتصفح أكتر من مقاس للصورة، وsizes بتقول له عرض الصورة على الشاشة، فهو بيختار الأنسب (developer.mozilla.org/en-US/docs/Web/HTML/Element/img).\nالحل: srcset مع sizes بدل ملف واحد.\nبتستخدمها؟\n#Neo #tricky_job #CSS #Performance #Frontend"
+  },
+  {
+    "id": "post494",
+    "tag": "#494_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 29 مارس · 12:00 ظهرًا",
+    "video": "videos/post494.mp4",
+    "poster": "videos/post494.jpg",
+    "caption": "#494_tricky_job\nبتعمل توكن بـ random؟\nPYTHON\nتوثيق Python بيقول إن موديول secrets مخصص للأمان وبستخدم مولّد أرقام عشوائية آمن، أما random فمش مناسب للتوكينات (docs.python.org/3/library/secrets.html).\nالحل: secrets بدل random للتوكينات.\nبتستخدم إيه؟\n#Neo #tricky_job #Python #Security #Backend"
+  },
+  {
+    "id": "post495",
+    "tag": "#495_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الثلاثاء 30 مارس · 12:00 ظهرًا",
+    "video": "videos/post495.mp4",
+    "poster": "videos/post495.jpg",
+    "caption": "#495_tricky_job\nالمفاتيح بتترتب غلط في الأوبجيكت؟\nJAVASCRIPT\nMDN بيشرح إن مفاتيح الأوبجيكت الرقمية بتترتب تصاعدياً، أما Map فبتحفظ ترتيب الإدخال وبتقبل أي نوع مفتاح (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map).\nالحل: Map لو الترتيب مهم.\nبتستخدم إيه؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post496",
+    "tag": "#496_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 31 مارس · 12:00 ظهرًا",
+    "video": "videos/post496.mp4",
+    "poster": "videos/post496.jpg",
+    "caption": "#496_tricky_job\nبتعمل id بالتاريخ؟\nJAVASCRIPT\nMDN بيشرح إن crypto.randomUUID بترجّع معرّف فريد من نوعه بصيغة UUID v4، وده أنسب من الطابع الزمني اللي ممكن يتكرر (developer.mozilla.org/en-US/docs/Web/API/Crypto/randomUUID).\nالحل: randomUUID بدل التاريخ.\nبتعمل id إزاي؟\n#Neo #tricky_job #JavaScript #WebDev #Debug"
+  },
+  {
+    "id": "post497",
+    "tag": "#497_tricky_job",
+    "topic": "CSS",
+    "date": "الخميس 1 أبريل · 12:00 ظهرًا",
+    "video": "videos/post497.mp4",
+    "poster": "videos/post497.jpg",
+    "caption": "#497_tricky_job\nالصفحة بتترجرج وأنت بتسكرول؟\nCSS\nMDN بيشرح إن contain: content بتعزل العنصر عن بقية الصفحة في الليّاوت والرسم، فأي تغيير جواه مش بيعيد حساب الصفحة كلها (developer.mozilla.org/en-US/docs/Web/CSS/contain).\nالحل: contain: content على الكروت.\nجربتها؟\n#Neo #tricky_job #CSS #Performance #Frontend"
+  },
+  {
+    "id": "post498",
+    "tag": "#498_tricky_job",
+    "topic": "PYTHON",
+    "date": "الجمعة 2 أبريل · 12:00 ظهرًا",
+    "video": "videos/post498.mp4",
+    "poster": "videos/post498.jpg",
+    "caption": "#498_tricky_job\nبتقص النص بإيدك؟\nPYTHON\nتوثيق Python بيقول إن textwrap.fill بتلف النص عند حدود الكلمات حسب العرض اللي بتحدده، بدل القص عند رقم ثابت (docs.python.org/3/library/textwrap.html).\nالحل: textwrap.fill بدل القص.\nبتستخدمها؟\n#Neo #tricky_job #Python #CleanCode #Backend"
+  },
+  {
+    "id": "post499",
+    "tag": "#499_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 3 أبريل · 12:00 ظهرًا",
+    "video": "videos/post499.mp4",
+    "poster": "videos/post499.jpg",
+    "caption": "#499_tricky_job\nنسخ الملف بيضيّع التاريخ؟\nPYTHON\nتوثيق Python بيقول إن shutil.copy2 بتنسخ الملف مع بياناته الوصفية زي وقت التعديل والصلاحيات، أما copy فبتنسخ المحتوى والصلاحيات بس (docs.python.org/3/library/shutil.html).\nالحل: copy2 بدل copy.\nبتستخدم إيه؟\n#Neo #tricky_job #Python #DevOps #CleanCode"
+  },
+  {
+    "id": "post500",
+    "tag": "#500_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأحد 4 أبريل · 12:00 ظهرًا",
+    "video": "videos/post500.mp4",
+    "poster": "videos/post500.jpg",
+    "caption": "#500_tricky_job\nرسالة الخطأ مش بتظهر غير بعد الإرسال؟\nFLUTTER\nتوثيق Flutter بيقول إن autovalidateMode.onUserInteraction بتخلي الفحص يشتغل بعد ما المستخدم يتفاعل مع الحقل، بدل ما يستنى الإرسال (api.flutter.dev/flutter/widgets/AutovalidateMode.html).\nالحل: onUserInteraction في الفورم.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post501",
+    "tag": "#501_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 5 أبريل · 12:00 ظهرًا",
+    "video": "videos/post501.mp4",
+    "poster": "videos/post501.jpg",
+    "caption": "#501_tricky_job\nالرقم بيطلع بكسور كتير؟\nPYTHON\nتوثيق Python بيقول إن الـ format spec بعد النقطتين بيتحكم في عدد الخانات العشرية، زي :.2f اللي بتعرض خانتين (docs.python.org/3/library/string.html#format-specification-mini-language).\nالحل: :.2f للفلوس.\nبتستخدمها؟\n#Neo #tricky_job #Python #Money #CleanCode"
+  },
+  {
+    "id": "post502",
+    "tag": "#502_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الثلاثاء 6 أبريل · 12:00 ظهرًا",
+    "video": "videos/post502.mp4",
+    "poster": "videos/post502.jpg",
+    "caption": "#502_tricky_job\nالسكرول بيتلخبط وانت بتسحب؟\nJAVASCRIPT\nMDN بيشرح إن passive: true بتقول للمتصفح إن الـ listener مش هيمنع السلوك الافتراضي، فبيبدأ السكرول على طول بدل ما يستنى الكود (developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener).\nالحل: passive: true على scroll وtouch.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #Performance #Frontend"
+  },
+  {
+    "id": "post503",
+    "tag": "#503_tricky_job",
+    "topic": "CSS",
+    "date": "الأربعاء 7 أبريل · 12:00 ظهرًا",
+    "video": "videos/post503.mp4",
+    "poster": "videos/post503.jpg",
+    "caption": "#503_tricky_job\nالكارت عريض على الموبايل؟\nCSS\nMDN بيشرح إن min() بترجّع أصغر قيمة من اللي بتديها، فـ min(400px, 100%) بتملأ الشاشة على الموبايل وتقف عند 400 على الشاشات الكبيرة (developer.mozilla.org/en-US/docs/Web/CSS/min).\nالحل: min(400px, 100%) بدل عرض ثابت.\nبتستخدمها؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post504",
+    "tag": "#504_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الخميس 8 أبريل · 12:00 ظهرًا",
+    "video": "videos/post504.mp4",
+    "poster": "videos/post504.jpg",
+    "caption": "#504_tricky_job\nالليستة فيها تكرار؟\nJAVASCRIPT\nMDN بيشرح إن Set بتحتفظ بقيمة واحدة لكل عنصر، فتحويل الليستة لـ Set وبعدين فردها بيرجّع القيم الفريدة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set).\nالحل: [...new Set(items)] للتفريد.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
   }
 ];
