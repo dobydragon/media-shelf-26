@@ -6292,5 +6292,131 @@ const POSTS = [
     "video": "videos/post700.mp4",
     "poster": "videos/post700.jpg",
     "caption": "#700_tricky_job\nمعرف فريد من غير تنسيق؟\nPYTHON\nتوثيق Python بيقول إن uuid4 بتولد معرف عشوائي من 128 بت (docs.python.org/3/library/uuid.html#uuid.uuid4).\nالحل: uuid4 بدل العدادات.\nبتعمل المعرفات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post701",
+    "tag": "#701_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 22 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post701.mp4",
+    "poster": "videos/post701.jpg",
+    "caption": "#701_tricky_job\nأيقونة تلف حوالين نفسها؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedRotation بتاخد عدد اللفات في turns وبتعمل انتقال عليه (api.flutter.dev/flutter/widgets/AnimatedRotation-class.html).\nالحل: AnimatedRotation مع turns.\nبتعمل الدوران إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post702",
+    "tag": "#702_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 23 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post702.mp4",
+    "poster": "videos/post702.jpg",
+    "caption": "#702_tricky_job\nبتفتح مية طلب مرة واحدة؟\nPYTHON\nتوثيق Python بيقول إن Semaphore بيحدد عدد المهام اللي بتشتغل في نفس الوقت (docs.python.org/3/library/asyncio-sync.html#asyncio.Semaphore).\nالحل: Semaphore حوالين الطلبات.\nبتحدد التزامن إزاي؟\n#Neo #tricky_job #Python #PythonTips #Async"
+  },
+  {
+    "id": "post703",
+    "tag": "#703_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 24 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post703.mp4",
+    "poster": "videos/post703.jpg",
+    "caption": "#703_tricky_job\nفهرس على الجدول كله ومش مستخدم؟\nSQL\nتوثيق PostgreSQL بيقول إن الفهرس الجزئي بيتحفظ على الصفوف اللي بتحقق شرط WHERE بس (postgresql.org/docs/current/indexes-partial.html).\nالحل: Partial index بـ WHERE.\nبتعمل فهارس أصغر إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post704",
+    "tag": "#704_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 25 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post704.mp4",
+    "poster": "videos/post704.jpg",
+    "caption": "#704_tricky_job\nكوميت غلط وعايز تعدل من غير ما تضيع الشغل؟\nGIT\nتوثيق Git بيقول إن reset --soft بيرجع الـ HEAD ويسيب التعديلات في منطقة التجهيز (git-scm.com/docs/git-reset).\nالحل: reset --soft بدل --hard.\nبترجع عن الكوميت إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post705",
+    "tag": "#705_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 26 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post705.mp4",
+    "poster": "videos/post705.jpg",
+    "caption": "#705_tricky_job\nطبقة فوق الصورة بتاخد الدوس؟\nFLUTTER\nتوثيق Flutter بيقول إن IgnorePointer بتخلي الابن مش قابل للإيماءات وقت ما ignoring شغالة (api.flutter.dev/flutter/widgets/IgnorePointer-class.html).\nالحل: IgnorePointer على الطبقة.\nبتتحكم في الدوس إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post706",
+    "tag": "#706_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 27 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post706.mp4",
+    "poster": "videos/post706.jpg",
+    "caption": "#706_tricky_job\nحساب الفلوس بيطلع كسور غريبة؟\nPYTHON\nتوثيق Python بيقول إن Decimal بتشتغل بالتدوير العشري وبتقبل دقة وتقريب محددين (docs.python.org/3/library/decimal.html).\nالحل: Decimal بدل float.\nبتعمل حسابات مالية إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post707",
+    "tag": "#707_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 28 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post707.mp4",
+    "poster": "videos/post707.jpg",
+    "caption": "#707_tricky_job\nجدول بيكبر ومحدش بيقدر يحذف؟\nSQL\nتوثيق PostgreSQL بيقول إن التقسيم بيخلي الجدول مجموعة partitions والمخطط بيقص اللي محتاجه بس (postgresql.org/docs/current/ddl-partitioning.html).\nالحل: PARTITION BY RANGE.\nبتقسم الجداول إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post708",
+    "tag": "#708_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 29 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post708.mp4",
+    "poster": "videos/post708.jpg",
+    "caption": "#708_tricky_job\nأنهي نسخة دي بالظبط؟\nGIT\nتوثيق Git بيقول إن describe بيدور على أقرب tag ويضيف عدد الكوميتات والهاش المختصر (git-scm.com/docs/git-describe).\nالحل: describe --tags.\nبتعمل إصداراتك إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post709",
+    "tag": "#709_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 30 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post709.mp4",
+    "poster": "videos/post709.jpg",
+    "caption": "#709_tricky_job\nالكارت بيفتح بقفزة؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedSize بتحرك الحجم لما الابن يتغير (api.flutter.dev/flutter/widgets/AnimatedSize-class.html).\nالحل: AnimatedSize حوالين المحتوى.\nبتظبط الأحجام إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post710",
+    "tag": "#710_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 31 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post710.mp4",
+    "poster": "videos/post710.jpg",
+    "caption": "#710_tricky_job\nprint في كل حتة؟\nPYTHON\nتوثيق Python بيقول إن getLogger بترجع logger باسم الموديول وبتجمعه في التسلسل الهرمي (docs.python.org/3/library/logging.html#logging.getLogger).\nالحل: logging بدل print.\nبتسجل الأخطاء إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post711",
+    "tag": "#711_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 1 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post711.mp4",
+    "poster": "videos/post711.jpg",
+    "caption": "#711_tricky_job\nفهارس كتير ومحدش عارف نافع مين؟\nSQL\nتوثيق PostgreSQL بيقول إن pg_stat_all_indexes بيعرض عدد مرات قراءة كل فهرس والصفوف اللي رجعها (postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-ALL-INDEXES-VIEW).\nالحل: راجع idx_scan واحذف الميت.\nبتراجع الفهارس إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post712",
+    "tag": "#712_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 2 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post712.mp4",
+    "poster": "videos/post712.jpg",
+    "caption": "#712_tricky_job\nشغل مؤقت مسيف ونسيته؟\nGIT\nتوثيق Git بيقول إن stash list بيعرض النسخ المحفوظة بمراجع زي stash@{0} (git-scm.com/docs/git-stash).\nالحل: stash list قبل ما تنسى.\nبتدير الشغل المؤقت إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post713",
+    "tag": "#713_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 3 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post713.mp4",
+    "poster": "videos/post713.jpg",
+    "caption": "#713_tricky_job\nتنبيه بيطلع فجأة؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedSlide بتاخد offset كنسبة من حجم الابن (api.flutter.dev/flutter/widgets/AnimatedSlide-class.html).\nالحل: AnimatedSlide للتنبيه.\nبتعمل الانزلاق إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post714",
+    "tag": "#714_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 4 نوفمبر · 12:00 ظهرًا",
+    "video": "videos/post714.mp4",
+    "poster": "videos/post714.jpg",
+    "caption": "#714_tricky_job\nالتحقق بيقبل حروف زيادة؟\nPYTHON\nتوثيق Python بيقول إن fullmatch بتطابق النمط مع النص كله من الأول للآخر (docs.python.org/3/library/re.html#re.fullmatch).\nالحل: fullmatch بدل search.\nبتتحقق من النصوص إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
