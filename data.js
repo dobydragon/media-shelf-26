@@ -5536,5 +5536,131 @@ const POSTS = [
     "video": "videos/post616.mp4",
     "poster": "videos/post616.jpg",
     "caption": "#616_tricky_job\nقاموس بمفاتيح وقيم فاضية؟\nPYTHON\nتوثيق Python بيقول إن dict.fromkeys بتعمل قاموس من ليستة مفاتيح بقيمة واحدة لكلهم، والقيمة المترابطة بتتشترك (docs.python.org/3/library/stdtypes.html#dict.fromkeys).\nالحل: fromkeys للقيم الثابتة بس.\nبتعملها إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post617",
+    "tag": "#617_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 30 يوليو · 12:00 ظهرًا",
+    "video": "videos/post617.mp4",
+    "poster": "videos/post617.jpg",
+    "caption": "#617_tricky_job\nودجت عريض وودجت ياخد الباقي؟\nFLUTTER\nتوثيق Flutter بيقول إن Flexible بتدي الابن مساحة مرنة جوه Row أو Column، وflex بيحدد نصيبه، وExpanded بتفرض أكبر مساحة (api.flutter.dev/flutter/widgets/Flexible-class.html).\nالحل: Flexible بدل العرض الثابت.\nبتوزع المساحات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post618",
+    "tag": "#618_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 31 يوليو · 12:00 ظهرًا",
+    "video": "videos/post618.mp4",
+    "poster": "videos/post618.jpg",
+    "caption": "#618_tricky_job\nعايز تلف وتعيد من الأول؟\nPYTHON\nتوثيق Python بيقول إن itertools.cycle بتخزن العناصر وبترجعها من الأول لما تخلص، فبتولد للأبد (docs.python.org/3/library/itertools.html#itertools.cycle).\nالحل: cycle بدل حساب المؤشر.\nبتعمل التوزيع إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post619",
+    "tag": "#619_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 1 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post619.mp4",
+    "poster": "videos/post619.jpg",
+    "caption": "#619_tricky_job\nعملية لازم تشتغل مرة واحدة؟\nSQL\nتوثيق PostgreSQL بيقول إن advisory locks مش مربوطة بجدول، انت بتحدد المفتاح، والجلسة التانية بتستنى أو تفشل حسب الدالة (postgresql.org/docs/current/explicit-locking.html).\nالحل: pg_try_advisory_lock للتنسيق.\nبتنسق بين النسخ إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post620",
+    "tag": "#620_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 2 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post620.mp4",
+    "poster": "videos/post620.jpg",
+    "caption": "#620_tricky_job\nكود مشترك بين كذا ريبو؟\nGIT\nتوثيق Git بيقول إن submodule بيسجل مسار وكوميت من ريبو تاني، فالمشروع بيعرف النسخة اللي بيستخدمها (git-scm.com/docs/git-submodule).\nالحل: submodule بدل نسخ المجلد.\nبتشارك الكود إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post621",
+    "tag": "#621_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 3 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post621.mp4",
+    "poster": "videos/post621.jpg",
+    "caption": "#621_tricky_job\nعايز مسافة مرنة بين عنصرين؟\nFLUTTER\nتوثيق Flutter بيقول إن Spacer بياخد المساحة الفاضية في Row أو Column وبيوزعها حسب flex (api.flutter.dev/flutter/widgets/Spacer-class.html).\nالحل: Spacer بدل المسافة الثابتة.\nبتعمل المسافات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post622",
+    "tag": "#622_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 4 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post622.mp4",
+    "poster": "videos/post622.jpg",
+    "caption": "#622_tricky_job\nعايز تقسم ليستة لمجموعات؟\nPYTHON\nتوثيق Python بيقول إن itertools.batched بتاخد iterable وحجم وبترجع tuples، وآخر مجموعة ممكن تبقى أصغر (docs.python.org/3/library/itertools.html#itertools.batched).\nالحل: batched بدل الشرائح.\nبتقسم الداتا إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post623",
+    "tag": "#623_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 5 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post623.mp4",
+    "poster": "videos/post623.jpg",
+    "caption": "#623_tricky_job\nالجدول بيكبر والمساحة مش راجعة؟\nSQL\nتوثيق PostgreSQL بيقول إن التحديث والحذف بيسيبوا نسخ قديمة، والتنضيف بيرجع المساحة للجدول مش للسيستم، فالحجم بيكبر (postgresql.org/docs/current/routine-vacuuming.html).\nالحل: قيس n_dead_tup قبل أي حكم.\nبتتابع الحجم إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post624",
+    "tag": "#624_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 6 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post624.mp4",
+    "poster": "videos/post624.jpg",
+    "caption": "#624_tricky_job\nعايز تنقل ريبو من غير شبكة؟\nGIT\nتوثيق Git بيقول إن bundle بتحزم الكائنات والمراجع في ملف واحد، وبتعمله clone أو fetch زي أي ريموت (git-scm.com/docs/git-bundle).\nالحل: bundle بدل نسخ .git.\nبتعمل النسخ إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post625",
+    "tag": "#625_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 7 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post625.mp4",
+    "poster": "videos/post625.jpg",
+    "caption": "#625_tricky_job\nعناصر كتير وعايزهم يلفوا؟\nFLUTTER\nتوثيق Flutter بيقول إن Wrap بتحط الأبناء في سطر وتنقل للي بعده لما المساحة تخلص، وspacing وrunSpacing للفواصل (api.flutter.dev/flutter/widgets/Wrap-class.html).\nالحل: Wrap بدل Row.\nبتعمل التخطيط إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post626",
+    "tag": "#626_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 8 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post626.mp4",
+    "poster": "videos/post626.jpg",
+    "caption": "#626_tricky_job\nبتعمل compile للنمط كل مرة؟\nPYTHON\nتوثيق Python بيقول إن re.compile بتبني كائن النمط مرة واحدة، وبيستخدم في search وmatch من غير إعادة تحليل (docs.python.org/3/library/re.html#re.compile).\nالحل: compile بره الحلقة.\nبتستخدم النمط إزاي؟\n#Neo #tricky_job #Python #PythonTips #Performance"
+  },
+  {
+    "id": "post627",
+    "tag": "#627_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 9 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post627.mp4",
+    "poster": "videos/post627.jpg",
+    "caption": "#627_tricky_job\nقيود بتوقف الترتيب الصح؟\nSQL\nتوثيق PostgreSQL بيقول إن القيد لو DEFERRABLE INITIALLY DEFERRED بيتحقق في آخر الترانزاكشن بدل كل جملة (postgresql.org/docs/current/sql-set-constraints.html).\nالحل: DEFERRABLE على القيد.\nبتظبط القيود إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post628",
+    "tag": "#628_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 10 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post628.mp4",
+    "poster": "videos/post628.jpg",
+    "caption": "#628_tricky_job\nبتفصل نص عند علامة؟\nPYTHON\nتوثيق Python بيقول إن str.partition بترجع اللي قبل العلامة والعلامة واللي بعدها، ولو العلامة مش موجودة بترجع النص وجزئين فاضيين (docs.python.org/3/library/stdtypes.html#str.partition).\nالحل: partition بدل split.\nبتفصل النصوص إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post629",
+    "tag": "#629_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 11 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post629.mp4",
+    "poster": "videos/post629.jpg",
+    "caption": "#629_tricky_job\nعايز العنصر يدخل من الجنب؟\nFLUTTER\nتوثيق Flutter بيقول إن SlideTransition بتطبق إزاحة على الابن حسب Animation، وبتتظبط بـ Tween من Offset (api.flutter.dev/flutter/widgets/SlideTransition-class.html).\nالحل: SlideTransition مع Tween.\nبتعمل الانتقالات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post630",
+    "tag": "#630_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 12 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post630.mp4",
+    "poster": "videos/post630.jpg",
+    "caption": "#630_tricky_job\nملف مؤقت جوه الكود؟\nPYTHON\nتوثيق Python بيقول إن tempfile.NamedTemporaryFile بتعمل ملف باسم فريد وبتحذفه لما تقفل، وdelete=False بتسيبه (docs.python.org/3/library/tempfile.html#tempfile.NamedTemporaryFile).\nالحل: NamedTemporaryFile بدل اسم ثابت.\nبتتعامل مع المؤقت إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
