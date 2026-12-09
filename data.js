@@ -6166,5 +6166,131 @@ const POSTS = [
     "video": "videos/post686.mp4",
     "poster": "videos/post686.jpg",
     "caption": "#686_tricky_job\nمحتاج تعرف باراميترات دالة؟\nPYTHON\nتوثيق Python بيقول إن signature بترجع توقيع الدالة بباراميتراته وقيمه الافتراضية (docs.python.org/3/library/inspect.html#inspect.signature).\nالحل: signature بدل التحقق اليدوي.\nبتقرا التوقيعات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post687",
+    "tag": "#687_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 8 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post687.mp4",
+    "poster": "videos/post687.jpg",
+    "caption": "#687_tricky_job\nعنصر بيتحرك لمكان جديد؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedPositioned جوه Stack بتعمل انتقال بين القيم القديمة والجديدة (api.flutter.dev/flutter/widgets/AnimatedPositioned-class.html).\nالحل: AnimatedPositioned جوه Stack.\nبتعمل الحركة إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post688",
+    "tag": "#688_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 9 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post688.mp4",
+    "poster": "videos/post688.jpg",
+    "caption": "#688_tricky_job\nمهام async والأخطاء بتضيع؟\nPYTHON\nتوثيق Python بيقول إن TaskGroup بتشغل المهام مع بعض وبتجمع أخطائها في ExceptionGroup (docs.python.org/3/library/asyncio-task.html#task-groups).\nالحل: TaskGroup بدل gather.\nبتجمع المهام إزاي؟\n#Neo #tricky_job #Python #PythonTips #Async"
+  },
+  {
+    "id": "post689",
+    "tag": "#689_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 10 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post689.mp4",
+    "poster": "videos/post689.jpg",
+    "caption": "#689_tricky_job\nعمال بيكتسحوا نفس الصفوف؟\nSQL\nتوثيق PostgreSQL بيقول إن SKIP LOCKED بيتخطى الصفوف المقفولة بدل ما يستنى (postgresql.org/docs/current/sql-select.html#SQL-FOR-UPDATE-SHARE).\nالحل: FOR UPDATE SKIP LOCKED.\nبتوزع الشغل إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post690",
+    "tag": "#690_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 11 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post690.mp4",
+    "poster": "videos/post690.jpg",
+    "caption": "#690_tricky_job\nمين كتب السطر ده؟\nGIT\nتوثيق Git بيقول إن blame -L بتحدد مدى السطور اللي هتظهر (git-scm.com/docs/git-blame).\nالحل: blame -L للمدى.\nبتتتبع السطور إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post691",
+    "tag": "#691_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 12 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post691.mp4",
+    "poster": "videos/post691.jpg",
+    "caption": "#691_tricky_job\nزرار بيكبر لما تدوس عليه؟\nFLUTTER\nتوثيق Flutter بيقول إن ScaleTransition بتستخدم Animation<double> كمقياس للابن (api.flutter.dev/flutter/widgets/ScaleTransition-class.html).\nالحل: ScaleTransition مع controller.\nبتعمل التكبير إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post692",
+    "tag": "#692_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 13 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post692.mp4",
+    "poster": "videos/post692.jpg",
+    "caption": "#692_tricky_job\nكود تقيل بيوقف الحلقة؟\nPYTHON\nتوثيق Python بيقول إن asyncio.to_thread بتشغل الدالة في ثريد وبترجع النتيجة بشكل awaitable (docs.python.org/3/library/asyncio-task.html#asyncio.to_thread).\nالحل: to_thread للكود المتزامن.\nبتشغل الكود التقيل إزاي؟\n#Neo #tricky_job #Python #PythonTips #Async"
+  },
+  {
+    "id": "post693",
+    "tag": "#693_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 14 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post693.mp4",
+    "poster": "videos/post693.jpg",
+    "caption": "#693_tricky_job\nاستعلام بيعطل الشغل؟\nSQL\nتوثيق PostgreSQL بيقول إن pg_cancel_backend بتبعت إلغاء للاستعلام الجاري في الجلسة (postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-SIGNAL).\nالحل: pg_cancel_backend للاستعلام.\nبتوقف الاستعلامات إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post694",
+    "tag": "#694_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 15 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post694.mp4",
+    "poster": "videos/post694.jpg",
+    "caption": "#694_tricky_job\nملف متجاهل ولسه ظاهر؟\nGIT\nتوثيق Git بيقول إن check-ignore بيبين أنهي قاعدة تجاهل طبقها ومن أنهي ملف (git-scm.com/docs/git-check-ignore).\nالحل: check-ignore -v للملف.\nبتفحص التجاهل إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post695",
+    "tag": "#695_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 16 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post695.mp4",
+    "poster": "videos/post695.jpg",
+    "caption": "#695_tricky_job\nالحركة خطية وباردة؟\nFLUTTER\nتوثيق Flutter بيقول إن CurvedAnimation بتطبق منحنى على أنيميشن موجود (api.flutter.dev/flutter/animation/CurvedAnimation-class.html).\nالحل: CurvedAnimation على الـ controller.\nبتظبط الحركة إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post696",
+    "tag": "#696_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 17 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post696.mp4",
+    "poster": "videos/post696.jpg",
+    "caption": "#696_tricky_job\nثريدين بيعدلوا نفس المتغير؟\nPYTHON\nتوثيق Python بيقول إن Lock بيضمن إن ثريد واحد بس يدخل الجزء الحرج (docs.python.org/3/library/threading.html#threading.Lock).\nالحل: with lock حوالين التعديل.\nبتحمي البيانات إزاي؟\n#Neo #tricky_job #Python #PythonTips #Concurrency"
+  },
+  {
+    "id": "post697",
+    "tag": "#697_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 18 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post697.mp4",
+    "poster": "videos/post697.jpg",
+    "caption": "#697_tricky_job\nالمخطط بيختار فهرس غلط؟\nSQL\nتوثيق PostgreSQL بيقول إن default_statistics_target بيحدد حجم العينة اللي ANALYZE بيجمعها (postgresql.org/docs/current/runtime-config-query.html#GUC-DEFAULT-STATISTICS-TARGET).\nالحل: ارفع statistics للعمود.\nبتظبط الإحصائيات إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post698",
+    "tag": "#698_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 19 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post698.mp4",
+    "poster": "videos/post698.jpg",
+    "caption": "#698_tricky_job\nتبعت تعديلاتك من غير ريبو مشترك؟\nGIT\nتوثيق Git بيقول إن format-patch بيعمل ملفات فيها الكوميتات بصيغة تنفع تتبعت بالإيميل (git-scm.com/docs/git-format-patch).\nالحل: format-patch للمدى.\nبتبعت التعديلات إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post699",
+    "tag": "#699_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 20 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post699.mp4",
+    "poster": "videos/post699.jpg",
+    "caption": "#699_tricky_job\nشكل السكرول مختلف بين المنصات؟\nFLUTTER\nتوثيق Flutter بيقول إن OverscrollIndicator بيحدد شكل التأثير لما السحب يعدي آخر العنصر (api.flutter.dev/flutter/widgets/ScrollConfiguration-class.html).\nالحل: OverscrollIndicator في ScrollConfiguration.\nبتظبط السكرول إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post700",
+    "tag": "#700_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 21 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post700.mp4",
+    "poster": "videos/post700.jpg",
+    "caption": "#700_tricky_job\nمعرف فريد من غير تنسيق؟\nPYTHON\nتوثيق Python بيقول إن uuid4 بتولد معرف عشوائي من 128 بت (docs.python.org/3/library/uuid.html#uuid.uuid4).\nالحل: uuid4 بدل العدادات.\nبتعمل المعرفات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
