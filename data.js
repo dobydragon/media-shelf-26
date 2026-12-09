@@ -5158,5 +5158,131 @@ const POSTS = [
     "video": "videos/post574.mp4",
     "poster": "videos/post574.jpg",
     "caption": "#574_tricky_job\nبتحتاج شكل الكلاس مش الكلاس؟\nPYTHON\nتوثيق Python بيقول إن typing.Protocol بتعرّف الشكل المطلوب، وأي كلاس فيه نفس الميثودز بيبقى مطابق من غير وراثة (docs.python.org/3/library/typing.html#typing.Protocol).\nالحل: Protocol بدل كلاس محدد.\nبتستخدمها؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post575",
+    "tag": "#575_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 18 يونيو · 12:00 ظهرًا",
+    "video": "videos/post575.mp4",
+    "poster": "videos/post575.jpg",
+    "caption": "#575_tricky_job\nعايز تحط عنصر فوق التاني؟\nFLUTTER\nتوثيق Flutter بيقول إن Stack بترص الأبناء فوق بعض بالترتيب، وPositioned بتحدد مكان كل واحد جوه المساحة (api.flutter.dev/flutter/widgets/Stack-class.html).\nالحل: Stack مع Positioned.\nبتعمل التراكب إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post576",
+    "tag": "#576_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 19 يونيو · 12:00 ظهرًا",
+    "video": "videos/post576.mp4",
+    "poster": "videos/post576.jpg",
+    "caption": "#576_tricky_job\nبتقارن كل عنصر باللي قبله؟\nPYTHON\nتوثيق Python بيقول إن itertools.pairwise بترجع أزواج متتالية من الـ iterable، كل عنصر مع اللي بعده (docs.python.org/3/library/itertools.html#itertools.pairwise).\nالحل: pairwise بدل المتغير المحمول.\nبتعملها إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post577",
+    "tag": "#577_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 20 يونيو · 12:00 ظهرًا",
+    "video": "videos/post577.mp4",
+    "poster": "videos/post577.jpg",
+    "caption": "#577_tricky_job\nعمّال كتير على نفس الجدول؟\nSQL\nتوثيق PostgreSQL بيقول إن SKIP LOCKED بتتخطى الصفوف المقفولة من جلسة تانية بدل ما تستنى، وده أساس بناء طابور شغل (postgresql.org/docs/current/sql-select.html).\nالحل: FOR UPDATE SKIP LOCKED.\nبتعمل طابور إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post578",
+    "tag": "#578_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 21 يونيو · 12:00 ظهرًا",
+    "video": "videos/post578.mp4",
+    "poster": "videos/post578.jpg",
+    "caption": "#578_tricky_job\nmerge غلط وعايز ترجعه؟\nGIT\nتوثيق Git بيقول إن كوميت المرج ليه أكتر من أب، فلازم -m يحدد الأب الرئيسي قبل ما revert يقلب التغييرات (git-scm.com/docs/git-revert).\nالحل: revert -m 1 على المرج.\nجربته قبل كده؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post579",
+    "tag": "#579_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 22 يونيو · 12:00 ظهرًا",
+    "video": "videos/post579.mp4",
+    "poster": "videos/post579.jpg",
+    "caption": "#579_tricky_job\nعايز نسبة من مساحة الأب؟\nFLUTTER\nتوثيق Flutter بيقول إن FractionallySizedBox بتحدد العرض والارتفاع كنسبة من المساحة المتاحة، وalignment بيحدد مكانها (api.flutter.dev/flutter/widgets/FractionallySizedBox-class.html).\nالحل: widthFactor بدل رقم ثابت.\nبتظبط المقاسات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post580",
+    "tag": "#580_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 23 يونيو · 12:00 ظهرًا",
+    "video": "videos/post580.mp4",
+    "poster": "videos/post580.jpg",
+    "caption": "#580_tricky_job\nبتفتح مورد وتقفله بإيدك؟\nPYTHON\nتوثيق Python بيقول إن contextlib.contextmanager بتحول دالة فيها yield لمدير سياق، والكود بعد yield بيتنفذ حتى لو حصل خطأ (docs.python.org/3/library/contextlib.html#contextlib.contextmanager).\nالحل: contextmanager حوالين الإعداد.\nبتكتب مديري سياق؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post581",
+    "tag": "#581_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 24 يونيو · 12:00 ظهرًا",
+    "video": "videos/post581.mp4",
+    "poster": "videos/post581.jpg",
+    "caption": "#581_tricky_job\nالتحديث على الجدول بطيء؟\nSQL\nتوثيق PostgreSQL بيقول إن fillfactor بيحدد نسبة امتلاء صفحة الجدول، والباقي بيتساب للتحديثات عشان تلاقي مكان في نفس الصفحة (postgresql.org/docs/current/sql-createtable.html).\nالحل: fillfactor أقل للجداول المتحركة.\nجربت تظبطه؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post582",
+    "tag": "#582_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 25 يونيو · 12:00 ظهرًا",
+    "video": "videos/post582.mp4",
+    "poster": "videos/post582.jpg",
+    "caption": "#582_tricky_job\nبتراجع نفس الفرع كل جولة؟\nGIT\nتوثيق Git بيقول إن git range-diff بيقارن نسختين من نفس مجموعة الكوميتات وبيوضح الفرق بينهم (git-scm.com/docs/git-range-diff).\nالحل: range-diff بين الجولتين.\nجربته؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post583",
+    "tag": "#583_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 26 يونيو · 12:00 ظهرًا",
+    "video": "videos/post583.mp4",
+    "poster": "videos/post583.jpg",
+    "caption": "#583_tricky_job\nعايز ودجت مخفي وحالته محفوظة؟\nFLUTTER\nتوثيق Flutter بيقول إن Offstage بتشيل الابن من الرسم واللمس من غير ما تشيله من الشجرة، فحالته بتفضل موجودة (api.flutter.dev/flutter/widgets/Offstage-class.html).\nالحل: Offstage بدل إزالة الودجت.\nبتحفظ الحالة إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post584",
+    "tag": "#584_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 27 يونيو · 12:00 ظهرًا",
+    "video": "videos/post584.mp4",
+    "poster": "videos/post584.jpg",
+    "caption": "#584_tricky_job\nدالة واحدة لأنواع مختلفة؟\nPYTHON\nتوثيق Python بيقول إن functools.singledispatchmethod بتسجل نسخة من الميثود لكل نوع، وبتختار النسخة حسب نوع الوسيط الأول (docs.python.org/3/library/functools.html#functools.singledispatchmethod).\nالحل: singledispatchmethod بدل isinstance.\nبتتعامل مع الأنواع إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post585",
+    "tag": "#585_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 28 يونيو · 12:00 ظهرًا",
+    "video": "videos/post585.mp4",
+    "poster": "videos/post585.jpg",
+    "caption": "#585_tricky_job\nالمخطط بيختار خطة غلط؟\nSQL\nتوثيق PostgreSQL بيقول إن CREATE STATISTICS بتجمع إحصائيات على أكتر من عمود مع بعض، فالمخطط بيعرف ارتباط القيم ويختار خطة أحسن (postgresql.org/docs/current/sql-createstatistics.html).\nالحل: إحصائيات على الأعمدة المترابطة.\nجربتها؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post586",
+    "tag": "#586_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 29 يونيو · 12:00 ظهرًا",
+    "video": "videos/post586.mp4",
+    "poster": "videos/post586.jpg",
+    "caption": "#586_tricky_job\nعايز تسجل ملاحظة على كوميت؟\nGIT\nتوثيق Git بيقول إن git notes بتخزن ملاحظات مرتبطة بالكوميت من غير ما تغير الكوميت نفسه، وبتظهر في git log (git-scm.com/docs/git-notes).\nالحل: notes بدل تعديل الكوميت.\nبتسجل الملاحظات إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post587",
+    "tag": "#587_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 30 يونيو · 12:00 ظهرًا",
+    "video": "videos/post587.mp4",
+    "poster": "videos/post587.jpg",
+    "caption": "#587_tricky_job\nالشاشة بتتبني كلها مع كل تغيير؟\nFLUTTER\nتوثيق Flutter بيقول إن ChangeNotifier بتشعر المستمعين بالتغيير، وListenableBuilder بتبني الجزء اللي بيعتمد عليها بس (api.flutter.dev/flutter/foundation/ChangeNotifier-class.html).\nالحل: ChangeNotifier مع ListenableBuilder.\nبتدير الحالة إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post588",
+    "tag": "#588_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 1 يوليو · 12:00 ظهرًا",
+    "video": "videos/post588.mp4",
+    "poster": "videos/post588.jpg",
+    "caption": "#588_tricky_job\nعايز تفلتر بقناع؟\nPYTHON\nتوثيق Python بيقول إن itertools.compress بتاخد الداتا وليستة اختيار وبترجع العناصر اللي اختيارها true، وبتقف لما واحد منهم يخلص (docs.python.org/3/library/itertools.html#itertools.compress).\nالحل: compress بدل zip وشرط.\nبتفلتر إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
   }
 ];
