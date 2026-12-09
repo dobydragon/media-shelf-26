@@ -4528,5 +4528,635 @@ const POSTS = [
     "video": "videos/post504.mp4",
     "poster": "videos/post504.jpg",
     "caption": "#504_tricky_job\nالليستة فيها تكرار؟\nJAVASCRIPT\nMDN بيشرح إن Set بتحتفظ بقيمة واحدة لكل عنصر، فتحويل الليستة لـ Set وبعدين فردها بيرجّع القيم الفريدة (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set).\nالحل: [...new Set(items)] للتفريد.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+{
+    "id": "post505",
+    "tag": "#505_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 9 أبريل · 12:00 ظهرًا",
+    "video": "videos/post505.mp4",
+    "poster": "videos/post505.jpg",
+    "caption": "#505_tricky_job\nالصورة بتبدّل فجأة من غير حركة؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedSwitcher بيعمل انتقال بين الودجت القديم والجديد لما الـ child يتغيّر، بمدة تحددها إنت (api.flutter.dev/flutter/widgets/AnimatedSwitcher-class.html).\nالحل: AnimatedSwitcher حوالين العنصر اللي بيتغير.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post506",
+    "tag": "#506_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 10 أبريل · 12:00 ظهرًا",
+    "video": "videos/post506.mp4",
+    "poster": "videos/post506.jpg",
+    "caption": "#506_tricky_job\nعايز المستخدم يمسح بالسحب؟\nFLUTTER\nتوثيق Flutter بيقول إن Dismissible بيمسح العنصر لما المستخدم يسحبه، ولازم key مميز لكل عنصر عشان الحالة تفضل صح (api.flutter.dev/flutter/widgets/Dismissible-class.html).\nالحل: Dismissible مع key لكل صف.\nجربتها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post507",
+    "tag": "#507_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 11 أبريل · 12:00 ظهرًا",
+    "video": "videos/post507.mp4",
+    "poster": "videos/post507.jpg",
+    "caption": "#507_tricky_job\nبتعمل sort لكل الليستة عشان أكبر تلاتة؟\nPYTHON\nتوثيق Python بيقول إن heapq.nlargest بترجّع أكبر k عنصر من غير ما ترتب الليستة كلها، وده أسرع لما k صغيرة (docs.python.org/3/library/heapq.html).\nالحل: nlargest بدل sort كامل.\nبتستخدمها؟\n#Neo #tricky_job #Python #Performance #CleanCode"
+  },
+  {
+    "id": "post508",
+    "tag": "#508_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 12 أبريل · 12:00 ظهرًا",
+    "video": "videos/post508.mp4",
+    "poster": "videos/post508.jpg",
+    "caption": "#508_tricky_job\npop من أول الليستة بطيء؟\nPYTHON\nتوثيق Python بيقول إن deque معمولة للإضافة والسحب من الطرفين بسرعة ثابتة، عكس الليستة اللي بتحرك كل العناصر لما تسحب من الأول (docs.python.org/3/library/collections.html#collections.deque).\nالحل: deque بدل list للطوابير.\nبتستخدمها؟\n#Neo #tricky_job #Python #Performance #Backend"
+  },
+  {
+    "id": "post509",
+    "tag": "#509_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 13 أبريل · 12:00 ظهرًا",
+    "video": "videos/post509.mp4",
+    "poster": "videos/post509.jpg",
+    "caption": "#509_tricky_job\nبترجع tuples ومش فاكر الترتيب؟\nPYTHON\nتوثيق Python بيقول إن namedtuple بيضيف أسماء للحقول مع إنه لسه tuple، فبتقدر تقرا القيمة بالاسم وتفكها زي العادي (docs.python.org/3/library/collections.html#collections.namedtuple).\nالحل: namedtuple بدل tuple عريان.\nبتستخدمها؟\n#Neo #tricky_job #Python #CleanCode #Backend"
+  },
+  {
+    "id": "post510",
+    "tag": "#510_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 14 أبريل · 12:00 ظهرًا",
+    "video": "videos/post510.mp4",
+    "poster": "videos/post510.jpg",
+    "caption": "#510_tricky_job\nعايز ترتيب كل صف جوه مجموعته؟\nSQL\nتوثيق PostgreSQL بيقول إن RANK مع PARTITION BY بترتب الصفوف جوه كل مجموعة لوحدها، وبتدي نفس الرقم للقيم المتساوية (postgresql.org/docs/current/functions-window.html).\nالحل: RANK OVER PARTITION BY.\nبتستخدم window؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post511",
+    "tag": "#511_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 15 أبريل · 12:00 ظهرًا",
+    "video": "videos/post511.mp4",
+    "poster": "videos/post511.jpg",
+    "caption": "#511_tricky_job\nبتعمل join عشان تجمع أسماء؟\nSQL\nتوثيق PostgreSQL بيقول إن array_agg بتجمع قيم المجموعة في مصفوفة واحدة، فبترجّع صف واحد لكل مجموعة بدل صف لكل عنصر (postgresql.org/docs/current/functions-aggregate.html).\nالحل: array_agg مع GROUP BY.\nبتستخدمها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post512",
+    "tag": "#512_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 16 أبريل · 12:00 ظهرًا",
+    "video": "videos/post512.mp4",
+    "poster": "videos/post512.jpg",
+    "caption": "#512_tricky_job\nالريبو الكبير بطيء على جهازك؟\nGIT\nتوثيق Git بيقول إن sparse-checkout بتخليك تشتغل على جزء من الشجرة بس، وباقي الملفات بتفضل في التاريخ من غير ما تتحط على القرص (git-scm.com/docs/git-sparse-checkout).\nالحل: sparse-checkout للمجلد بتاعك.\nجربتها؟\n#Neo #tricky_job #Git #Performance #DevTips"
+  },
+  {
+    "id": "post513",
+    "tag": "#513_tricky_job",
+    "topic": "GIT",
+    "date": "السبت 17 أبريل · 12:00 ظهرًا",
+    "video": "videos/post513.mp4",
+    "poster": "videos/post513.jpg",
+    "caption": "#513_tricky_job\nبتنسخ مكتبة جوه مشروعك؟\nGIT\nتوثيق Git بيقول إن submodule بيسجّل commit محدد من ريبو تاني جوه مشروعك، فبتعرف بالظبط إنت على أنهي نسخة (git-scm.com/docs/git-submodule).\nالحل: submodule بدل نسخ يدوي.\nبتستخدمها؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post514",
+    "tag": "#514_tricky_job",
+    "topic": "CSS",
+    "date": "الأحد 18 أبريل · 12:00 ظهرًا",
+    "video": "videos/post514.mp4",
+    "poster": "videos/post514.jpg",
+    "caption": "#514_tricky_job\nالـ z-index بيطلع فوق اللي قبله؟\nCSS\nMDN بيشرح إن isolation: isolate بتعمل سياق ترتيب جديد للعنصر، فالأولاد بيتسابقوا جواه بس ومش بيتدخلوا في ترتيب الصفحة (developer.mozilla.org/en-US/docs/Web/CSS/isolation).\nالحل: isolation على الكارت.\nجربتها؟\n#Neo #tricky_job #CSS #UI #Frontend"
+  },
+  {
+    "id": "post515",
+    "tag": "#515_tricky_job",
+    "topic": "CSS",
+    "date": "الاثنين 19 أبريل · 12:00 ظهرًا",
+    "video": "videos/post515.mp4",
+    "poster": "videos/post515.jpg",
+    "caption": "#515_tricky_job\nوش الشخص بيتقطع في الصورة؟\nCSS\nMDN بيشرح إن object-position بتحدد الجزء الظاهر من الصورة لما object-fit بتقصها، فبتقدر تخلي القص من فوق بدل النص (developer.mozilla.org/en-US/docs/Web/CSS/object-position).\nالحل: object-position: top للصور الشخصية.\nوقعت في دي؟\n#Neo #tricky_job #CSS #UI #Frontend"
+  },
+  {
+    "id": "post516",
+    "tag": "#516_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 20 أبريل · 12:00 ظهرًا",
+    "video": "videos/post516.mp4",
+    "poster": "videos/post516.jpg",
+    "caption": "#516_tricky_job\nالألوان بتبان مختلفة على الشاشات؟\nCSS\nMDN بيشرح إن oklch بتعتمد على نموذج لون بيقيس الإضاءة زي ما العين شايفاها، فدرجات اللون بتبقى متساوية في السطوع (developer.mozilla.org/en-US/docs/Web/CSS/color_value/oklch).\nالحل: oklch لدرجات اللون.\nجربتها؟\n#Neo #tricky_job #CSS #Design #Frontend"
+  },
+  {
+    "id": "post517",
+    "tag": "#517_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 21 أبريل · 12:00 ظهرًا",
+    "video": "videos/post517.mp4",
+    "poster": "videos/post517.jpg",
+    "caption": "#517_tricky_job\nالترتيب بيغيّر الليستة الأصلية؟\nJAVASCRIPT\nMDN بيشرح إن toSorted بترجّع نسخة جديدة مرتبة وبتسيب الأصل زي ما هو، عكس sort اللي بتعدل الليستة نفسها (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/toSorted).\nالحل: toSorted بدل sort.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #WebDev #CleanCode"
+  },
+  {
+    "id": "post518",
+    "tag": "#518_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الخميس 22 أبريل · 12:00 ظهرًا",
+    "video": "videos/post518.mp4",
+    "poster": "videos/post518.jpg",
+    "caption": "#518_tricky_job\nالكود بيتنفذ بعد الرسم ولا قبله؟\nJAVASCRIPT\nMDN بيشرح إن queueMicrotask بتحط الدالة في طابور الميكروتاسك اللي بيتنفذ بعد الكود الحالي وقبل ما المتصفح يرسم، عكس setTimeout (developer.mozilla.org/en-US/docs/Web/API/queueMicrotask).\nالحل: queueMicrotask قبل الرسم.\nكنت فاكرها كده؟\n#Neo #tricky_job #JavaScript #Performance #Debug"
+  },
+{
+    "id": "post519",
+    "tag": "#519_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 23 أبريل · 12:00 ظهرًا",
+    "video": "videos/post519.mp4",
+    "poster": "videos/post519.jpg",
+    "caption": "#519_tricky_job\nالانتقال بين الشاشتين جاف؟\nFLUTTER\nتوثيق Flutter بيقول إن Hero بيعمل حركة للودجت المشترك بين شاشتين، وبيعتمد على tag واحد متطابق في الاتنين (api.flutter.dev/flutter/widgets/Hero-class.html).\nالحل: Hero بنفس tag في الشاشتين.\nجربتها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post520",
+    "tag": "#520_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 24 أبريل · 12:00 ظهرًا",
+    "video": "videos/post520.mp4",
+    "poster": "videos/post520.jpg",
+    "caption": "#520_tricky_job\nعايز تتحكم في الـ PageView من بره؟\nFLUTTER\nتوثيق Flutter بيقول إن PageController بيديك تحكم في الصفحة الحالية وبيسمح بالتنقل بالكود عبر animateToPage، ولازم يتعمله dispose (api.flutter.dev/flutter/widgets/PageController-class.html).\nالحل: PageController واعمله dispose.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post521",
+    "tag": "#521_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 25 أبريل · 12:00 ظهرًا",
+    "video": "videos/post521.mp4",
+    "poster": "videos/post521.jpg",
+    "caption": "#521_tricky_job\nبتعمل لوب جوه لوب عشان تجمع ليستتين؟\nPYTHON\nتوثيق Python بيقول إن itertools.chain بتعدي على أكتر من iterable كأنهم واحد، من غير ما تعمل نسخة جديدة من الداتا (docs.python.org/3/library/itertools.html#itertools.chain).\nالحل: chain بدل لوبين متداخلين.\nبتستخدمها؟\n#Neo #tricky_job #Python #CleanCode #Performance"
+  },
+  {
+    "id": "post522",
+    "tag": "#522_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 26 أبريل · 12:00 ظهرًا",
+    "video": "videos/post522.mp4",
+    "poster": "videos/post522.jpg",
+    "caption": "#522_tricky_job\nzip بيقطع عند الأقصر؟\nPYTHON\nتوثيق Python بيقول إن zip بتقف عند أقصر iterable، وzip_longest بتكمل لحد أطولهم وبتستخدم fillvalue للناقص (docs.python.org/3/library/itertools.html#itertools.zip_longest).\nالحل: zip_longest لو الطول مختلف.\nوقعت في دي؟\n#Neo #tricky_job #Python #Debug #CleanCode"
+  },
+  {
+    "id": "post523",
+    "tag": "#523_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 27 أبريل · 12:00 ظهرًا",
+    "video": "videos/post523.mp4",
+    "poster": "videos/post523.jpg",
+    "caption": "#523_tricky_job\nعايز كل التوليفات الممكنة؟\nPYTHON\nتوثيق Python بيقول إن combinations بترجّع كل التوليفات الممكنة بطول محدد من غير تكرار ومن غير ترتيب مختلف (docs.python.org/3/library/itertools.html#itertools.combinations).\nالحل: combinations بدل اللوب اليدوي.\nجربتها؟\n#Neo #tricky_job #Python #CleanCode #Math"
+  },
+  {
+    "id": "post524",
+    "tag": "#524_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 28 أبريل · 12:00 ظهرًا",
+    "video": "videos/post524.mp4",
+    "poster": "videos/post524.jpg",
+    "caption": "#524_tricky_job\nالقسمة على صفر بتوقف الاستعلام؟\nSQL\nتوثيق PostgreSQL بيقول إن NULLIF بترجّع NULL لو القيمتين متساويتين، فبتحمي القسمة من المقام اللي قيمته صفر (postgresql.org/docs/current/functions-conditional.html#FUNCTIONS-NULLIF).\nالحل: NULLIF على المقام.\nوقعت في دي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post525",
+    "tag": "#525_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 29 أبريل · 12:00 ظهرًا",
+    "video": "videos/post525.mp4",
+    "poster": "videos/post525.jpg",
+    "caption": "#525_tricky_job\nعايز تحوّل مصفوفة لصفوف؟\nSQL\nتوثيق PostgreSQL بيقول إن unnest بتفرد المصفوفة لصفوف، فبتقدر تعمل group by على العناصر وتعدها عادي (postgresql.org/docs/current/functions-array.html).\nالحل: unnest قبل التجميع.\nبتستخدمها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post526",
+    "tag": "#526_tricky_job",
+    "topic": "SQL",
+    "date": "الجمعة 30 أبريل · 12:00 ظهرًا",
+    "video": "videos/post526.mp4",
+    "poster": "videos/post526.jpg",
+    "caption": "#526_tricky_job\nعايز كل اللي تعادل مع آخر واحد؟\nSQL\nتوثيق PostgreSQL بيقول إن WITH TIES بترجّع الصفوف اللي ليها نفس قيمة الترتيب بتاع آخر صف، حتى لو زادت عن العدد المطلوب (postgresql.org/docs/current/sql-select.html).\nالحل: FETCH FIRST n ROWS WITH TIES.\nجربتها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post527",
+    "tag": "#527_tricky_job",
+    "topic": "GIT",
+    "date": "السبت 1 مايو · 12:00 ظهرًا",
+    "video": "videos/post527.mp4",
+    "poster": "videos/post527.jpg",
+    "caption": "#527_tricky_job\nعايز تنقل commits لفرع تاني؟\nGIT\nتوثيق Git بيقول إن --onto بتنقل commits من نقطة معينة لفرع تاني، فبتعيد تشغيل اللي إنت عايزه بس مش كل حاجة (git-scm.com/docs/git-rebase).\nالحل: rebase --onto main old-base topic.\nجربتها؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post528",
+    "tag": "#528_tricky_job",
+    "topic": "GIT",
+    "date": "الأحد 2 مايو · 12:00 ظهرًا",
+    "video": "videos/post528.mp4",
+    "poster": "videos/post528.jpg",
+    "caption": "#528_tricky_job\nبتنقل ريبو على فلاشة؟\nGIT\nتوثيق Git بيقول إن git bundle بتحزم الريبو في ملف واحد بيتقرا زي أي remote، فبتقدر تعمل clone أو fetch منه (git-scm.com/docs/git-bundle).\nالحل: bundle بدل ضغط مجلد .git.\nجربتها؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post529",
+    "tag": "#529_tricky_job",
+    "topic": "CSS",
+    "date": "الاثنين 3 مايو · 12:00 ظهرًا",
+    "video": "videos/post529.mp4",
+    "poster": "videos/post529.jpg",
+    "caption": "#529_tricky_job\nاللينك بينط تحت الهيدر الثابت؟\nCSS\nMDN بيشرح إن scroll-margin-top بتضيف مسافة حوالين العنصر لما الصفحة تسكرول له، فبيوقف قبل الهيدر الثابت (developer.mozilla.org/en-US/docs/Web/CSS/scroll-margin-top).\nالحل: scroll-margin-top بقيمة الهيدر.\nوقعت في دي؟\n#Neo #tricky_job #CSS #WebDev #Frontend"
+  },
+  {
+    "id": "post530",
+    "tag": "#530_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 4 مايو · 12:00 ظهرًا",
+    "video": "videos/post530.mp4",
+    "poster": "videos/post530.jpg",
+    "caption": "#530_tricky_job\nعايز النص يبان على الصورة بشكل مقروء؟\nCSS\nMDN بيشرح إن mix-blend-mode بتحدد إزاي العنصر بيتخلط مع اللي تحته، فالنص بيبان على الخلفيات الفاتحة والغامقة (developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode).\nالحل: mix-blend-mode على النص.\nجربتها؟\n#Neo #tricky_job #CSS #Design #Frontend"
+  },
+  {
+    "id": "post531",
+    "tag": "#531_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 5 مايو · 12:00 ظهرًا",
+    "video": "videos/post531.mp4",
+    "poster": "videos/post531.jpg",
+    "caption": "#531_tricky_job\nبتستنى أول نتيجة تنجح؟\nJAVASCRIPT\nMDN بيشرح إن Promise.any بتتحقق بأول promise بينجح، وبتفشل بس لو كلهم فشلوا، عكس all اللي بتفشل بأول خطأ (developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/any).\nالحل: Promise.any للنسخ المتعددة.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #Async #Performance"
+  },
+  {
+    "id": "post532",
+    "tag": "#532_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الخميس 6 مايو · 12:00 ظهرًا",
+    "video": "videos/post532.mp4",
+    "poster": "videos/post532.jpg",
+    "caption": "#532_tricky_job\nبتعمل listener للسكرول عشان تعرف العنصر ظهر؟\nJAVASCRIPT\nMDN بيشرح إن IntersectionObserver بتنبّهك لما العنصر يدخل أو يخرج من الشاشة، بدل ما تحسب المواضع بنفسك مع كل حدث سكرول (developer.mozilla.org/en-US/docs/Web/API/IntersectionObserver).\nالحل: IntersectionObserver بدل scroll listener.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #Performance #Frontend"
+  },
+{
+    "id": "post533",
+    "tag": "#533_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 7 مايو · 12:00 ظهرًا",
+    "video": "videos/post533.mp4",
+    "poster": "videos/post533.jpg",
+    "caption": "#533_tricky_job\nالعداد بينط للأرقام النهائية؟\nFLUTTER\nتوثيق Flutter بيقول إن TweenAnimationBuilder بيعمل حركة لقيمة لما تتغير، وبيبني الودجت بقيمة الحركة الحالية في كل إطار (api.flutter.dev/flutter/widgets/TweenAnimationBuilder-class.html).\nالحل: TweenAnimationBuilder حوالين النص.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post534",
+    "tag": "#534_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 8 مايو · 12:00 ظهرًا",
+    "video": "videos/post534.mp4",
+    "poster": "videos/post534.jpg",
+    "caption": "#534_tricky_job\nعايز العنصر يظهر بشفافية؟\nFLUTTER\nتوثيق Flutter بيقول إن FadeTransition بتغيّر شفافية الابن حسب قيمة Animation، فبتقدر تربطها بأي أنيميشن عندك (api.flutter.dev/flutter/widgets/FadeTransition-class.html).\nالحل: FadeTransition مع AnimationController.\nجربتها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post535",
+    "tag": "#535_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 9 مايو · 12:00 ظهرًا",
+    "video": "videos/post535.mp4",
+    "poster": "videos/post535.jpg",
+    "caption": "#535_tricky_job\nبتلف دالة عشان تثبّت باراميتر؟\nPYTHON\nتوثيق Python بيقول إن functools.partial بتعمل نسخة من الدالة بباراميترات مثبتة، فبتقدر تمررها ككولباك من غير لامبدا (docs.python.org/3/library/functools.html#functools.partial).\nالحل: partial بدل لامبدا.\nبتستخدمها؟\n#Neo #tricky_job #Python #CleanCode #Backend"
+  },
+  {
+    "id": "post536",
+    "tag": "#536_tricky_job",
+    "topic": "PYTHON",
+    "date": "الاثنين 10 مايو · 12:00 ظهرًا",
+    "video": "videos/post536.mp4",
+    "poster": "videos/post536.jpg",
+    "caption": "#536_tricky_job\nبتعمل if على نوع الكائن في كل دالة؟\nPYTHON\nتوثيق Python بيقول إن singledispatch بتخليك تسجّل نسخة من الدالة لكل نوع، وهي بتختار النسخة الصح حسب نوع أول باراميتر (docs.python.org/3/library/functools.html#functools.singledispatch).\nالحل: singledispatch بدل سلسلة if.\nجربتها؟\n#Neo #tricky_job #Python #CleanCode #Architecture"
+  },
+  {
+    "id": "post537",
+    "tag": "#537_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 11 مايو · 12:00 ظهرًا",
+    "video": "videos/post537.mp4",
+    "poster": "videos/post537.jpg",
+    "caption": "#537_tricky_job\nمقارنة التوكينات بتسرب توقيت؟\nPYTHON\nتوثيق Python بيقول إن secrets.compare_digest بتقارن في وقت ثابت قدر الإمكان، وده بيمنع اللي يحاول يخمّن القيمة من فرق التوقيت (docs.python.org/3/library/secrets.html#secrets.compare_digest).\nالحل: compare_digest لكل توكين.\nبتقارن إزاي؟\n#Neo #tricky_job #Python #Security #Backend"
+  },
+  {
+    "id": "post538",
+    "tag": "#538_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 12 مايو · 12:00 ظهرًا",
+    "video": "videos/post538.mp4",
+    "poster": "videos/post538.jpg",
+    "caption": "#538_tricky_job\nالـ id بيتكرر بعد الاستيراد؟\nSQL\nتوثيق PostgreSQL بيقول إن أعمدة identity جزء من تعريف العمود نفسه وبتتدار من الجدول، عكس serial اللي بيعتمد على تسلسل منفصل ممكن يتزامن غلط (postgresql.org/docs/current/ddl-identity-columns.html).\nالحل: identity بدل serial.\nبتستخدم إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post539",
+    "tag": "#539_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 13 مايو · 12:00 ظهرًا",
+    "video": "videos/post539.mp4",
+    "poster": "videos/post539.jpg",
+    "caption": "#539_tricky_job\nالاستعلام مستني قفل للأبد؟\nSQL\nتوثيق PostgreSQL بيقول إن lock_timeout بيحدد أقصى وقت يستنى فيه الاستعلام قفل، وبعده بيرجع بخطأ بدل ما يفضل معلق (postgresql.org/docs/current/runtime-config-client.html).\nالحل: lock_timeout على الجلسة.\nبتحددها؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post540",
+    "tag": "#540_tricky_job",
+    "topic": "SQL",
+    "date": "الجمعة 14 مايو · 12:00 ظهرًا",
+    "video": "videos/post540.mp4",
+    "poster": "videos/post540.jpg",
+    "caption": "#540_tricky_job\nقراءتين بيعملوا نفس الحساب مرتين؟\nSQL\nتوثيق PostgreSQL بيقول إن مستوى SERIALIZABLE بيمنع التعارضات اللي بتخلي نتيجة معاملتين مختلفة عن تنفيذهم بالترتيب، بس ممكن يحتاج إعادة محاولة (postgresql.org/docs/current/transaction-iso.html).\nالحل: SERIALIZABLE في منطق الفلوس.\nبتستخدم إيه؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post541",
+    "tag": "#541_tricky_job",
+    "topic": "SQL",
+    "date": "السبت 15 مايو · 12:00 ظهرًا",
+    "video": "videos/post541.mp4",
+    "poster": "videos/post541.jpg",
+    "caption": "#541_tricky_job\nالباك أب طلع ناقص؟\nSQL\nتوثيق PostgreSQL بيقول إن pg_dump بياخد نسخة متسقة من قاعدة البيانات وقت التشغيل، وpg_restore بيرجعها بالصيغة المخصصة (postgresql.org/docs/current/app-pgdump.html).\nالحل: pg_dump -Fc بدل نسخ الملفات.\nبتعمل باك أب إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #DevOps"
+  },
+  {
+    "id": "post542",
+    "tag": "#542_tricky_job",
+    "topic": "GIT",
+    "date": "الأحد 16 مايو · 12:00 ظهرًا",
+    "video": "videos/post542.mp4",
+    "poster": "videos/post542.jpg",
+    "caption": "#542_tricky_job\nالفيديو بيكبّر الريبو؟\nGIT\nتوثيق Git LFS بيقول إن الملفات الكبيرة بتتخزن بره تاريخ الريبو، والريبو بيحتفظ بمرجع صغير للملف، فالحجم بيفضل معقول (git-lfs.com).\nالحل: lfs track قبل الإضافة.\nبتستخدم LFS؟\n#Neo #tricky_job #Git #DevOps #Performance"
+  },
+  {
+    "id": "post543",
+    "tag": "#543_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 17 مايو · 12:00 ظهرًا",
+    "video": "videos/post543.mp4",
+    "poster": "videos/post543.jpg",
+    "caption": "#543_tricky_job\nعايز تسلّم نسخة من غير مجلد git؟\nGIT\nتوثيق Git بيقول إن git archive بتبني ملف مضغوط من الملفات المتتبعة عند commit معين، من غير مجلد .git ولا الملفات المتجاهلة (git-scm.com/docs/git-archive).\nالحل: archive بدل نسخ المجلد.\nجربتها؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post544",
+    "tag": "#544_tricky_job",
+    "topic": "CSS",
+    "date": "الثلاثاء 18 مايو · 12:00 ظهرًا",
+    "video": "videos/post544.mp4",
+    "poster": "videos/post544.jpg",
+    "caption": "#544_tricky_job\nالوصف الطويل بيكسر الكارت؟\nCSS\nMDN بيشرح إن line-clamp بتحدد عدد أسطر النص الظاهرة وبتحط نقط في الآخر، بس محتاجة display وoverflow معاها (developer.mozilla.org/en-US/docs/Web/CSS/line-clamp).\nالحل: line-clamp على الوصف.\nبتستخدمها؟\n#Neo #tricky_job #CSS #UI #Frontend"
+  },
+  {
+    "id": "post545",
+    "tag": "#545_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الأربعاء 19 مايو · 12:00 ظهرًا",
+    "video": "videos/post545.mp4",
+    "poster": "videos/post545.jpg",
+    "caption": "#545_tricky_job\nبتحسب مكان العنصر بإيدك؟\nJAVASCRIPT\nMDN بيشرح إن getBoundingClientRect بترجّع موضع وأبعاد العنصر بالنسبة للمنفذ، وبتشيل عنك حساب السكرول والحدود (developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect).\nالحل: getBoundingClientRect بدل الحساب اليدوي.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #WebDev #Debug"
+  },
+  {
+    "id": "post546",
+    "tag": "#546_tricky_job",
+    "topic": "JAVASCRIPT",
+    "date": "الخميس 20 مايو · 12:00 ظهرًا",
+    "video": "videos/post546.mp4",
+    "poster": "videos/post546.jpg",
+    "caption": "#546_tricky_job\nبتقرا عرض الشاشة مع كل resize؟\nJAVASCRIPT\nMDN بيشرح إن matchMedia بتختبر استعلام ميديا وبتديك حدث لما نتيجته تتغير، فمش محتاج تقرا العرض مع كل حركة (developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia).\nالحل: matchMedia بدل قراءة العرض.\nبتستخدمها؟\n#Neo #tricky_job #JavaScript #WebDev #Performance"
+  },
+{
+    "id": "post547",
+    "tag": "#547_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 21 مايو · 12:00 ظهرًا",
+    "video": "videos/post547.mp4",
+    "poster": "videos/post547.jpg",
+    "caption": "#547_tricky_job\nالليستة بتتحدث من غير حركة؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedList بتشغّل حركة للعناصر اللي بتتضاف أو تتشال، وبتناديها من GlobalKey بـ insertItem و removeItem (api.flutter.dev/flutter/widgets/AnimatedList-class.html).\nالحل: AnimatedList مع GlobalKey.\nبتستخدمها؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post548",
+    "tag": "#548_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 22 مايو · 12:00 ظهرًا",
+    "video": "videos/post548.mp4",
+    "poster": "videos/post548.jpg",
+    "caption": "#548_tricky_job\nمحتاج تعدي على نفس الداتا مرتين؟\nPYTHON\nتوثيق Python بيقول إن itertools.tee بتعمل كذا iterator مستقل من iterator واحد، وكل واحد بيقرا العناصر بنفس الترتيب (docs.python.org/3/library/itertools.html#itertools.tee).\nالحل: tee بدل تحويلها ليستة.\nبتعملها إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post549",
+    "tag": "#549_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 23 مايو · 12:00 ظهرًا",
+    "video": "videos/post549.mp4",
+    "poster": "videos/post549.jpg",
+    "caption": "#549_tricky_job\nالجدول بقى تقيل ومساحته كبيرة؟\nSQL\nتوثيق PostgreSQL بيقول إن VACUUM العادي بيرجع المساحة لإعادة الاستخدام جوه الجدول، لكن VACUUM FULL بيعيد كتابة الجدول في ملف جديد وبياخد قفل حصري طول التنفيذ (postgresql.org/docs/current/sql-vacuum.html).\nالحل: VACUUM FULL في نافذة صيانة.\nجربته قبل كده؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post550",
+    "tag": "#550_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 24 مايو · 12:00 ظهرًا",
+    "video": "videos/post550.mp4",
+    "poster": "videos/post550.jpg",
+    "caption": "#550_tricky_job\nبتحل نفس التعارض كل مرة؟\nGIT\nتوثيق Git بيقول إن rerere بتسجل شكل الحل اللي عملته لأي تعارض، ولما يتكرر نفس التعارض بتحله لوحدها من غير ما تسألك (git-scm.com/docs/git-rerere).\nالحل: شغّل git rerere مرة واحدة.\nعندك تعارضات متكررة؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post551",
+    "tag": "#551_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 25 مايو · 12:00 ظهرًا",
+    "video": "videos/post551.mp4",
+    "poster": "videos/post551.jpg",
+    "caption": "#551_tricky_job\nعايز تسحب عنصر وتحطه في مكان؟\nFLUTTER\nتوثيق Flutter بيقول إن Draggable بتخلي الودجت يتسحب وبتعرض feedback أثناء السحب، وDragTarget بتستقبل اللي بيتساب فوقها (api.flutter.dev/flutter/widgets/Draggable-class.html).\nالحل: Draggable مع DragTarget.\nمحتاجها في مشروع؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post552",
+    "tag": "#552_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 26 مايو · 12:00 ظهرًا",
+    "video": "videos/post552.mp4",
+    "poster": "videos/post552.jpg",
+    "caption": "#552_tricky_job\nعايز أول جزء من ليستة كبيرة؟\nPYTHON\nتوثيق Python بيقول إن itertools.islice بتاخد جزء من iterator ببداية ونهاية وخطوة، من غير ما تنسخ العناصر اللي قبله (docs.python.org/3/library/itertools.html#itertools.islice).\nالحل: islice بدل slicing.\nبتقرا ملفات كبيرة؟\n#Neo #tricky_job #Python #PythonTips #Performance"
+  },
+  {
+    "id": "post553",
+    "tag": "#553_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 27 مايو · 12:00 ظهرًا",
+    "video": "videos/post553.mp4",
+    "poster": "videos/post553.jpg",
+    "caption": "#553_tricky_job\nمش عارف أي استعلام بياكل الوقت؟\nSQL\nتوثيق PostgreSQL بيقول إن امتداد pg_stat_statements بيسجل كل استعلام بيتنفذ وبيعطي عدد المرات ومتوسط الوقت والصفوف اللي رجعت (postgresql.org/docs/current/pgstatstatements.html).\nالحل: فعّل الامتداد وقيس.\nبتقيس الأداء إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post554",
+    "tag": "#554_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 28 مايو · 12:00 ظهرًا",
+    "video": "videos/post554.mp4",
+    "poster": "videos/post554.jpg",
+    "caption": "#554_tricky_job\nعايز تدرج لوني على نص؟\nFLUTTER\nتوثيق Flutter بيقول إن ShaderMask بتطبق Shader على الابن، وblendMode هو اللي بيحدد إزاي الشيدر بيتداخل مع شكل العنصر (api.flutter.dev/flutter/widgets/ShaderMask-class.html).\nالحل: ShaderMask مع LinearGradient.\nجربتها في تصميم؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post555",
+    "tag": "#555_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 29 مايو · 12:00 ظهرًا",
+    "video": "videos/post555.mp4",
+    "poster": "videos/post555.jpg",
+    "caption": "#555_tricky_job\nعايز المجموع التراكمي بسطر؟\nPYTHON\nتوثيق Python بيقول إن itertools.accumulate بترجع المجاميع التراكمية، وبتقبل دالة تجميع بدل الجمع العادي، وinitial عشان تبدأ من رقم (docs.python.org/3/library/itertools.html#itertools.accumulate).\nالحل: accumulate بدل اللفة.\nبتجمع الإجماليات إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post556",
+    "tag": "#556_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 30 مايو · 12:00 ظهرًا",
+    "video": "videos/post556.mp4",
+    "poster": "videos/post556.jpg",
+    "caption": "#556_tricky_job\nجدول ضخم وبتسأل بالتاريخ؟\nSQL\nتوثيق PostgreSQL بيقول إن BRIN بيخزن ملخص لكل مجموعة صفحات بدل كل صف، فبيبقى صغير جدا وبيشتغل أحسن لما البيانات مترتبة طبيعيا زي التواريخ (postgresql.org/docs/current/brin.html).\nالحل: BRIN على عمود التاريخ.\nبتستخدم BRIN؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post557",
+    "tag": "#557_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 31 مايو · 12:00 ظهرًا",
+    "video": "videos/post557.mp4",
+    "poster": "videos/post557.jpg",
+    "caption": "#557_tricky_job\nblame بيقولك آخر واحد لمس الملف؟\nGIT\nتوثيق Git بيقول إن خيار C بيخلي blame يدور على الأسطر اللي اتنقلت أو اتنسخت من ملفات تانية في نفس الكوميت، وبتقدر تكرره أوسع (git-scm.com/docs/git-blame).\nالحل: blame -C -C على الملف.\nبتستخدم blame إمتى؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post558",
+    "tag": "#558_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 1 يونيو · 12:00 ظهرًا",
+    "video": "videos/post558.mp4",
+    "poster": "videos/post558.jpg",
+    "caption": "#558_tricky_job\nعايز خلفية ضبابية فوق صورة؟\nFLUTTER\nتوثيق Flutter بيقول إن BackdropFilter بتطبق فلتر على كل اللي مرسوم تحتها مش على الابن بس، عشان كده بتحطها جوه ClipRect (api.flutter.dev/flutter/widgets/BackdropFilter-class.html).\nالحل: BackdropFilter جوه ClipRect.\nبتستخدمها في التصميم؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post559",
+    "tag": "#559_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 2 يونيو · 12:00 ظهرًا",
+    "video": "videos/post559.mp4",
+    "poster": "videos/post559.jpg",
+    "caption": "#559_tricky_job\nبتعمل نسخة معدلة من dataclass؟\nPYTHON\nتوثيق Python بيقول إن dataclasses.replace بترجع نسخة جديدة وبتحدد فيها الحقول اللي عايز تغيرها بس، والباقي بياخده من الأصل (docs.python.org/3/library/dataclasses.html#dataclasses.replace).\nالحل: replace بدل النسخ اليدوي.\nبتستخدم dataclasses؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post560",
+    "tag": "#560_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 3 يونيو · 12:00 ظهرًا",
+    "video": "videos/post560.mp4",
+    "poster": "videos/post560.jpg",
+    "caption": "#560_tricky_job\nالترتيب محتاج مقارنة بين اتنين؟\nPYTHON\nتوثيق Python بيقول إن functools.cmp_to_key بتحول دالة مقارنة بتاخد عنصرين لـ key ينفع مع sorted (docs.python.org/3/library/functools.html#functools.cmp_to_key).\nالحل: cmp_to_key حوالين دالة المقارنة.\nبترتب الحاجات المعقدة إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post561",
+    "tag": "#561_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 4 يونيو · 12:00 ظهرًا",
+    "video": "videos/post561.mp4",
+    "poster": "videos/post561.jpg",
+    "caption": "#561_tricky_job\nعايز ترسم شكل مش موجود؟\nFLUTTER\nتوثيق Flutter بيقول إن CustomPaint بترسم عن طريق CustomPainter، والرسم كله بيتكتب في paint على Canvas، وshouldRepaint بتحدد إعادة الرسم (api.flutter.dev/flutter/widgets/CustomPaint-class.html).\nالحل: CustomPainter على Canvas.\nبترسم إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post562",
+    "tag": "#562_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 5 يونيو · 12:00 ظهرًا",
+    "video": "videos/post562.mp4",
+    "poster": "videos/post562.jpg",
+    "caption": "#562_tricky_job\nليستة ليستات وعايز لفة واحدة؟\nPYTHON\nتوثيق Python بيقول إن itertools.chain.from_iterable بتاخد iterable من iterables وبترجع عناصرهم ورا بعض من غير ليستة جديدة (docs.python.org/3/library/itertools.html#itertools.chain.from_iterable).\nالحل: chain.from_iterable بدل حلقتين.\nبتجمع النتايج إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post563",
+    "tag": "#563_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 6 يونيو · 12:00 ظهرًا",
+    "video": "videos/post563.mp4",
+    "poster": "videos/post563.jpg",
+    "caption": "#563_tricky_job\nالجدول بيكبر لوحده؟\nSQL\nتوثيق PostgreSQL بيقول إن autovacuum عملية خلفية بتنضف الصفوف الميتة وتحدّث الإحصائيات لوحدها، وبتقدر تظبط إعداداتها لكل جدول (postgresql.org/docs/current/runtime-config-autovacuum.html).\nالحل: ظبط autovacuum لكل جدول.\nبتتابعه إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post564",
+    "tag": "#564_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 7 يونيو · 12:00 ظهرًا",
+    "video": "videos/post564.mp4",
+    "poster": "videos/post564.jpg",
+    "caption": "#564_tricky_job\nباج ظهر ومش عارف فين؟\nGIT\nتوثيق Git بيقول إن git bisect run بينفذ أمر على كل كوميت ويقسم المدى نصين لحد ما يوصل لأول كوميت وحش (git-scm.com/docs/git-bisect).\nالحل: bisect run مع اختبار بيفشل.\nبتحاول إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post565",
+    "tag": "#565_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 8 يونيو · 12:00 ظهرًا",
+    "video": "videos/post565.mp4",
+    "poster": "videos/post565.jpg",
+    "caption": "#565_tricky_job\nعايز هيدر بيصغر بالسكرول؟\nFLUTTER\nتوثيق Flutter بيقول إن SliverAppBar بتشتغل جوه CustomScrollView، وexpandedHeight وflexibleSpace هما اللي بيخلوها تتقلص مع السكرول (api.flutter.dev/flutter/material/SliverAppBar-class.html).\nالحل: SliverAppBar جوه CustomScrollView.\nبتعملها إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post566",
+    "tag": "#566_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 9 يونيو · 12:00 ظهرًا",
+    "video": "videos/post566.mp4",
+    "poster": "videos/post566.jpg",
+    "caption": "#566_tricky_job\nمحتاج كل التوليفات؟\nPYTHON\nتوثيق Python بيقول إن itertools.product بترجع الضرب الديكارتي للـ iterables، وبتقبل repeat عشان تكرر نفس المجموعة (docs.python.org/3/library/itertools.html#itertools.product).\nالحل: product بدل الحلقات.\nبتعملها إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post567",
+    "tag": "#567_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 10 يونيو · 12:00 ظهرًا",
+    "video": "videos/post567.mp4",
+    "poster": "videos/post567.jpg",
+    "caption": "#567_tricky_job\nاستعلام واحد معلّق الداتابيز؟\nSQL\nتوثيق PostgreSQL بيقول إن statement_timeout بيحدد أقصى مدة لأي استعلام، ولو عدّاها السيرفر بيقطع التنفيذ ويرجع خطأ (postgresql.org/docs/current/runtime-config-client.html#GUC-STATEMENT-TIMEOUT).\nالحل: statement_timeout على الجلسة.\nحاططه في برودكشن؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post568",
+    "tag": "#568_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 11 يونيو · 12:00 ظهرًا",
+    "video": "videos/post568.mp4",
+    "poster": "videos/post568.jpg",
+    "caption": "#568_tricky_job\nالسطر كله بيتغير على الفاضي؟\nGIT\nتوثيق Git بيقول إن --word-diff بيقارن بالكلمة بدل السطر، و--word-diff=color بيصبغ التغيير لو الطرفية بتدعم الألوان (git-scm.com/docs/git-diff).\nالحل: word-diff وقت المراجعة.\nبتراجع إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post569",
+    "tag": "#569_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 12 يونيو · 12:00 ظهرًا",
+    "video": "videos/post569.mp4",
+    "poster": "videos/post569.jpg",
+    "caption": "#569_tricky_job\nعايز نسبة ثابتة للصورة؟\nFLUTTER\nتوثيق Flutter بيقول إن AspectRatio بتحدد نسبة العرض للارتفاع، والابن بياخد أكبر مساحة ممكنة بالنسبة دي جوه القيود اللي حواليه (api.flutter.dev/flutter/widgets/AspectRatio-class.html).\nالحل: AspectRatio حوالين الصورة.\nبتظبط النسب إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post570",
+    "tag": "#570_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 13 يونيو · 12:00 ظهرًا",
+    "video": "videos/post570.mp4",
+    "poster": "videos/post570.jpg",
+    "caption": "#570_tricky_job\nموارد كتير ومحتاج تقفلها؟\nPYTHON\nتوثيق Python بيقول إن contextlib.ExitStack بتسجل مديري سياق وتقفلهم كلهم في الآخر بالترتيب المعاكس، حتى لو حصل خطأ (docs.python.org/3/library/contextlib.html#contextlib.ExitStack).\nالحل: ExitStack بدل try متداخلة.\nبتقفل الموارد إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post571",
+    "tag": "#571_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 14 يونيو · 12:00 ظهرًا",
+    "video": "videos/post571.mp4",
+    "poster": "videos/post571.jpg",
+    "caption": "#571_tricky_job\nالترتيب بينزل على القرص؟\nSQL\nتوثيق PostgreSQL بيقول إن work_mem بيحدد الذاكرة المتاحة لكل عملية ترتيب أو hash، ولو الاستعلام محتاج أكتر بيروح لملفات مؤقتة على القرص (postgresql.org/docs/current/runtime-config-resource.html#GUC-WORK-MEM).\nالحل: ارفع work_mem للجلسة.\nعندك ترتيب تقيل؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post572",
+    "tag": "#572_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 15 يونيو · 12:00 ظهرًا",
+    "video": "videos/post572.mp4",
+    "poster": "videos/post572.jpg",
+    "caption": "#572_tricky_job\nالريبو فيه حاجة مكسورة؟\nGIT\nتوثيق Git بيقول إن git fsck بيتحقق من كائنات الريبو وروابطه، و--lost-found بيطلع الكائنات اللي مش مربوطة بفرع (git-scm.com/docs/git-fsck).\nالحل: fsck قبل النسخ الاحتياطي.\nجربته قبل كده؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post573",
+    "tag": "#573_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 16 يونيو · 12:00 ظهرًا",
+    "video": "videos/post573.mp4",
+    "poster": "videos/post573.jpg",
+    "caption": "#573_tricky_job\nبتقول للمستخدم إن العملية نجحت؟\nFLUTTER\nتوثيق Flutter بيقول إن SnackBar بتتعرض بـ ScaffoldMessenger.of(context).showSnackBar، وبتظهر تحت وبتختفي لوحدها بعد مدة (api.flutter.dev/flutter/material/ScaffoldMessenger-class.html).\nالحل: SnackBar مع ScaffoldMessenger.\nبتعمل الرسايل إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post574",
+    "tag": "#574_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 17 يونيو · 12:00 ظهرًا",
+    "video": "videos/post574.mp4",
+    "poster": "videos/post574.jpg",
+    "caption": "#574_tricky_job\nبتحتاج شكل الكلاس مش الكلاس؟\nPYTHON\nتوثيق Python بيقول إن typing.Protocol بتعرّف الشكل المطلوب، وأي كلاس فيه نفس الميثودز بيبقى مطابق من غير وراثة (docs.python.org/3/library/typing.html#typing.Protocol).\nالحل: Protocol بدل كلاس محدد.\nبتستخدمها؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
