@@ -5284,5 +5284,131 @@ const POSTS = [
     "video": "videos/post588.mp4",
     "poster": "videos/post588.jpg",
     "caption": "#588_tricky_job\nعايز تفلتر بقناع؟\nPYTHON\nتوثيق Python بيقول إن itertools.compress بتاخد الداتا وليستة اختيار وبترجع العناصر اللي اختيارها true، وبتقف لما واحد منهم يخلص (docs.python.org/3/library/itertools.html#itertools.compress).\nالحل: compress بدل zip وشرط.\nبتفلتر إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+{
+    "id": "post589",
+    "tag": "#589_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 2 يوليو · 12:00 ظهرًا",
+    "video": "videos/post589.mp4",
+    "poster": "videos/post589.jpg",
+    "caption": "#589_tricky_job\nبتعرف إمتى تجيب صفحة جديدة؟\nFLUTTER\nتوثيق Flutter بيقول إن NotificationListener بتسمع إشعارات السكرول زي ScrollNotification، وposition.pixels وmaxScrollExtent بيقولوا إنت فين (api.flutter.dev/flutter/widgets/NotificationListener-class.html).\nالحل: NotificationListener حوالين الليستة.\nبتعمل التحميل إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post590",
+    "tag": "#590_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 3 يوليو · 12:00 ظهرًا",
+    "video": "videos/post590.mp4",
+    "poster": "videos/post590.jpg",
+    "caption": "#590_tricky_job\nدالة على ليستة من الصفوف؟\nPYTHON\nتوثيق Python بيقول إن itertools.starmap بتفك كل صف وتنادي الدالة بيه، والنتيجة كسولة (docs.python.org/3/library/itertools.html#itertools.starmap).\nالحل: starmap بدل الحلقة.\nبتطبقها إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post591",
+    "tag": "#591_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 4 يوليو · 12:00 ظهرًا",
+    "video": "videos/post591.mp4",
+    "poster": "videos/post591.jpg",
+    "caption": "#591_tricky_job\nبتقارن عمودين فيهم NULL؟\nSQL\nتوثيق PostgreSQL بيقول إن GREATEST بترجع أكبر قيمة وبتتجاهل NULL، وLEAST بتعمل العكس (postgresql.org/docs/current/functions-conditional.html).\nالحل: GREATEST بدل CASE.\nبتستخدمها؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post592",
+    "tag": "#592_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 5 يوليو · 12:00 ظهرًا",
+    "video": "videos/post592.mp4",
+    "poster": "videos/post592.jpg",
+    "caption": "#592_tricky_job\nعايز رقم إصدار من الريبو؟\nGIT\nتوثيق Git بيقول إن git describe بياخد أقرب tag وبيضيف عدد الكوميتات والهاش، و--tags بيوسع المدى (git-scm.com/docs/git-describe).\nالحل: describe في سكربت الإصدار.\nبتعمل الإصدارات إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post593",
+    "tag": "#593_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 6 يوليو · 12:00 ظهرًا",
+    "video": "videos/post593.mp4",
+    "poster": "videos/post593.jpg",
+    "caption": "#593_tricky_job\nبتتحقق من الفورم حقل حقل؟\nFLUTTER\nتوثيق Flutter بيقول إن Form بتجمع الحقول اللي فيها validator، وvalidate على الـ GlobalKey بترجع النتيجة وتظهر الرسايل (api.flutter.dev/flutter/widgets/Form-class.html).\nالحل: Form مع GlobalKey.\nبتتحقق إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post594",
+    "tag": "#594_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 7 يوليو · 12:00 ظهرًا",
+    "video": "videos/post594.mp4",
+    "poster": "videos/post594.jpg",
+    "caption": "#594_tricky_job\nحقل محسوب جوه dataclass؟\nPYTHON\nتوثيق Python بيقول إن __post_init__ بتتنفذ بعد تعيين الحقول، فبتقدر تحسب القيم المشتقة جواها (docs.python.org/3/library/dataclasses.html#post-init-processing).\nالحل: __post_init__ للحقل المشتق.\nبتعملها إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post595",
+    "tag": "#595_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 8 يوليو · 12:00 ظهرًا",
+    "video": "videos/post595.mp4",
+    "poster": "videos/post595.jpg",
+    "caption": "#595_tricky_job\nبتمسح صف وبيطلعلك خطأ؟\nSQL\nتوثيق PostgreSQL بيقول إن ON DELETE بتحدد سلوك الأبناء وقت حذف الأب: CASCADE أو SET NULL أو RESTRICT (postgresql.org/docs/current/ddl-constraints.html).\nالحل: ON DELETE صريح على المفتاح.\nبتظبطه إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post596",
+    "tag": "#596_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 9 يوليو · 12:00 ظهرًا",
+    "video": "videos/post596.mp4",
+    "poster": "videos/post596.jpg",
+    "caption": "#596_tricky_job\nتقرير عن الفروع والـ tags؟\nGIT\nتوثيق Git بيقول إن for-each-ref بيلف على المراجع وبيطبع الحقول اللي تحددها بصيغة تنسيق (git-scm.com/docs/git-for-each-ref).\nالحل: for-each-ref في سكربت.\nبتعمل التقرير إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post597",
+    "tag": "#597_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 10 يوليو · 12:00 ظهرًا",
+    "video": "videos/post597.mp4",
+    "poster": "videos/post597.jpg",
+    "caption": "#597_tricky_job\nعايز صورة دائرية؟\nFLUTTER\nتوثيق Flutter بيقول إن ClipOval بتقص الابن على شكل بيضاوي جوه حدود الأب (api.flutter.dev/flutter/widgets/ClipOval-class.html).\nالحل: ClipOval حوالين الصورة.\nبتعملها إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post598",
+    "tag": "#598_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 11 يوليو · 12:00 ظهرًا",
+    "video": "videos/post598.mp4",
+    "poster": "videos/post598.jpg",
+    "caption": "#598_tricky_job\nعايز تجبر الأبناء ينفذوا ميثود؟\nPYTHON\nتوثيق Python بيقول إن abc.abstractmethod بتمنع إنشاء الكلاس الأساسي، وأي ابن مش منفذ الميثود مش هيتعمل منه كائن (docs.python.org/3/library/abc.html).\nالحل: abstractmethod على الميثود.\nبتفرض الشكل إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post599",
+    "tag": "#599_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 12 يوليو · 12:00 ظهرًا",
+    "video": "videos/post599.mp4",
+    "poster": "videos/post599.jpg",
+    "caption": "#599_tricky_job\nالفهرس بقى تقيل أو تالف؟\nSQL\nتوثيق PostgreSQL بيقول إن REINDEX بيعيد بناء الفهرس من البيانات من الأول، وبينضف المساحة الزايدة (postgresql.org/docs/current/sql-reindex.html).\nالحل: REINDEX CONCURRENTLY.\nجربته؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post600",
+    "tag": "#600_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 13 يوليو · 12:00 ظهرًا",
+    "video": "videos/post600.mp4",
+    "poster": "videos/post600.jpg",
+    "caption": "#600_tricky_job\nعملت tag غلط وعايز تشيله؟\nGIT\nتوثيق Git بيقول إن git tag -d بتمسح الـ tag محليا، ومسحه من الريموت بيحتاج git push origin --delete (git-scm.com/docs/git-tag).\nالحل: امسح محليا ومرفوع.\nبتمسح الإصدارات إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post601",
+    "tag": "#601_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 14 يوليو · 12:00 ظهرًا",
+    "video": "videos/post601.mp4",
+    "poster": "videos/post601.jpg",
+    "caption": "#601_tricky_job\nالأنيميشن بياكل بطارية؟\nFLUTTER\nتوثيق Flutter بيقول إن TickerProvider بيوفر المؤقت للـ AnimationController، والحركة بتتوقف لما الشاشة مش ظاهرة (api.flutter.dev/flutter/scheduler/TickerProvider-class.html).\nالحل: SingleTickerProviderStateMixin.\nبتعمل الأنيميشن إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #Performance"
+  },
+  {
+    "id": "post602",
+    "tag": "#602_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 15 يوليو · 12:00 ظهرًا",
+    "video": "videos/post602.mp4",
+    "poster": "videos/post602.jpg",
+    "caption": "#602_tricky_job\nشروط كتير على نفس القيمة؟\nPYTHON\nتوثيق Python بيقول إن match-case بتقارن القيمة بأنماط، وبتشتغل مع الأنواع والقوائم والقواميس (docs.python.org/3/reference/compound_stmts.html#the-match-statement).\nالحل: match-case بدل سلسلة elif.\nبتكتب الشروط إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
