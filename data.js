@@ -5662,5 +5662,131 @@ const POSTS = [
     "video": "videos/post630.mp4",
     "poster": "videos/post630.jpg",
     "caption": "#630_tricky_job\nملف مؤقت جوه الكود؟\nPYTHON\nتوثيق Python بيقول إن tempfile.NamedTemporaryFile بتعمل ملف باسم فريد وبتحذفه لما تقفل، وdelete=False بتسيبه (docs.python.org/3/library/tempfile.html#tempfile.NamedTemporaryFile).\nالحل: NamedTemporaryFile بدل اسم ثابت.\nبتتعامل مع المؤقت إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post631",
+    "tag": "#631_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 13 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post631.mp4",
+    "poster": "videos/post631.jpg",
+    "caption": "#631_tricky_job\nهيدر بيختفي وليستة وراه؟\nFLUTTER\nتوثيق Flutter بيقول إن NestedScrollView بتخلي مناطق السكرول تشتغل مع بعض، والهيدر بيتحرك مع الليستة (api.flutter.dev/flutter/widgets/NestedScrollView-class.html).\nالحل: NestedScrollView للربط.\nبتعملها إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post632",
+    "tag": "#632_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 14 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post632.mp4",
+    "poster": "videos/post632.jpg",
+    "caption": "#632_tricky_job\nالديكوريتور ضيّع اسم الدالة؟\nPYTHON\nتوثيق Python بيقول إن functools.wraps بينقل الاسم والـ docstring والخصائص للدالة المزيّنة (docs.python.org/3/library/functools.html#functools.wraps).\nالحل: wraps على الدالة الداخلية.\nبتكتب الديكوريتور إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post633",
+    "tag": "#633_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 15 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post633.mp4",
+    "poster": "videos/post633.jpg",
+    "caption": "#633_tricky_job\nالداتابيز واقفة ومين ماسك؟\nSQL\nتوثيق PostgreSQL بيقول إن pg_locks بيعرض الأقفال الحالية بنوعها والعلاقة والجلسة اللي طلبتها (postgresql.org/docs/current/view-pg-locks.html).\nالحل: اقرا pg_locks مع pg_stat_activity.\nبتفحص الأقفال إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post634",
+    "tag": "#634_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 16 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post634.mp4",
+    "poster": "videos/post634.jpg",
+    "caption": "#634_tricky_job\nعايز ترجع كوميتات محلية؟\nGIT\nتوثيق Git بيقول إن reset --soft بيسيب التغييرات مرحّلة، و--mixed بترجعها للشغل، و--hard بيمسحها (git-scm.com/docs/git-reset).\nالحل: soft أو mixed حسب الحاجة.\nبترجع الكوميتات إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post635",
+    "tag": "#635_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 17 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post635.mp4",
+    "poster": "videos/post635.jpg",
+    "caption": "#635_tricky_job\nإعدادات على أكتر من مستوى؟\nPYTHON\nتوثيق Python بيقول إن ChainMap بتجمع كذا قاموس وبتدور فيهم بالترتيب، وأول قيمة بتلاقيها هي اللي بترجع (docs.python.org/3/library/collections.html#collections.ChainMap).\nالحل: ChainMap بدل النسخ.\nبتدير الإعدادات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post636",
+    "tag": "#636_tricky_job",
+    "topic": "SQL",
+    "date": "الأربعاء 18 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post636.mp4",
+    "poster": "videos/post636.jpg",
+    "caption": "#636_tricky_job\nمين الجداول اللي عليها شغل؟\nSQL\nتوثيق PostgreSQL بيقول إن pg_stat_user_tables بيعرض الصفوف الحية والميتة وعدد التحديثات وآخر تنضيف (postgresql.org/docs/current/monitoring-stats.html).\nالحل: قيس من pg_stat_user_tables.\nبتتابع الجداول إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post637",
+    "tag": "#637_tricky_job",
+    "topic": "GIT",
+    "date": "الخميس 19 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post637.mp4",
+    "poster": "videos/post637.jpg",
+    "caption": "#637_tricky_job\nعايز حجم التغيير قبل الكوميت؟\nGIT\nتوثيق Git بيقول إن --stat بيعرض ملخص لكل ملف بعدد الأسطر المضافة والمحذوفة وإجمالي (git-scm.com/docs/git-diff).\nالحل: diff --stat قبل الكوميت.\nبتشوف الحجم إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post638",
+    "tag": "#638_tricky_job",
+    "topic": "PYTHON",
+    "date": "الجمعة 20 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post638.mp4",
+    "poster": "videos/post638.jpg",
+    "caption": "#638_tricky_job\nبترتب بمفتاح من قاموس؟\nPYTHON\nتوثيق Python بيقول إن operator.itemgetter بتعمل دالة بترجع العنصر المحدد، وبتنفع كـ key في sorted (docs.python.org/3/library/operator.html#operator.itemgetter).\nالحل: itemgetter بدل لامبدا.\nبترتب إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post639",
+    "tag": "#639_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 21 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post639.mp4",
+    "poster": "videos/post639.jpg",
+    "caption": "#639_tricky_job\nبتسجل الخدمات بإيدك؟\nFLUTTER\nتوثيق GetIt بيقول إنك بتسجل الكائنات مرة واحدة وبتجيبها من أي مكان، مع خيارات singleton وlazy (pub.dev/packages/get_it).\nالحل: سجل الخدمات في GetIt.\nبتسجل الخدمات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #Architecture"
+  },
+  {
+    "id": "post640",
+    "tag": "#640_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 22 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post640.mp4",
+    "poster": "videos/post640.jpg",
+    "caption": "#640_tricky_job\nقاموس بمفاتيح معروفة؟\nPYTHON\nتوثيق Python بيقول إن TypedDict بتعرّف مفاتيح القاموس وأنواعها، وأدوات الفحص بتلاقي المفتاح أو النوع الغلط (docs.python.org/3/library/typing.html#typing.TypedDict).\nالحل: TypedDict لشكل القاموس.\nبتعرّف الشكل إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post641",
+    "tag": "#641_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 23 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post641.mp4",
+    "poster": "videos/post641.jpg",
+    "caption": "#641_tricky_job\nعايز تنقل التغييرات لداتابيز تانية؟\nSQL\nتوثيق PostgreSQL بيقول إن logical replication بتبعت التغييرات على مستوى الصفوف من الناشر للمشترك، وبتقدر تختار الجداول (postgresql.org/docs/current/logical-replication.html).\nالحل: publication وsubscription.\nبتنقل التغييرات إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post642",
+    "tag": "#642_tricky_job",
+    "topic": "PYTHON",
+    "date": "الثلاثاء 24 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post642.mp4",
+    "poster": "videos/post642.jpg",
+    "caption": "#642_tricky_job\nبتكتب أرقام الثوابت بإيدك؟\nPYTHON\nتوثيق Python بيقول إن enum.auto بتدي كل عضو قيمة تلقائية، فمش محتاج تكتب الأرقام بنفسك (docs.python.org/3/library/enum.html#enum.auto).\nالحل: auto بدل الترقيم.\nبتعرّف الثوابت إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post643",
+    "tag": "#643_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 25 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post643.mp4",
+    "poster": "videos/post643.jpg",
+    "caption": "#643_tricky_job\nعايز تخفف شفافية عنصر؟\nFLUTTER\nتوثيق Flutter بيقول إن Opacity بتطبق شفافية على الابن، ولو صفر مش بيترسم لكن مساحته بتفضل (api.flutter.dev/flutter/widgets/Opacity-class.html).\nالحل: Opacity بدل الإخفاء.\nبتخفف الشفافية إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post644",
+    "tag": "#644_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 26 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post644.mp4",
+    "poster": "videos/post644.jpg",
+    "caption": "#644_tricky_job\nعايز تحول dataclass لقاموس؟\nPYTHON\nتوثيق Python بيقول إن dataclasses.asdict بتحول الكائن وقيمه المتداخلة لقواميس وليستات (docs.python.org/3/library/dataclasses.html#dataclasses.asdict).\nالحل: asdict بدل التحويل اليدوي.\nبتحول الكائنات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
