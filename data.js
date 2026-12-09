@@ -5788,5 +5788,131 @@ const POSTS = [
     "video": "videos/post644.mp4",
     "poster": "videos/post644.jpg",
     "caption": "#644_tricky_job\nعايز تحول dataclass لقاموس؟\nPYTHON\nتوثيق Python بيقول إن dataclasses.asdict بتحول الكائن وقيمه المتداخلة لقواميس وليستات (docs.python.org/3/library/dataclasses.html#dataclasses.asdict).\nالحل: asdict بدل التحويل اليدوي.\nبتحول الكائنات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post645",
+    "tag": "#645_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 27 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post645.mp4",
+    "poster": "videos/post645.jpg",
+    "caption": "#645_tricky_job\nنص فيه أجزاء ملوّنة؟\nFLUTTER\nتوثيق Flutter بيقول إن Text.rich بتاخد TextSpan وكل جزء ليه ستايله، والسبانز بتتداخل (api.flutter.dev/flutter/widgets/Text/Text.rich.html).\nالحل: Text.rich بدل Row.\nبتنسّق النصوص إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post646",
+    "tag": "#646_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 28 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post646.mp4",
+    "poster": "videos/post646.jpg",
+    "caption": "#646_tricky_job\nعايز أول جزء بس من ليستة؟\nPYTHON\nتوثيق Python بيقول إن takewhile بترجع العناصر طول ما الشرط true وأول ما يبقى false بتقف (docs.python.org/3/library/itertools.html#itertools.takewhile).\nالحل: takewhile للجزء الأول.\nبتاخد الجزء الأول إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post647",
+    "tag": "#647_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 29 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post647.mp4",
+    "poster": "videos/post647.jpg",
+    "caption": "#647_tricky_job\nكل مستخدم يشوف صفوفه بس؟\nSQL\nتوثيق PostgreSQL بيقول إن Row Level Security بتخلي الداتابيز تفلتر الصفوف لكل دور حسب السياسة (postgresql.org/docs/current/ddl-rowsecurity.html).\nالحل: RLS وسياسة للصفوف.\nبتأمن الصفوف إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post648",
+    "tag": "#648_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 30 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post648.mp4",
+    "poster": "videos/post648.jpg",
+    "caption": "#648_tricky_job\nعايز الكوميتات من غير تفاصيل؟\nGIT\nتوثيق Git بيقول إن rev-list بيطبع الهاشات بس وبيقبل مدى وفلترة بالتاريخ والمؤلف (git-scm.com/docs/git-rev-list).\nالحل: rev-list بدل log.\nبتعد الكوميتات إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post649",
+    "tag": "#649_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 31 أغسطس · 12:00 ظهرًا",
+    "video": "videos/post649.mp4",
+    "poster": "videos/post649.jpg",
+    "caption": "#649_tricky_job\nالنص طالع بره الكارت؟\nFLUTTER\nتوثيق Flutter بيقول إن FittedBox بتكبر أو تصغر الابن عشان يدخل في القيود المتاحة (api.flutter.dev/flutter/widgets/FittedBox-class.html).\nالحل: FittedBox حوالين النص.\nبتظبط المقاسات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post650",
+    "tag": "#650_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 1 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post650.mp4",
+    "poster": "videos/post650.jpg",
+    "caption": "#650_tricky_job\nعايز تتخطى أول جزء؟\nPYTHON\nتوثيق Python بيقول إن dropwhile بتتخطى العناصر طول ما الشرط true وبعدها بترجع الباقي (docs.python.org/3/library/itertools.html#itertools.dropwhile).\nالحل: dropwhile للتخطي.\nبتتخطى الأجزاء إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post651",
+    "tag": "#651_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 2 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post651.mp4",
+    "poster": "videos/post651.jpg",
+    "caption": "#651_tricky_job\nالتطبيق داخل بصلاحية المالك؟\nSQL\nتوثيق PostgreSQL بيقول إن GRANT بتدي صلاحيات محددة على جداول أو schemas لدور معين (postgresql.org/docs/current/sql-grant.html).\nالحل: دور محدود وGRANT محدد.\nبتدير الصلاحيات إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post652",
+    "tag": "#652_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 3 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post652.mp4",
+    "poster": "videos/post652.jpg",
+    "caption": "#652_tricky_job\nأنهي فرع اندمج فعلًا؟\nGIT\nتوثيق Git بيقول إن show-branch بيعرض الفروع جنب بعض بعلامات توضح الكوميتات المشتركة والمختلفة (git-scm.com/docs/git-show-branch).\nالحل: show-branch قبل الدمج.\nبتفحص الفروع إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post653",
+    "tag": "#653_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 4 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post653.mp4",
+    "poster": "videos/post653.jpg",
+    "caption": "#653_tricky_job\nالمستخدم عايز ينسخ النص؟\nFLUTTER\nتوثيق Flutter بيقول إن SelectableText بتعرض النص وتسمح بتحديده ونسخه (api.flutter.dev/flutter/material/SelectableText-class.html).\nالحل: SelectableText بدل Text.\nبتعرض النصوص إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post654",
+    "tag": "#654_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 5 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post654.mp4",
+    "poster": "videos/post654.jpg",
+    "caption": "#654_tricky_job\nعايز رقم بحجم ثابت؟\nPYTHON\nتوثيق Python بيقول إن zfill بتحط أصفار على الشمال لحد الطول المطلوب (docs.python.org/3/library/stdtypes.html#str.zfill).\nالحل: zfill بدل الحلقات.\nبتظبط الأرقام إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post655",
+    "tag": "#655_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 6 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post655.mp4",
+    "poster": "videos/post655.jpg",
+    "caption": "#655_tricky_job\nالاستعلام بياخد جدول غلط؟\nSQL\nتوثيق PostgreSQL بيقول إن search_path بيحدد ترتيب البحث عن الجداول والدوال (postgresql.org/docs/current/ddl-schemas.html#DDL-SCHEMAS-PATH).\nالحل: search_path واضح.\nبتدير الـ schemas إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post656",
+    "tag": "#656_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 7 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post656.mp4",
+    "poster": "videos/post656.jpg",
+    "caption": "#656_tricky_job\nإيه الملفات اللي Git بيتابعها؟\nGIT\nتوثيق Git بيقول إن ls-files بيطبع الملفات المتتبعة في الفهرس (git-scm.com/docs/git-ls-files).\nالحل: ls-files بدل find.\nبتفحص الملفات إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post657",
+    "tag": "#657_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 8 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post657.mp4",
+    "poster": "videos/post657.jpg",
+    "caption": "#657_tricky_job\nقسم يفتح ويقفل لوحده؟\nFLUTTER\nتوثيق Flutter بيقول إن ExpansionTile بتعرض عنوان وبتفتح على محتوى لما تدوس (api.flutter.dev/flutter/material/ExpansionTile-class.html).\nالحل: ExpansionTile للأقسام.\nبتعمل الأقسام دي إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post658",
+    "tag": "#658_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 9 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post658.mp4",
+    "poster": "videos/post658.jpg",
+    "caption": "#658_tricky_job\nفين مكان العنصر في ليستة مرتبة؟\nPYTHON\nتوثيق Python بيقول إن bisect_left بترجع نقطة الإدخال اللي تحافظ على الترتيب (docs.python.org/3/library/bisect.html#bisect.bisect_left).\nالحل: bisect_left بدل اللف.\nبتدخل العناصر إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
