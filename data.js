@@ -5410,5 +5410,131 @@ const POSTS = [
     "video": "videos/post602.mp4",
     "poster": "videos/post602.jpg",
     "caption": "#602_tricky_job\nشروط كتير على نفس القيمة؟\nPYTHON\nتوثيق Python بيقول إن match-case بتقارن القيمة بأنماط، وبتشتغل مع الأنواع والقوائم والقواميس (docs.python.org/3/reference/compound_stmts.html#the-match-statement).\nالحل: match-case بدل سلسلة elif.\nبتكتب الشروط إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post603",
+    "tag": "#603_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 16 يوليو · 12:00 ظهرًا",
+    "video": "videos/post603.mp4",
+    "poster": "videos/post603.jpg",
+    "caption": "#603_tricky_job\nعايز العنصر يكبر لما تدوس؟\nFLUTTER\nتوثيق Flutter بيقول إن Transform.scale بتعمل تحويل مقياس حوالين الابن، وalignment بتحدد نقطة التحويل (api.flutter.dev/flutter/widgets/Transform-class.html).\nالحل: Transform.scale مع أنيميشن.\nبتعمل تأثير الضغط إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post604",
+    "tag": "#604_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 17 يوليو · 12:00 ظهرًا",
+    "video": "videos/post604.mp4",
+    "poster": "videos/post604.jpg",
+    "caption": "#604_tricky_job\nبتجمع ليستة في قيمة واحدة؟\nPYTHON\nتوثيق Python بيقول إن functools.reduce بتطبق دالة على عنصرين وتمرر النتيجة مع اللي بعده لحد ما تخلص (docs.python.org/3/library/functools.html#functools.reduce).\nالحل: reduce للعمليات التراكمية.\nبتجمع القيم إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post605",
+    "tag": "#605_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 18 يوليو · 12:00 ظهرًا",
+    "video": "videos/post605.mp4",
+    "poster": "videos/post605.jpg",
+    "caption": "#605_tricky_job\nجلسات مفتوحة ومفيش شغل؟\nSQL\nتوثيق PostgreSQL بيقول إن idle_in_transaction_session_timeout بيقفل الجلسة اللي قاعدة في ترانزاكشن من غير شغل بعد المدة (postgresql.org/docs/current/runtime-config-client.html).\nالحل: مهلة على الجلسة الخاملة.\nبتتابعها إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post606",
+    "tag": "#606_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 19 يوليو · 12:00 ظهرًا",
+    "video": "videos/post606.mp4",
+    "poster": "videos/post606.jpg",
+    "caption": "#606_tricky_job\nعايز تشوف شكل الفروع؟\nGIT\nتوثيق Git بيقول إن --graph بيرسم الكوميتات بخطوط توضح الفروع والدمج، و--all بيضيف كل المراجع (git-scm.com/docs/git-log).\nالحل: log --graph --all.\nجربته؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post607",
+    "tag": "#607_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 20 يوليو · 12:00 ظهرًا",
+    "video": "videos/post607.mp4",
+    "poster": "videos/post607.jpg",
+    "caption": "#607_tricky_job\nبتعرض شبكة صور؟\nFLUTTER\nتوثيق Flutter بيقول إن GridView بتعرض الأبناء في شبكة، وSliverGridDelegate بتحدد عدد الأعمدة أو عرض الخلية (api.flutter.dev/flutter/widgets/GridView-class.html).\nالحل: GridView.builder للشبكة.\nبتعرض الشبكات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post608",
+    "tag": "#608_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 21 يوليو · 12:00 ظهرًا",
+    "video": "videos/post608.mp4",
+    "poster": "videos/post608.jpg",
+    "caption": "#608_tricky_job\nعايز حاصل ضرب الأرقام؟\nPYTHON\nتوثيق Python بيقول إن math.prod بترجع حاصل ضرب عناصر الـ iterable، وبتقبل start كقيمة ابتدائية (docs.python.org/3/library/math.html#math.prod).\nالحل: math.prod بدل الحلقة.\nبتحسبها إزاي؟\n#Neo #tricky_job #Python #PythonTips #Data"
+  },
+  {
+    "id": "post609",
+    "tag": "#609_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 22 يوليو · 12:00 ظهرًا",
+    "video": "videos/post609.mp4",
+    "poster": "videos/post609.jpg",
+    "caption": "#609_tricky_job\nالاستعلام بينزل للجدول كتير؟\nSQL\nتوثيق PostgreSQL بيقول إن أعمدة INCLUDE بتتخزن في أوراق الفهرس من غير ما تدخل في الترتيب، فبتخلي الفهرس يغطي الاستعلام (postgresql.org/docs/current/sql-createindex.html).\nالحل: INCLUDE للأعمدة الزيادة.\nبتبني الفهارس إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Performance"
+  },
+  {
+    "id": "post610",
+    "tag": "#610_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 23 يوليو · 12:00 ظهرًا",
+    "video": "videos/post610.mp4",
+    "poster": "videos/post610.jpg",
+    "caption": "#610_tricky_job\nعايز تقرا كوميت من غير checkout؟\nGIT\nتوثيق Git بيقول إن cat-file بيقرا أي كائن بالهاش، و-p بيطبع المحتوى و-t النوع و-s الحجم (git-scm.com/docs/git-cat-file).\nالحل: cat-file بدل checkout.\nجربته؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post611",
+    "tag": "#611_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 24 يوليو · 12:00 ظهرًا",
+    "video": "videos/post611.mp4",
+    "poster": "videos/post611.jpg",
+    "caption": "#611_tricky_job\nعايز انتقال بشكل مخصوص؟\nFLUTTER\nتوثيق Flutter بيقول إن PageRouteBuilder بتديك transitionDuration وpageBuilder وtransitionsBuilder للتحكم في انتقال الصفحة (api.flutter.dev/flutter/widgets/PageRouteBuilder-class.html).\nالحل: PageRouteBuilder للانتقال.\nبتعمل الانتقالات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post612",
+    "tag": "#612_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 25 يوليو · 12:00 ظهرًا",
+    "video": "videos/post612.mp4",
+    "poster": "videos/post612.jpg",
+    "caption": "#612_tricky_job\nبتبني JSON بإيدك؟\nPYTHON\nتوثيق Python بيقول إن json.dumps بتحول الكائن لنص JSON، ومعاها ensure_ascii وindent وdefault (docs.python.org/3/library/json.html#json.dumps).\nالحل: json.dumps بدل النص اليدوي.\nبتبني الـ JSON إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post613",
+    "tag": "#613_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 26 يوليو · 12:00 ظهرًا",
+    "video": "videos/post613.mp4",
+    "poster": "videos/post613.jpg",
+    "caption": "#613_tricky_job\nعمود بيتحسب تلقائي؟\nSQL\nتوثيق PostgreSQL بيقول إن العمود المولّد بيتحسب من تعبير على أعمدة تانية مع كل كتابة، ومش بيتكتب من التطبيق (postgresql.org/docs/current/ddl-generated-columns.html).\nالحل: GENERATED ALWAYS AS.\nبتعملها إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post614",
+    "tag": "#614_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 27 يوليو · 12:00 ظهرًا",
+    "video": "videos/post614.mp4",
+    "poster": "videos/post614.jpg",
+    "caption": "#614_tricky_job\nعايز كل المراجع وهاشاتها؟\nGIT\nتوثيق Git بيقول إن show-ref بيطبع كل المراجع بالهاش، و--heads و--tags بيفلتروا النوع (git-scm.com/docs/git-show-ref).\nالحل: show-ref بدل branch.\nبتفحص المراجع إزاي؟\n#Neo #tricky_job #Git #DevOps #DevTips"
+  },
+  {
+    "id": "post615",
+    "tag": "#615_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 28 يوليو · 12:00 ظهرًا",
+    "video": "videos/post615.mp4",
+    "poster": "videos/post615.jpg",
+    "caption": "#615_tricky_job\nبتاخد إدخال من المستخدم؟\nFLUTTER\nتوثيق Flutter بيقول إن TextField بتاخد TextEditingController للتحكم في النص، وonChanged وkeyboardType للتفاعل (api.flutter.dev/flutter/material/TextField-class.html).\nالحل: TextField مع controller.\nبتاخد الإدخال إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post616",
+    "tag": "#616_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 29 يوليو · 12:00 ظهرًا",
+    "video": "videos/post616.mp4",
+    "poster": "videos/post616.jpg",
+    "caption": "#616_tricky_job\nقاموس بمفاتيح وقيم فاضية؟\nPYTHON\nتوثيق Python بيقول إن dict.fromkeys بتعمل قاموس من ليستة مفاتيح بقيمة واحدة لكلهم، والقيمة المترابطة بتتشترك (docs.python.org/3/library/stdtypes.html#dict.fromkeys).\nالحل: fromkeys للقيم الثابتة بس.\nبتعملها إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
