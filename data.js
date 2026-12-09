@@ -6040,5 +6040,131 @@ const POSTS = [
     "video": "videos/post672.mp4",
     "poster": "videos/post672.jpg",
     "caption": "#672_tricky_job\nالتوقيت بيتحول غلط؟\nPYTHON\nتوثيق Python بيقول إن ZoneInfo بتحمل المنطقة من قاعدة بيانات IANA وبتاخد التوقيت الصيفي في الحساب (docs.python.org/3/library/zoneinfo.html).\nالحل: zoneinfo بدل التوقيت المحلي.\nبتظبط التوقيت إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post673",
+    "tag": "#673_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 24 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post673.mp4",
+    "poster": "videos/post673.jpg",
+    "caption": "#673_tricky_job\nعنصر بيطير بين الشاشتين؟\nFLUTTER\nتوثيق Flutter بيقول إن Hero بيربط عنصرين بنفس الـ tag وبيعمل حركة بينهم وقت التنقل (api.flutter.dev/flutter/widgets/Hero-class.html).\nالحل: Hero بنفس الـ tag في الاتنين.\nبتعمل الانتقال ده إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post674",
+    "tag": "#674_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 25 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post674.mp4",
+    "poster": "videos/post674.jpg",
+    "caption": "#674_tricky_job\nاختبار بيعمل طلب شبكة؟\nPYTHON\nتوثيق Python بيقول إن patch بيستبدل الكائن بمحاكي في نطاق محدد وبيرجعه بعد النطاق (docs.python.org/3/library/unittest.mock.html#unittest.mock.patch).\nالحل: patch بدل الطلب الحقيقي.\nبتعمل الاختبارات إزاي؟\n#Neo #tricky_job #Python #PythonTips #Testing"
+  },
+  {
+    "id": "post675",
+    "tag": "#675_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 26 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post675.mp4",
+    "poster": "videos/post675.jpg",
+    "caption": "#675_tricky_job\nالاستعلام بطيء ومش عارف ليه؟\nSQL\nتوثيق PostgreSQL بيقول إن EXPLAIN مع ANALYZE وBUFFERS بيطلع الخطة بأوقات فعلية وقراءة الكاش والقرص (postgresql.org/docs/current/sql-explain.html).\nالحل: EXPLAIN (ANALYZE, BUFFERS).\nبتحلل الاستعلامات إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post676",
+    "tag": "#676_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 27 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post676.mp4",
+    "poster": "videos/post676.jpg",
+    "caption": "#676_tricky_job\nفروع بعيدة ميتة في القايمة؟\nGIT\nتوثيق Git بيقول إن --prune بيشيل المراجع البعيدة اللي بقت مش موجودة على السيرفر (git-scm.com/docs/git-fetch).\nالحل: fetch --prune كل يوم.\nبتنضف الفروع إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post677",
+    "tag": "#677_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 28 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post677.mp4",
+    "poster": "videos/post677.jpg",
+    "caption": "#677_tricky_job\nصورة محتاجة تكبير وسحب؟\nFLUTTER\nتوثيق Flutter بيقول إن InteractiveViewer بتدعم التكبير والسحب مع حدود للمقياس (api.flutter.dev/flutter/widgets/InteractiveViewer-class.html).\nالحل: InteractiveViewer حوالين الصورة.\nبتعمل التكبير إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post678",
+    "tag": "#678_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 29 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post678.mp4",
+    "poster": "videos/post678.jpg",
+    "caption": "#678_tricky_job\nتغيير امتداد ملف بأمان؟\nPYTHON\nتوثيق Python بيقول إن with_suffix بترجع مسار جديد بنفس الاسم بامتداد تاني (docs.python.org/3/library/pathlib.html#pathlib.PurePath.with_suffix).\nالحل: with_suffix بدل التقسيم.\nبتغير الامتدادات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post679",
+    "tag": "#679_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 30 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post679.mp4",
+    "poster": "videos/post679.jpg",
+    "caption": "#679_tricky_job\nسكربت بيشتغل مرتين مع بعض؟\nSQL\nتوثيق PostgreSQL بيقول إن pg_advisory_lock بتمسك قفل على مستوى التطبيق بمفتاح تختاره (postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADVISORY-LOCKS).\nالحل: advisory lock حوالين المهمة.\nبتمنع التداخل إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post680",
+    "tag": "#680_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 1 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post680.mp4",
+    "poster": "videos/post680.jpg",
+    "caption": "#680_tricky_job\nملف دخل التجهيز بالغلط؟\nGIT\nتوثيق Git بيقول إن restore --staged بتشيل الملف من منطقة التجهيز وبتسيب تعديلاتك زي ما هي (git-scm.com/docs/git-restore).\nالحل: restore --staged للملف.\nبتظبط التجهيز إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post681",
+    "tag": "#681_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 2 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post681.mp4",
+    "poster": "videos/post681.jpg",
+    "caption": "#681_tricky_job\nكارت بحواف مايلة؟\nFLUTTER\nتوثيق Flutter بيقول إن ClipPath بتقص الابن بمسار من CustomClipper (api.flutter.dev/flutter/widgets/ClipPath-class.html).\nالحل: ClipPath مع CustomClipper.\nبتقص العناصر إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post682",
+    "tag": "#682_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 3 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post682.mp4",
+    "poster": "videos/post682.jpg",
+    "caption": "#682_tricky_job\nملفات مؤقتة بتتراكم؟\nPYTHON\nتوثيق Python بيقول إن TemporaryDirectory بتعمل مجلد مؤقت وبتشيله وكل اللي جواه بعد النطاق (docs.python.org/3/library/tempfile.html#tempfile.TemporaryDirectory).\nالحل: TemporaryDirectory في with.\nبتدير الملفات المؤقتة إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post683",
+    "tag": "#683_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 4 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post683.mp4",
+    "poster": "videos/post683.jpg",
+    "caption": "#683_tricky_job\nخطوة فشلت وضيّعت الشغل؟\nSQL\nتوثيق PostgreSQL بيقول إن SAVEPOINT بتعمل نقطة ترجع لها بـ ROLLBACK TO SAVEPOINT جوه الترانزاكشن (postgresql.org/docs/current/sql-savepoint.html).\nالحل: SAVEPOINT بين الخطوات.\nبتدير الترانزاكشن إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post684",
+    "tag": "#684_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 5 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post684.mp4",
+    "poster": "videos/post684.jpg",
+    "caption": "#684_tricky_job\nمحتاج محتوى كوميت قديم؟\nGIT\nتوثيق Git بيقول إن cat-file بيطبع نوع الكائن ومحتواه أو حجمه (git-scm.com/docs/git-cat-file).\nالحل: cat-file بدل checkout.\nبتفحص الكائنات إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post685",
+    "tag": "#685_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 6 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post685.mp4",
+    "poster": "videos/post685.jpg",
+    "caption": "#685_tricky_job\nسحب عنصر بعد ضغطة طويلة؟\nFLUTTER\nتوثيق Flutter بيقول إن LongPressDraggable بتبدأ السحب بعد ضغطة طويلة وبتقبل feedback وonDragEnd (api.flutter.dev/flutter/widgets/LongPressDraggable-class.html).\nالحل: LongPressDraggable في الليستة.\nبتعمل السحب إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post686",
+    "tag": "#686_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 7 أكتوبر · 12:00 ظهرًا",
+    "video": "videos/post686.mp4",
+    "poster": "videos/post686.jpg",
+    "caption": "#686_tricky_job\nمحتاج تعرف باراميترات دالة؟\nPYTHON\nتوثيق Python بيقول إن signature بترجع توقيع الدالة بباراميتراته وقيمه الافتراضية (docs.python.org/3/library/inspect.html#inspect.signature).\nالحل: signature بدل التحقق اليدوي.\nبتقرا التوقيعات إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
