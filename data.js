@@ -5914,5 +5914,131 @@ const POSTS = [
     "video": "videos/post658.mp4",
     "poster": "videos/post658.jpg",
     "caption": "#658_tricky_job\nفين مكان العنصر في ليستة مرتبة؟\nPYTHON\nتوثيق Python بيقول إن bisect_left بترجع نقطة الإدخال اللي تحافظ على الترتيب (docs.python.org/3/library/bisect.html#bisect.bisect_left).\nالحل: bisect_left بدل اللف.\nبتدخل العناصر إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+{
+    "id": "post659",
+    "tag": "#659_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الجمعة 10 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post659.mp4",
+    "poster": "videos/post659.jpg",
+    "caption": "#659_tricky_job\nعنصرين بيتبدلوا بخشونة؟\nFLUTTER\nتوثيق Flutter بيقول إن AnimatedCrossFade بتعمل انتقال بين عنصرين حسب crossFadeState (api.flutter.dev/flutter/widgets/AnimatedCrossFade-class.html).\nالحل: AnimatedCrossFade بين العنصرين.\nبتعمل الانتقال إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post660",
+    "tag": "#660_tricky_job",
+    "topic": "PYTHON",
+    "date": "السبت 11 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post660.mp4",
+    "poster": "videos/post660.jpg",
+    "caption": "#660_tricky_job\nالحساب التقيل بيتكرر كل مرة؟\nPYTHON\nتوثيق Python بيقول إن cached_property بتحسب القيمة أول مرة وبتخزنها على الكائن (docs.python.org/3/library/functools.html#functools.cached_property).\nالحل: cached_property بدل property.\nبتخزن القيم المحسوبة إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post661",
+    "tag": "#661_tricky_job",
+    "topic": "SQL",
+    "date": "الأحد 12 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post661.mp4",
+    "poster": "videos/post661.jpg",
+    "caption": "#661_tricky_job\nإدخال مكرر بيوقع السكربت؟\nSQL\nتوثيق PostgreSQL بيقول إن ON CONFLICT بيعالج تعارض القيد الفريد بدل ما يرمي خطأ (postgresql.org/docs/current/sql-insert.html).\nالحل: ON CONFLICT DO NOTHING.\nبتتعامل مع التكرار إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post662",
+    "tag": "#662_tricky_job",
+    "topic": "GIT",
+    "date": "الاثنين 13 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post662.mp4",
+    "poster": "videos/post662.jpg",
+    "caption": "#662_tricky_job\nforce push بيمسح شغل غيرك؟\nGIT\nتوثيق Git بيقول إن --force-with-lease بيرفض الدفع لو الفرع البعيد اتغير بعد آخر fetch (git-scm.com/docs/git-push).\nالحل: --force-with-lease بدل --force.\nبتعمل force push إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post663",
+    "tag": "#663_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الثلاثاء 14 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post663.mp4",
+    "poster": "videos/post663.jpg",
+    "caption": "#663_tricky_job\nدروب داون مش واضح للمستخدم؟\nFLUTTER\nتوثيق Flutter بيقول إن SegmentedButton بتعرض مجموعة أزرار متصلة وبتدير الاختيار (api.flutter.dev/flutter/material/SegmentedButton-class.html).\nالحل: SegmentedButton بدل الدروب داون.\nبتعرض الاختيارات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post664",
+    "tag": "#664_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأربعاء 15 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post664.mp4",
+    "poster": "videos/post664.jpg",
+    "caption": "#664_tricky_job\nفلترة بقناع من true وfalse؟\nPYTHON\nتوثيق Python بيقول إن compress بترجع العناصر اللي قناعها true وبتقف عند أقصر مدخل (docs.python.org/3/library/itertools.html#itertools.compress).\nالحل: compress بدل الحلقة.\nبتفلتر بالقناع إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post665",
+    "tag": "#665_tricky_job",
+    "topic": "SQL",
+    "date": "الخميس 16 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post665.mp4",
+    "poster": "videos/post665.jpg",
+    "caption": "#665_tricky_job\nاستعلام تقيل كل مرة؟\nSQL\nتوثيق PostgreSQL بيقول إن Materialized View بتحفظ نتيجة الاستعلام على القرص وبتتحدث بـ REFRESH (postgresql.org/docs/current/rules-materializedviews.html).\nالحل: Materialized view مع refresh.\nبتسرع الاستعلام إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post666",
+    "tag": "#666_tricky_job",
+    "topic": "GIT",
+    "date": "الجمعة 17 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post666.mp4",
+    "poster": "videos/post666.jpg",
+    "caption": "#666_tricky_job\nمحتاج فرعين في نفس الوقت؟\nGIT\nتوثيق Git بيقول إن worktree بيضيف مجلد شغال تاني على فرع مختلف من نفس الريبو (git-scm.com/docs/git-worktree).\nالحل: worktree بدل الـ stash.\nبتشتغل على فرعين إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post667",
+    "tag": "#667_tricky_job",
+    "topic": "FLUTTER",
+    "date": "السبت 18 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post667.mp4",
+    "poster": "videos/post667.jpg",
+    "caption": "#667_tricky_job\nContainer لمجرد خلفية؟\nFLUTTER\nتوثيق Flutter بيقول إن DecoratedBox بترسم Decoration حوالين الابن (api.flutter.dev/flutter/widgets/DecoratedBox-class.html).\nالحل: DecoratedBox بدل Container.\nبتزوق العناصر إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post668",
+    "tag": "#668_tricky_job",
+    "topic": "PYTHON",
+    "date": "الأحد 19 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post668.mp4",
+    "poster": "videos/post668.jpg",
+    "caption": "#668_tricky_job\nنص متعدد السطور طالع مزحلق؟\nPYTHON\nتوثيق Python بيقول إن dedent بتشيل المسافة المشتركة من بداية كل سطر (docs.python.org/3/library/textwrap.html#textwrap.dedent).\nالحل: dedent قبل الطباعة.\nبتظبط النصوص إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
+  },
+  {
+    "id": "post669",
+    "tag": "#669_tricky_job",
+    "topic": "SQL",
+    "date": "الاثنين 20 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post669.mp4",
+    "poster": "videos/post669.jpg",
+    "caption": "#669_tricky_job\nقيد جديد بيقفل الجدول؟\nSQL\nتوثيق PostgreSQL بيقول إن القيد بـ NOT VALID بيتطبق على الجديد بس وبيتحقق بعدها بـ VALIDATE CONSTRAINT (postgresql.org/docs/current/sql-altertable.html).\nالحل: NOT VALID ثم VALIDATE.\nبتضيف القيود إزاي؟\n#Neo #tricky_job #SQL #PostgreSQL #Database"
+  },
+  {
+    "id": "post670",
+    "tag": "#670_tricky_job",
+    "topic": "GIT",
+    "date": "الثلاثاء 21 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post670.mp4",
+    "poster": "videos/post670.jpg",
+    "caption": "#670_tricky_job\nمين الكوميت اللي كسر الكود؟\nGIT\nتوثيق Git بيقول إن bisect بيعمل بحث ثنائي بين كوميت سليم وكوميت بايظ (git-scm.com/docs/git-bisect).\nالحل: bisect بدل التجربة اليدوية.\nبتلاقي الكوميت البايظ إزاي؟\n#Neo #tricky_job #Git #VersionControl #DevTips"
+  },
+  {
+    "id": "post671",
+    "tag": "#671_tricky_job",
+    "topic": "FLUTTER",
+    "date": "الأربعاء 22 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post671.mp4",
+    "poster": "videos/post671.jpg",
+    "caption": "#671_tricky_job\nأقسام الشاشة بتبدل إزاي؟\nFLUTTER\nتوثيق Flutter بيقول إن TabBar مع TabBarView بيتشاركوا controller فالسحب والضغط بيتزامنوا (api.flutter.dev/flutter/material/TabBar-class.html).\nالحل: TabBar مع TabBarView.\nبتعمل التابات إزاي؟\n#Neo #tricky_job #Flutter #FlutterDev #UI"
+  },
+  {
+    "id": "post672",
+    "tag": "#672_tricky_job",
+    "topic": "PYTHON",
+    "date": "الخميس 23 سبتمبر · 12:00 ظهرًا",
+    "video": "videos/post672.mp4",
+    "poster": "videos/post672.jpg",
+    "caption": "#672_tricky_job\nالتوقيت بيتحول غلط؟\nPYTHON\nتوثيق Python بيقول إن ZoneInfo بتحمل المنطقة من قاعدة بيانات IANA وبتاخد التوقيت الصيفي في الحساب (docs.python.org/3/library/zoneinfo.html).\nالحل: zoneinfo بدل التوقيت المحلي.\nبتظبط التوقيت إزاي؟\n#Neo #tricky_job #Python #PythonTips #CleanCode"
   }
 ];
