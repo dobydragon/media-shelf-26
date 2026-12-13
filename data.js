@@ -774,7 +774,7 @@ const POSTS = [
     "date": "الاثنين 15 فبراير · 12:00 ظهرًا",
     "video": "videos/post87.mp4",
     "poster": "videos/post87.jpg",
-    "caption": "#87_tricky_job\nالمتغير مش بيتحدث في الـ loop؟\nC\nفي روبوت، الـ ISR بتغيّر flag والـ loop مستنية تتغير. مع -O2 الـ compiler بيقرا المتغير مرة ويحتفظ بيه في register، فالـ loop مبتخلصش. cppreference: أي قراءة أو كتابة على متغير volatile بتعتبر observable side effect وبتتنفّذ بالترتيب (en.cppreference.com/w/c/language/volatile).\nالحل: volatile على أي متغير بتكتبه ISR أو hardware وبتقراه في كود عادي.\nشفت infinite loop سببها الـ optimization؟\n#Neo #tricky_job #Embedded #C #Robotics"
+    "caption": "#87_tricky_job\nالمتغير مش بيتحدث في الـ loop؟\nC\nفي روبوت، الـ ISR بتغيّر flag والـ loop مستنية تتغير. مع -O2 الـ compiler بيقرا المتغير مرة ويحتفظ بيه في register، فالـ loop مبتخلصش. cppreference: أي قراءة أو كتابة على متغير volatile بتعتبر observable side effect وبتتنفّذ بالترتيب (en.cppreference.com/w/c/language/volatile).\nالحل: volatile على flag من بايت واحد بتكتبه الـ ISR وبتقراه في الكود العادي. أي قيمة أكتر من بايت أو read-modify-write محتاجة atomic access، وتوثيق avr-libc بيشرح الـ atomic macros (avrdudes.github.io/avr-libc/avr-libc-user-manual/group__util__atomic.html).\nشفت infinite loop سببها الـ optimization؟\n#Neo #tricky_job #Embedded #C #Robotics"
   },
   {
     "id": "post88",
