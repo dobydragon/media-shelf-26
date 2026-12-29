@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>أوراق بحثية · الطرق العلائقية في علم البيانات التطبيقي | 29 ديسمبر 2026</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #101827; color: #eef2f7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 28px 16px 48px; }
+    main { width: min(820px, 100%); margin: 0 auto; }
+    header h1 { font-size: 1.55rem; margin: 0 0 8px; line-height: 1.35; }
+    header p { margin: 0 0 6px; color: #c7d2e0; line-height: 1.7; }
+    .date { color: #92a0b4; font-size: .85rem; }
+    .brief { margin: 18px 0 20px; padding: 16px 18px; border: 1px solid #263449; border-radius: 14px; background: #16202f; }
+    .brief p { margin: 0 0 10px; line-height: 1.85; color: #dbe4ef; }
+    .brief p:last-child { margin-bottom: 0; }
+    .brief strong { color: #f5c775; font-weight: 700; }
+    .cta { margin: 0 0 26px; padding: 16px 18px; border: 1px solid #3a4d68; border-radius: 14px; background: #182536; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .cta .label { color: #cfe6ff; font-weight: 600; }
+    .cta .hint { display: block; color: #92a0b4; font-size: .82rem; font-weight: 400; margin-top: 4px; }
+    .zip { display: inline-block; padding: 11px 18px; border-radius: 11px; background: #f5c775; color: #101827; font-weight: 700; text-decoration: none; }
+    .zip:focus-visible { outline: 3px solid #cfe6ff; outline-offset: 3px; }
+    .papers { display: grid; gap: 14px; }
+    .paper { background: #16202f; border: 1px solid #263449; border-radius: 14px; padding: 16px 18px; }
+    .num { display: inline-block; color: #101827; background: #cfe6ff; border-radius: 999px; padding: 2px 10px; font-size: .78rem; font-weight: 700; margin-bottom: 8px; }
+    .en { direction: ltr; text-align: left; }
+    .en h2 { font-size: 1.02rem; margin: 0 0 4px; line-height: 1.45; color: #ffffff; }
+    .en .authors { margin: 0; color: #aeb9c9; font-size: .82rem; line-height: 1.5; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 8px; }
+    .tag { font-size: .76rem; color: #cfe6ff; background: #1f2c3f; border: 1px solid #2f405a; border-radius: 999px; padding: 3px 10px; }
+    .tag.oa { color: #b6f0c8; border-color: #2f5a3f; background: #172a1e; }
+    .note { margin: 0; color: #dbe4ef; line-height: 1.8; font-size: .92rem; }
+    .actions { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .download { display: inline-block; padding: 8px 14px; border-radius: 10px; background: #1f2c3f; color: #cfe6ff; text-decoration: none; border: 1px solid #2f405a; }
+    .download:focus-visible { outline: 3px solid #f5c775; outline-offset: 3px; }
+    .pages { color: #92a0b4; font-size: .78rem; }
+    footer { color: #92a0b4; font-size: .82rem; padding: 22px 2px 0; line-height: 1.8; }
+    footer a { color: #cfe6ff; }
+    @media (max-width: 420px) { body { padding: 20px 12px 36px; } .paper { padding: 14px; } .cta { padding: 14px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>الطرق العلائقية في علم البيانات التطبيقي</h1>
+      <p>ثمانِ أوراق بحثية عن جمع البيانات ومعالجتها بطرق علائقية: قواعد البيانات العلائقية والجبر العلائقي داخل خط المعالجة، تعلّم العلاقات بين السجلات، التكامل وETL، وتنقية البيانات وربطها.</p>
+      <span class="date">29 ديسمبر 2026</span>
+    </header>
+
+    <section class="brief">
+      <p><strong>كل الأوراق محكّمة ومنشورة علنًا:</strong> مؤتمرات ودوريات (SIGMOD، PVLDB، CIDR، NeurIPS) وأرشيف arXiv، وكلها متاحة للتحميل المجاني من المصدر الأصلي.</p>
+      <p>الورقة الأولى والثانية عن الطبقة العلائقية نفسها داخل خط البيانات، والثالثة والرابعة عن تنقية السجلات وربطها، والخامسة عن جمع البيانات، والسادسة والسابعة عن التعلّم فوق قاعدة بيانات علائقية، والثامنة عن الرسوم المعرفية.</p>
+    </section>
+
+    <section class="cta">
+      <div>
+        <span class="label">تحميل الثمانية مرة واحدة</span>
+        <span class="hint">ملف ZIP واحد، حجمه 9 ميجابايت تقريبًا، فيه كل الأوراق بصيغة PDF.</span>
+      </div>
+      <a class="zip" href="relational-data-science-papers.zip" download>تحميل الكل (ZIP)</a>
+    </section>
+
+    <section class="papers" aria-label="الأوراق البحثية">
+
+      <article class="paper">
+        <span class="num">01</span>
+        <div class="en">
+          <h2>Spark SQL: Relational Data Processing in Spark</h2>
+          <p class="authors">Michael Armbrust, Reynold S. Xin, Cheng Lian, Yin Huai, Davies Liu, Joseph K. Bradley, Xiangrui Meng, Tomer Kaftan, Michael J. Franklin, Ali Ghodsi, Matei Zaharia</p>
+        </div>
+        <div class="meta"><span class="tag">SIGMOD 2015</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">كيف دخل الجبر العلائقي ومحرّك استعلامات علائقي إلى Spark: بنية DataFrame وخطط الاستعلام والمُحسِّن، أي الطبقة العلائقية التي تقف تحت معظم خطوط معالجة البيانات اليوم.</p>
+        <div class="actions">
+          <a class="download" href="01-spark-sql-relational-data-processing.pdf" download>تحميل PDF</a>
+          <span class="pages">12 صفحة</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <span class="num">02</span>
+        <div class="en">
+          <h2>Ground: A Data Context Service</h2>
+          <p class="authors">Joseph M. Hellerstein, Vikram Sreekanti, Joseph E. Gonzalez, James Dalton, Akon Dey, Sreyashi Nag, Krishna Ramachandran, Sudhanshu Arora, Arka Bhattacharyya, Shirshanka Das, Mark Donsky, Gabe Fierro, Chang She, Carl Steinbach, Venkat Subramanian, Eric Sun</p>
+        </div>
+        <div class="meta"><span class="tag">CIDR 2017</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">خدمة سياق البيانات: كتالوج ونسب البيانات (lineage) واكتشافها وتكاملها داخل خط علم البيانات، وكيف تُدار العلاقات بين الجداول والسجلات من أول المصدر لآخر النموذج.</p>
+        <div class="actions">
+          <a class="download" href="02-ground-data-context-service.pdf" download>تحميل PDF</a>
+          <span class="pages">12 صفحة</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <span class="num">03</span>
+        <div class="en">
+          <h2>HoloClean: Holistic Data Repairs with Probabilistic Inference</h2>
+          <p class="authors">Theodoros Rekatsinas, Xu Chu, Ihab F. Ilyas, Christopher Ré</p>
+        </div>
+        <div class="meta"><span class="tag">PVLDB 2017</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">تنقية البيانات العلائقية باستدلال احتمالي: يجمع قيود التكامل مع إشارات إحصائية من الجدول نفسه ليصلّح القيم الخاطئة، وهو جوهر المعالجة المسبقة على بيانات علائقية.</p>
+        <div class="actions">
+          <a class="download" href="03-holoclean-data-repairs.pdf" download>تحميل PDF</a>
+          <span class="pages">12 صفحة</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <span class="num">04</span>
+        <div class="en">
+          <h2>Deep Entity Matching with Pre-Trained Language Models</h2>
+          <p class="authors">Yuliang Li, Jinfeng Li, Yoshihiko Suhara, AnHai Doan, Wang-Chiew Tan</p>
+        </div>
+        <div class="meta"><span class="tag">PVLDB 2020</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">مطابقة الكيانات (Ditto): تحديد إن كان سجلان من مصدرين مختلفين يمثّلان نفس الكيان، باستخدام نماذج لغوية مُدرَّبة مسبقًا، وهي الخطوة التي يبدأ منها دمج الجداول.</p>
+        <div class="actions">
+          <a class="download" href="04-deep-entity-matching.pdf" download>تحميل PDF</a>
+          <span class="pages">15 صفحة</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <span class="num">05</span>
+        <div class="en">
+          <h2>A Survey on Data Collection for Machine Learning: A Big Data&ndash;AI Integration Perspective</h2>
+          <p class="authors">Yuji Roh, Geon Heo, Steven Euijong Whang</p>
+        </div>
+        <div class="meta"><span class="tag">IEEE TKDE 2021</span><span class="tag">arXiv:1811.03402</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">مسح شامل لطرق جمع البيانات ووسمها وتكاملها من مصادر متعددة قبل التدريب، ويشرح أين يتقاطع جمع البيانات مع إدارة البيانات العلائقية ومعالجتها.</p>
+        <div class="actions">
+          <a class="download" href="05-data-collection-survey.pdf" download>تحميل PDF</a>
+          <span class="pages">20 صفحة</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <span class="num">06</span>
+        <div class="en">
+          <h2>Relational Deep Learning: Graph Representation Learning on Relational Databases</h2>
+          <p class="authors">Matthias Fey, Weihua Hu, Kexin Huang, Jan Eric Lenssen, Rishabh Ranjan, Joshua Robinson, Rex Ying, Jiaxuan You, Jure Leskovec</p>
+        </div>
+        <div class="meta"><span class="tag">arXiv:2312.04615</span><span class="tag">ICML 2024 (position)</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">الأساس النظري للتعلّم العلائقي العميق: تحويل قاعدة بيانات علائقية بمفاتيحها الأجنبية إلى رسم بياني والتنبؤ مباشرة منه بدل بناء خصائص يدوية.</p>
+        <div class="actions">
+          <a class="download" href="06-relational-deep-learning.pdf" download>تحميل PDF</a>
+          <span class="pages">21 صفحة</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <span class="num">07</span>
+        <div class="en">
+          <h2>RelBench: A Benchmark for Deep Learning on Relational Databases</h2>
+          <p class="authors">Joshua Robinson, Rishabh Ranjan, Weihua Hu, Kexin Huang, Jiaqi Han, Alejandro Dobles, Matthias Fey, Jan E. Lenssen, Yiwen Yuan, Zecheng Zhang, Xinwei He, Jure Leskovec</p>
+        </div>
+        <div class="meta"><span class="tag">NeurIPS 2024 (Datasets &amp; Benchmarks)</span><span class="tag">arXiv:2407.20060</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">مِقياس ومهام تنبؤ مبنية على قواعد بيانات علائقية حقيقية، مع تقسيم زمني يمنع تسرّب البيانات، لمقارنة الطرق التي تعتمد على العلاقات بين السجلات بشكل عادل.</p>
+        <div class="actions">
+          <a class="download" href="07-relbench-benchmark.pdf" download>تحميل PDF</a>
+          <span class="pages">33 صفحة</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <span class="num">08</span>
+        <div class="en">
+          <h2>A Survey on Knowledge Graphs: Representation, Acquisition and Applications</h2>
+          <p class="authors">Shaoxiong Ji, Shirui Pan, Erik Cambria, Pekka Marttinen, Philip S. Yu</p>
+        </div>
+        <div class="meta"><span class="tag">IEEE TNNLS 2021</span><span class="tag">arXiv:2002.00388</span><span class="tag oa">متاح مجانًا</span></div>
+        <p class="note">الرسوم المعرفية: كيف تُبنى العلاقات بين الكيانات وتُمثَّل وتُستكمل وتُستخدم في التطبيقات، وهو الامتداد الرسمي للبيانات العلائقية في التطبيقات الحديثة.</p>
+        <div class="actions">
+          <a class="download" href="08-knowledge-graphs-survey.pdf" download>تحميل PDF</a>
+          <span class="pages">27 صفحة</span>
+        </div>
+      </article>
+
+    </section>
+
+    <footer>
+      كل ملف هنا هو نسخة PDF كاملة من الورقة كما نشرها أصحابها، ومصادرها الأصلية: مكتبة ACM الرقمية (SIGMOD)، وvldb.org (PVLDB)، وcidrdb.org (CIDR)، وarXiv، ومطبوعات NeurIPS. آخر تحديث: 29 ديسمبر 2026.
+    </footer>
+  </main>
+</body>
+</html>
