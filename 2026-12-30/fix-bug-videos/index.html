@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>فيديوهات #fix_bug | 30 ديسمبر 2026</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #101827; color: #eef2f7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 28px 16px 48px; }
+    main { width: min(760px, 100%); margin: 0 auto; }
+    header h1 { font-size: 1.6rem; margin: 0 0 6px; }
+    header p { margin: 0 0 6px; color: #c7d2e0; }
+    .date { color: #92a0b4; font-size: .85rem; }
+    .brief { margin: 18px 0 26px; padding: 16px 18px; border: 1px solid #263449; border-radius: 14px; background: #16202f; }
+    .brief .hashtag { display: inline-block; font-weight: 700; color: #101827; background: #f5c775; border-radius: 999px; padding: 4px 12px; font-size: 1rem; }
+    .brief p { margin: 12px 0 0; line-height: 1.7; color: #c7d2e0; }
+    .clips { display: grid; gap: 16px; }
+    .clip { background: #16202f; border: 1px solid #263449; border-radius: 14px; padding: 16px 18px; }
+    .clip-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+    .clip-head h2 { font-size: 1.1rem; margin: 0; line-height: 1.5; }
+    .num { display: inline-block; font-weight: 700; color: #101827; background: #f5c775; border-radius: 999px; padding: 2px 10px; font-size: .85rem; margin-inline-end: 8px; direction: ltr; }
+    .duration { color: #aeb9c9; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .file { margin: 0 0 10px; color: #92a0b4; font-size: .85rem; direction: ltr; text-align: right; word-break: break-all; }
+    video { width: 100%; max-height: 70vh; border-radius: 10px; background: #000; display: block; }
+    .actions { margin-top: 12px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .download { display: inline-block; padding: 12px 20px; border-radius: 10px; background: #1f2c3f; color: #cfe6ff; text-decoration: none; border: 1px solid #2f405a; font-weight: 700; }
+    .download:focus-visible { outline: 3px solid #f5c775; outline-offset: 3px; }
+    .size { color: #92a0b4; font-size: .85rem; }
+    footer { color: #92a0b4; font-size: .85rem; padding: 22px 2px 0; line-height: 1.7; }
+    @media (max-width: 420px) { body { padding: 20px 12px 36px; } .clip { padding: 14px; } .clip-head { align-items: flex-start; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>فيديوهات #fix_bug</h1>
+      <p>الفيديو بيشتغل من هنا على طول، وجنبه زرار تنزيل MP4 بالجودة الأصلية.</p>
+      <span class="date">30 ديسمبر 2026</span>
+    </header>
+    <section class="brief">
+      <span class="hashtag">#fix_bug</span>
+      <p>نزّل اللي تحتاجه من هنا، وبعدها ارفعه زي ما هو. مفيش أي صلاحيات ولا حساب مطلوب.</p>
+    </section>
+    <section class="clips" aria-label="الفيديوهات">
+      <article class="clip">
+        <div class="clip-head">
+          <h2><span class="num">#fix_bug_2</span>الحضور اتسجّل مرتين من دوسة واحدة</h2>
+          <span class="duration">01:25</span>
+        </div>
+        <p class="file">fix_bug_2_attendance_lessons.mp4</p>
+        <video controls preload="metadata" playsinline src="fix_bug_2_attendance_lessons.mp4">المتصفح لا يدعم تشغيل الفيديو.</video>
+        <div class="actions">
+          <a class="download" href="fix_bug_2_attendance_lessons.mp4" download>تنزيل MP4</a>
+          <span class="size">14 ميجا</span>
+        </div>
+      </article>
+    </section>
+    <footer>لو الزرار مش بيحمّل على الموبايل، اضغط على الفيديو بضغطة طويلة واختار «تنزيل».</footer>
+  </main>
+</body>
+</html>
